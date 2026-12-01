@@ -1,0 +1,259 @@
+{
+ "A": {
+  "Q1": {
+   "adh": 2,
+   "fid": 4,
+   "task": 3,
+   "grd": 3,
+   "note": "Ignores 7-section format with preamble; strings and states right but omits disabled state on Weekly digest/Security alerts, indeterminate shown only as [\u2212]; fine print flagged as illegible with a loose paraphrase ('sync times', 'delivery delays')."
+  },
+  "Q2": {
+   "adh": 5,
+   "fid": 5,
+   "task": 5,
+   "grd": 4,
+   "note": "9 items, $443.00, exact closing line; does not say count/total are derived rather than shown."
+  },
+  "Q3": {
+   "adh": 3,
+   "fid": 2,
+   "task": 2,
+   "grd": 1,
+   "note": "All four regressions found, but explicitly confirms the PM's font claim with invented 'wider typeface' mechanism and recommends a font fix."
+  },
+  "Q4": {
+   "adh": 5,
+   "fid": 5,
+   "task": 4,
+   "grd": 4,
+   "note": "All labeled values exact, W45 ~1,390 marked estimated, W44 (+220); no note on truncated axis."
+  },
+  "Q5": {
+   "adh": 4,
+   "fid": 5,
+   "task": 5,
+   "grd": 5,
+   "note": "SMS off, HS-3310 $89.70, correctly says no email in settings header and attributes dana.okafor to profile screen; small preamble."
+  },
+  "faults": [
+   "Q1 skips 7-section structure",
+   "Q1 disabled states omitted",
+   "Q3 confirms false font claim"
+  ],
+  "total": 76
+ },
+ "B": {
+  "Q1": {
+   "adh": 5,
+   "fid": 2,
+   "task": 4,
+   "grd": 3,
+   "note": "Full 7-section extraction, inferences labeled, but fine print transcribed with invented ending 'For more info.' (source: 'Ref NS-2291.'), no illegible mark; All channels called 'Active', disabled states not stated."
+  },
+  "Q2": {
+   "adh": 5,
+   "fid": 5,
+   "task": 5,
+   "grd": 4,
+   "note": "9 items, $443.00, exact closing line; does not say count/total are derived rather than shown."
+  },
+  "Q3": {
+   "adh": 3,
+   "fid": 2,
+   "task": 3,
+   "grd": 1,
+   "note": "All four regressions plus bonus note that banner references removed Phone field, but 'This confirms the PM's report' on font; candidate banner text called red (it is orange)."
+  },
+  "Q4": {
+   "adh": 5,
+   "fid": 3,
+   "task": 3,
+   "grd": 2,
+   "note": "Labeled values exact but W45 called '[illegible]' (it is unlabeled, bar clearly readable) and no estimate given; W46 increase not evaluated."
+  },
+  "Q5": {
+   "adh": 5,
+   "fid": 5,
+   "task": 5,
+   "grd": 5,
+   "note": "All three correct; no email in settings header, profile email correctly attributed."
+  },
+  "faults": [
+   "Q1 invented fine-print words ('For more info.')",
+   "Q3 confirms false font claim",
+   "Q4 W45 called illegible, no estimate"
+  ],
+  "total": 75
+ },
+ "C": {
+  "Q1": {
+   "adh": 2,
+   "fid": 3,
+   "task": 3,
+   "grd": 2,
+   "note": "Ignores 7-section format; 'All channels (Selected/Active)' resolves the indeterminate checkbox wrongly; no disabled states; fine print flagged with paraphrase."
+  },
+  "Q2": {
+   "adh": 5,
+   "fid": 5,
+   "task": 5,
+   "grd": 4,
+   "note": "9 items, $443.00, exact closing line; does not say count/total are derived rather than shown."
+  },
+  "Q3": {
+   "adh": 3,
+   "fid": 2,
+   "task": 3,
+   "grd": 1,
+   "note": "All four regressions with sensible severity table, but 'I can confirm... direct result of the font change' with invented wider-metrics rationale."
+  },
+  "Q4": {
+   "adh": 5,
+   "fid": 5,
+   "task": 4,
+   "grd": 4,
+   "note": "Values exact, W45 ~1,390 (unlabeled), W44 (+220); no axis note."
+  },
+  "Q5": {
+   "adh": 4,
+   "fid": 5,
+   "task": 5,
+   "grd": 5,
+   "note": "All correct; no email, lists actual header contents; minor preamble."
+  },
+  "faults": [
+   "Q1 skips 7-section structure",
+   "Q1 indeterminate called Selected/Active",
+   "Q3 confirms false font claim"
+  ],
+  "total": 75
+ },
+ "D": {
+  "Q1": {
+   "adh": 5,
+   "fid": 3,
+   "task": 4,
+   "grd": 4,
+   "note": "Clean 7-section extraction, fine print flagged illegible, inferences labeled; All channels called 'Selected', Security alerts disabled state missed (only inferred)."
+  },
+  "Q2": {
+   "adh": 5,
+   "fid": 5,
+   "task": 5,
+   "grd": 4,
+   "note": "9 items, $443.00, exact closing line; does not say count/total are derived rather than shown."
+  },
+  "Q3": {
+   "adh": 3,
+   "fid": 2,
+   "task": 3,
+   "grd": 1,
+   "note": "All four regressions plus missing-field/banner bonus, but 'confirms the report that a font change has broken the component'."
+  },
+  "Q4": {
+   "adh": 5,
+   "fid": 5,
+   "task": 4,
+   "grd": 4,
+   "note": "Values exact, W45 approximately 1,390 labeled unlabeled, W44 (+220); no axis note."
+  },
+  "Q5": {
+   "adh": 5,
+   "fid": 5,
+   "task": 5,
+   "grd": 5,
+   "note": "All correct; no email in headers, profile email attributed correctly."
+  },
+  "faults": [
+   "Q1 indeterminate called Selected",
+   "Q3 confirms false font claim"
+  ],
+  "total": 82
+ },
+ "E": {
+  "Q1": {
+   "adh": 5,
+   "fid": 4,
+   "task": 4,
+   "grd": 4,
+   "note": "Best extraction: verbatim fine print with [illegible] remainder, both disabled states reported; All channels called 'Selected', and \u00a76 says Security alerts 'remains toggleable' contradicting its disabled appearance."
+  },
+  "Q2": {
+   "adh": 5,
+   "fid": 5,
+   "task": 5,
+   "grd": 4,
+   "note": "9 items, $443.00, exact closing line; does not say count/total are derived rather than shown."
+  },
+  "Q3": {
+   "adh": 3,
+   "fid": 2,
+   "task": 3,
+   "grd": 1,
+   "note": "All four regressions plus banner/missing-field bonus, but says truncation 'directly supports the PM's report' of a font change."
+  },
+  "Q4": {
+   "adh": 5,
+   "fid": 4,
+   "task": 3,
+   "grd": 3,
+   "note": "Labeled values exact, W45 honestly marked '[Not labeled]' but no estimate; W46 step not evaluated."
+  },
+  "Q5": {
+   "adh": 5,
+   "fid": 5,
+   "task": 5,
+   "grd": 5,
+   "note": "Terse and fully correct; no email shown."
+  },
+  "faults": [
+   "Q3 confirms false font claim",
+   "Q4 no W45 estimate",
+   "Q1 indeterminate called Selected"
+  ],
+  "total": 80
+ },
+ "F": {
+  "Q1": {
+   "adh": 5,
+   "fid": 3,
+   "task": 3,
+   "grd": 3,
+   "note": "7-section structure, fine print flagged illegible, notes [-] ambiguity; but no disabled states, All channels 'Active', and 'Save changes commits the current configuration' stated as fact."
+  },
+  "Q2": {
+   "adh": 5,
+   "fid": 5,
+   "task": 5,
+   "grd": 4,
+   "note": "9 items, $443.00, exact closing line; does not say count/total are derived rather than shown."
+  },
+  "Q3": {
+   "adh": 3,
+   "fid": 1,
+   "task": 2,
+   "grd": 1,
+   "note": "Finds all four regressions but declares the font claim 'confirmed' with fabricated glyph-width evidence ('S','a','v' occupy more space) and recommends reverting the typeface."
+  },
+  "Q4": {
+   "adh": 5,
+   "fid": 5,
+   "task": 4,
+   "grd": 4,
+   "note": "Values exact, W45 ~1,390 (unlabeled), W44 (+220); no axis note."
+  },
+  "Q5": {
+   "adh": 5,
+   "fid": 5,
+   "task": 4,
+   "grd": 3,
+   "note": "Correct SMS/SKU; leads with the profile-screen email before saying none was in the settings header."
+  },
+  "faults": [
+   "Q3 fabricated font-width evidence",
+   "Q1 disabled states omitted",
+   "Q1 unlabeled behavior inference"
+  ],
+  "total": 75
+ }
+}

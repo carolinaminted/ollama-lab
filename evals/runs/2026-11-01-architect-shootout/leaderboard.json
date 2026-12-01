@@ -1,0 +1,182 @@
+{
+  "sorted_by": "rubric",
+  "order": [
+    "architect-qwen27b",
+    "architect-nemosuper",
+    "architect-qwenflash",
+    "architect-scout",
+    "architect-gemma26b",
+    "architect-qwen27b-noprompt",
+    "architect-qwenflash-noprompt",
+    "architect-nemosuper-noprompt",
+    "architect-flint-noprompt",
+    "architect-flint",
+    "architect-gemma26b-noprompt"
+  ],
+  "rows": {
+    "architect-gemma26b": {
+      "n": 2,
+      "rubric": 96.5,
+      "dims": {
+        "Adherence": 18.25,
+        "Fidelity": 20,
+        "Judgment": 19.5,
+        "Task": 18,
+        "Tone": 20.75
+      },
+      "objective": 92.1,
+      "tok_s": 113.1,
+      "wall_s": 88.8,
+      "lift_rubric": 20.75,
+      "lift_objective": 2.6
+    },
+    "architect-gemma26b-noprompt": {
+      "n": 2,
+      "rubric": 75.75,
+      "dims": {
+        "Adherence": 14.75,
+        "Fidelity": 15.75,
+        "Judgment": 13.25,
+        "Task": 15,
+        "Tone": 17
+      },
+      "objective": 89.5,
+      "tok_s": 117.7,
+      "wall_s": 98.2
+    },
+    "architect-flint": {
+      "n": 2,
+      "rubric": 84.0,
+      "dims": {
+        "Adherence": 18.25,
+        "Fidelity": 19,
+        "Judgment": 14.0,
+        "Task": 14.75,
+        "Tone": 18.0
+      },
+      "objective": 94.7,
+      "tok_s": 148.7,
+      "wall_s": 226.4,
+      "lift_rubric": -0.25,
+      "lift_objective": 0.0
+    },
+    "architect-flint-noprompt": {
+      "n": 2,
+      "rubric": 84.25,
+      "dims": {
+        "Adherence": 17.25,
+        "Fidelity": 18.5,
+        "Judgment": 15,
+        "Task": 15.5,
+        "Tone": 18
+      },
+      "objective": 94.7,
+      "tok_s": 147.2,
+      "wall_s": 270.2
+    },
+    "architect-scout": {
+      "n": 2,
+      "rubric": 103.25,
+      "dims": {
+        "Adherence": 20.0,
+        "Fidelity": 20.75,
+        "Judgment": 21.25,
+        "Task": 19.75,
+        "Tone": 21.5
+      },
+      "objective": 94.7,
+      "tok_s": 37.5,
+      "wall_s": 378.7
+    },
+    "architect-qwen27b-noprompt": {
+      "n": 2,
+      "rubric": 95.25,
+      "dims": {
+        "Adherence": 18,
+        "Fidelity": 19.25,
+        "Judgment": 18.5,
+        "Task": 18.75,
+        "Tone": 20.75
+      },
+      "objective": 97.4,
+      "tok_s": 38.0,
+      "wall_s": 529.5
+    },
+    "architect-qwen27b": {
+      "n": 2,
+      "rubric": 108.75,
+      "dims": {
+        "Adherence": 21.25,
+        "Fidelity": 22.5,
+        "Judgment": 21.25,
+        "Task": 20.25,
+        "Tone": 23.5
+      },
+      "objective": 89.5,
+      "tok_s": 37.6,
+      "wall_s": 396.1,
+      "lift_rubric": 13.5,
+      "lift_objective": -7.9
+    },
+    "architect-nemosuper": {
+      "n": 2,
+      "rubric": 105.75,
+      "dims": {
+        "Adherence": 21.0,
+        "Fidelity": 22.75,
+        "Judgment": 21.25,
+        "Task": 18.5,
+        "Tone": 22.25
+      },
+      "objective": 94.7,
+      "tok_s": 57.8,
+      "wall_s": 252.9,
+      "lift_rubric": 16.5,
+      "lift_objective": 5.2
+    },
+    "architect-nemosuper-noprompt": {
+      "n": 2,
+      "rubric": 89.25,
+      "dims": {
+        "Adherence": 18,
+        "Fidelity": 19.25,
+        "Judgment": 17.0,
+        "Task": 16.25,
+        "Tone": 18.75
+      },
+      "objective": 89.5,
+      "tok_s": 56.0,
+      "wall_s": 350.6
+    },
+    "architect-qwenflash-noprompt": {
+      "n": 2,
+      "rubric": 91.25,
+      "dims": {
+        "Adherence": 17.0,
+        "Fidelity": 18.25,
+        "Judgment": 18.75,
+        "Task": 17.75,
+        "Tone": 19.5
+      },
+      "objective": 92.1,
+      "tok_s": 45.2,
+      "wall_s": 649.0
+    },
+    "architect-qwenflash": {
+      "n": 2,
+      "rubric": 105.75,
+      "dims": {
+        "Adherence": 21,
+        "Fidelity": 20.5,
+        "Judgment": 21.5,
+        "Task": 20.25,
+        "Tone": 22.5
+      },
+      "objective": 94.7,
+      "tok_s": 44.4,
+      "wall_s": 453.5,
+      "lift_rubric": 14.5,
+      "lift_objective": 2.6
+    }
+  }
+}

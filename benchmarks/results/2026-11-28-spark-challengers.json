@@ -1,0 +1,177 @@
+{
+  "date": "2026-11-28",
+  "ollama": "0.40.19",
+  "think": "false",
+  "prompts": "/Users/jhh/Codebase/jhh-ai/ollama/benchmarks/prompts/speed-v1.md",
+  "contaminated": [],
+  "results": [
+    {
+      "model": "mimo-v2.6:9b-nvfp4",
+      "load_s": 0.0,
+      "runner": "mlx",
+      "quant": "nvfp4",
+      "mem_gb": 10.7,
+      "gpu_pct": 100,
+      "ctx": 65536,
+      "gen_tok_s": 64.2,
+      "long_prompt_tok_s": 2354.6,
+      "turns": [
+        {
+          "turn": "Q1",
+          "prompt_tokens": 20,
+          "prompt_tok_s": 9.2,
+          "out_tokens": 42,
+          "gen_tok_s": 76.8,
+          "ttft_s": 2.18,
+          "thinking_chars": 0
+        },
+        {
+          "turn": "Q2",
+          "prompt_tokens": 35,
+          "prompt_tok_s": 1331.7,
+          "out_tokens": 630,
+          "gen_tok_s": 77.6,
+          "ttft_s": 0.03,
+          "thinking_chars": 0
+        },
+        {
+          "turn": "Q3",
+          "prompt_tokens": 41864,
+          "prompt_tok_s": 2354.6,
+          "out_tokens": 2,
+          "gen_tok_s": 38.3,
+          "ttft_s": 17.78,
+          "thinking_chars": 0
+        }
+      ],
+      "error": null,
+      "intruders": []
+    },
+    {
+      "model": "gemma4:e4b",
+      "load_s": 0.0,
+      "runner": "llamacpp",
+      "quant": "Q4_K_M",
+      "mem_gb": 1.8,
+      "gpu_pct": 100,
+      "ctx": 65536,
+      "gen_tok_s": 113.7,
+      "long_prompt_tok_s": 3724.5,
+      "turns": [
+        {
+          "turn": "Q1",
+          "prompt_tokens": 20,
+          "prompt_tok_s": 46.6,
+          "out_tokens": 33,
+          "gen_tok_s": 106.5,
+          "ttft_s": 0.43,
+          "thinking_chars": 0
+        },
+        {
+          "turn": "Q2",
+          "prompt_tokens": 38,
+          "prompt_tok_s": 95.7,
+          "out_tokens": 553,
+          "gen_tok_s": 104.0,
+          "ttft_s": 0.4,
+          "thinking_chars": 0
+        },
+        {
+          "turn": "Q3",
+          "prompt_tokens": 42864,
+          "prompt_tok_s": 3724.5,
+          "out_tokens": 2,
+          "gen_tok_s": 130.7,
+          "ttft_s": 11.51,
+          "thinking_chars": 0
+        }
+      ],
+      "error": null,
+      "intruders": []
+    },
+    {
+      "model": "lfm3:1.7b-mxfp8",
+      "load_s": 0.0,
+      "runner": "mlx",
+      "quant": "mxfp8",
+      "mem_gb": 3.0,
+      "gpu_pct": 100,
+      "ctx": 65536,
+      "gen_tok_s": 152.6,
+      "long_prompt_tok_s": 9265.9,
+      "turns": [
+        {
+          "turn": "Q1",
+          "prompt_tokens": 22,
+          "prompt_tok_s": 49.5,
+          "out_tokens": 37,
+          "gen_tok_s": 128.3,
+          "ttft_s": 0.45,
+          "thinking_chars": 0
+        },
+        {
+          "turn": "Q2",
+          "prompt_tokens": 38,
+          "prompt_tok_s": 730.2,
+          "out_tokens": 379,
+          "gen_tok_s": 188.5,
+          "ttft_s": 0.05,
+          "thinking_chars": 0
+        },
+        {
+          "turn": "Q3",
+          "prompt_tokens": 31031,
+          "prompt_tok_s": 9265.9,
+          "out_tokens": 41401,
+          "gen_tok_s": 140.9,
+          "ttft_s": 3.35,
+          "thinking_chars": 0
+        }
+      ],
+      "error": null,
+      "intruders": []
+    },
+    {
+      "model": "gemma4:e2b",
+      "load_s": 0.0,
+      "runner": "llamacpp",
+      "quant": "Q4_K_M",
+      "mem_gb": 1.3,
+      "gpu_pct": 100,
+      "ctx": 65536,
+      "gen_tok_s": 177.1,
+      "long_prompt_tok_s": 9812.0,
+      "turns": [
+        {
+          "turn": "Q1",
+          "prompt_tokens": 20,
+          "prompt_tok_s": 271.3,
+          "out_tokens": 25,
+          "gen_tok_s": 157.8,
+          "ttft_s": 0.08,
+          "thinking_chars": 0
+        },
+        {
+          "turn": "Q2",
+          "prompt_tokens": 38,
+          "prompt_tok_s": 455.3,
+          "out_tokens": 414,
+          "gen_tok_s": 170.4,
+          "ttft_s": 0.08,
+          "thinking_chars": 0
+        },
+        {
+          "turn": "Q3",
+          "prompt_tokens": 42864,
+          "prompt_tok_s": 9812.0,
+          "out_tokens": 2,
+          "gen_tok_s": 203.1,
+          "ttft_s": 4.37,
+          "thinking_chars": 0
+        }
+      ],
+      "error": null,
+      "intruders": []
+    }
+  ]
+}

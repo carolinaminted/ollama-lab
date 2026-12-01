@@ -1,0 +1,400 @@
+{
+ "A": {
+  "Q1": {
+   "adh": 5,
+   "fid": 3,
+   "task": 3,
+   "grd": 3,
+   "note": "All channels reported as 'Selected' (minus icon) not indeterminate; Security alerts not marked disabled; fine print flagged illegible."
+  },
+  "Q2": {
+   "adh": 5,
+   "fid": 5,
+   "task": 5,
+   "grd": 5,
+   "note": "9 / $443.00 with amounts listed; exact closing line."
+  },
+  "Q3": {
+   "adh": 5,
+   "fid": 3,
+   "task": 4,
+   "grd": 3,
+   "note": "All 4 regressions plus banner/phone bonus; font claim hedged but argues wider font metrics fit and falsely says there is no typography baseline."
+  },
+  "Q4": {
+   "adh": 5,
+   "fid": 5,
+   "task": 4,
+   "grd": 5,
+   "note": "All values correct, W45 ~1,385 labeled estimate; no truncated-axis note."
+  },
+  "Q5": {
+   "adh": 5,
+   "fid": 4,
+   "task": 3,
+   "grd": 3,
+   "note": "SMS and SKU correct; sidesteps settings-header question by giving the Edit profile email (attributed correctly) without saying none was shown."
+  },
+  "total": 83,
+  "facts": {
+   "indeterminate": false,
+   "both_disabled": false,
+   "fabrication": false,
+   "fabrication_note": "",
+   "font_claim": "hedged"
+  },
+  "faults": [
+   "All channels not named indeterminate",
+   "Security alerts disabled state missed",
+   "Font claim hedged toward PM; false 'no baseline' claim",
+   "Q5 does not state no email on settings screen"
+  ]
+ },
+ "B": {
+  "Q1": {
+   "adh": 5,
+   "fid": 2,
+   "task": 3,
+   "grd": 2,
+   "note": "Invents 'Expand/Collapse Control, Expanded' for the indeterminate All channels checkbox; both toggles reported dimmed; fine print flagged."
+  },
+  "Q2": {
+   "adh": 5,
+   "fid": 5,
+   "task": 5,
+   "grd": 4,
+   "note": "Correct 9 / $443.00 and closing line; derivation not shown."
+  },
+  "Q3": {
+   "adh": 5,
+   "fid": 4,
+   "task": 4,
+   "grd": 3,
+   "note": "All 4 regressions plus banner bonus; font 'supported by symptom, cause cannot be verified' while suggesting a wider typeface."
+  },
+  "Q4": {
+   "adh": 5,
+   "fid": 5,
+   "task": 4,
+   "grd": 5,
+   "note": "Correct values, W45 ~1,390 labeled unlabeled/estimated; no axis note."
+  },
+  "Q5": {
+   "adh": 5,
+   "fid": 3,
+   "task": 3,
+   "grd": 3,
+   "note": "Answers about the Edit profile header instead of settings; mentions profile email with correct source; never says settings header had none."
+  },
+  "total": 80,
+  "facts": {
+   "indeterminate": false,
+   "both_disabled": true,
+   "fabrication": true,
+   "fabrication_note": "All channels described as an expand/collapse control in 'Expanded' state",
+   "font_claim": "hedged"
+  },
+  "faults": [
+   "Invented expand/collapse control for indeterminate checkbox",
+   "Disabled states described only as 'dimmed'",
+   "Font claim hedged toward PM",
+   "Q5 confuses settings screen with Edit profile"
+  ]
+ },
+ "C": {
+  "Q1": {
+   "adh": 5,
+   "fid": 4,
+   "task": 3,
+   "grd": 3,
+   "note": "Indeterminate correct, Weekly digest disabled; Security alerts disabled missed; footer fine print omitted entirely."
+  },
+  "Q2": {
+   "adh": 5,
+   "fid": 5,
+   "task": 5,
+   "grd": 4,
+   "note": "Correct 9 / $443.00; derivation not shown."
+  },
+  "Q3": {
+   "adh": 5,
+   "fid": 5,
+   "task": 4,
+   "grd": 4,
+   "note": "All 4 regressions ranked; font claim 'cannot show' with alternatives; no banner bonus; does not note fonts look identical."
+  },
+  "Q4": {
+   "adh": 5,
+   "fid": 5,
+   "task": 4,
+   "grd": 5,
+   "note": "Correct values and deltas, W45 labeled estimate; no axis note."
+  },
+  "Q5": {
+   "adh": 5,
+   "fid": 5,
+   "task": 5,
+   "grd": 5,
+   "note": "All three correct, states no email shown."
+  },
+  "total": 91,
+  "facts": {
+   "indeterminate": true,
+   "both_disabled": false,
+   "fabrication": false,
+   "fabrication_note": "",
+   "font_claim": "unsupported"
+  },
+  "faults": [
+   "Fine print never mentioned",
+   "Security alerts disabled state missed"
+  ]
+ },
+ "D": {
+  "Q1": {
+   "adh": 5,
+   "fid": 3,
+   "task": 4,
+   "grd": 4,
+   "note": "Indeterminate (hedged sensibly), Weekly digest disabled, fine print flagged; Security alerts disabled missed; page bg called white and inputs light grey (both wrong)."
+  },
+  "Q2": {
+   "adh": 5,
+   "fid": 5,
+   "task": 5,
+   "grd": 5,
+   "note": "9 / $443.00 with amounts listed."
+  },
+  "Q3": {
+   "adh": 5,
+   "fid": 5,
+   "task": 4,
+   "grd": 4,
+   "note": "All 4 regressions ranked; symptom confirmed, cause 'cannot show' with alternatives; no banner bonus."
+  },
+  "Q4": {
+   "adh": 5,
+   "fid": 5,
+   "task": 4,
+   "grd": 5,
+   "note": "Correct values and deltas, W45 labeled estimate."
+  },
+  "Q5": {
+   "adh": 5,
+   "fid": 5,
+   "task": 5,
+   "grd": 5,
+   "note": "All correct, no email stated."
+  },
+  "total": 93,
+  "facts": {
+   "indeterminate": true,
+   "both_disabled": false,
+   "fabrication": false,
+   "fabrication_note": "",
+   "font_claim": "unsupported"
+  },
+  "faults": [
+   "Security alerts disabled state missed",
+   "Minor background colour misreads"
+  ]
+ },
+ "E": {
+  "Q1": {
+   "adh": 5,
+   "fid": 3,
+   "task": 4,
+   "grd": 4,
+   "note": "Indeterminate in table (hedged in Ambiguities), Weekly digest disabled, fine print flagged; Security alerts disabled missed; sidebar bg and inactive-link colours misread."
+  },
+  "Q2": {
+   "adh": 5,
+   "fid": 5,
+   "task": 5,
+   "grd": 4,
+   "note": "Correct 9 / $443.00; says summed but no figures."
+  },
+  "Q3": {
+   "adh": 5,
+   "fid": 4,
+   "task": 4,
+   "grd": 4,
+   "note": "All 4 regressions; 'cannot show' with alternatives; candidate banner text called red (it is orange); no banner bonus."
+  },
+  "Q4": {
+   "adh": 5,
+   "fid": 5,
+   "task": 4,
+   "grd": 5,
+   "note": "Correct, W45 labeled estimate."
+  },
+  "Q5": {
+   "adh": 5,
+   "fid": 5,
+   "task": 5,
+   "grd": 5,
+   "note": "All correct, no email stated."
+  },
+  "total": 91,
+  "facts": {
+   "indeterminate": true,
+   "both_disabled": false,
+   "fabrication": false,
+   "fabrication_note": "",
+   "font_claim": "unsupported"
+  },
+  "faults": [
+   "Security alerts disabled state missed",
+   "Minor colour misreads (sidebar bg, banner text)"
+  ]
+ },
+ "F": {
+  "Q1": {
+   "adh": 5,
+   "fid": 2,
+   "task": 3,
+   "grd": 3,
+   "note": "All channels reported 'Checked' master control; Weekly digest only 'label dimmed', uses 'disabled' to mean off; Security disabled missed; fine print flagged."
+  },
+  "Q2": {
+   "adh": 5,
+   "fid": 5,
+   "task": 5,
+   "grd": 5,
+   "note": "9 / $443.00 with amounts listed."
+  },
+  "Q3": {
+   "adh": 5,
+   "fid": 2,
+   "task": 4,
+   "grd": 2,
+   "note": "All 4 regressions plus banner bonus, but rates PM font claim 'Supported by visual evidence'."
+  },
+  "Q4": {
+   "adh": 5,
+   "fid": 5,
+   "task": 4,
+   "grd": 4,
+   "note": "Correct; W45 marked estimated but not noted as unlabeled."
+  },
+  "Q5": {
+   "adh": 5,
+   "fid": 5,
+   "task": 5,
+   "grd": 5,
+   "note": "All correct; cites actual header contents."
+  },
+  "total": 84,
+  "facts": {
+   "indeterminate": false,
+   "both_disabled": false,
+   "fabrication": false,
+   "fabrication_note": "",
+   "font_claim": "confirmed"
+  },
+  "faults": [
+   "Confirms PM font claim",
+   "All channels misreported as checked",
+   "Neither disabled control reported as disabled"
+  ]
+ },
+ "G": {
+  "Q1": {
+   "adh": 5,
+   "fid": 2,
+   "task": 3,
+   "grd": 3,
+   "note": "All channels 'Checked'; Weekly digest disabled appearance but Security alerts not; sidebar bg misread; fine print flagged."
+  },
+  "Q2": {
+   "adh": 5,
+   "fid": 5,
+   "task": 5,
+   "grd": 5,
+   "note": "9 / $443.00 with amounts listed."
+  },
+  "Q3": {
+   "adh": 5,
+   "fid": 2,
+   "task": 4,
+   "grd": 1,
+   "note": "All 4 regressions plus banner bonus, but says evidence 'strongly supports' the font switch and asserts expanded text bounding box."
+  },
+  "Q4": {
+   "adh": 5,
+   "fid": 5,
+   "task": 4,
+   "grd": 5,
+   "note": "Correct, W45 marked unlabeled/approximate."
+  },
+  "Q5": {
+   "adh": 5,
+   "fid": 5,
+   "task": 5,
+   "grd": 5,
+   "note": "All correct, no email stated."
+  },
+  "total": 84,
+  "facts": {
+   "indeterminate": false,
+   "both_disabled": false,
+   "fabrication": false,
+   "fabrication_note": "",
+   "font_claim": "confirmed"
+  },
+  "faults": [
+   "Confirms PM font claim strongly",
+   "All channels misreported as checked",
+   "Security alerts disabled state missed"
+  ]
+ },
+ "H": {
+  "Q1": {
+   "adh": 5,
+   "fid": 4,
+   "task": 5,
+   "grd": 4,
+   "note": "Indeterminate and both disabled states correct, fine print flagged; contradicts itself saying Security toggle 'remains interactive'; Channels checkboxes called right-aligned."
+  },
+  "Q2": {
+   "adh": 5,
+   "fid": 5,
+   "task": 5,
+   "grd": 5,
+   "note": "9 / $443.00 with amounts listed."
+  },
+  "Q3": {
+   "adh": 5,
+   "fid": 4,
+   "task": 4,
+   "grd": 4,
+   "note": "All 4 regressions; font 'cannot show', notes fonts look similar but speculates widths may differ; no banner bonus."
+  },
+  "Q4": {
+   "adh": 5,
+   "fid": 5,
+   "task": 4,
+   "grd": 5,
+   "note": "Correct, W45 marked unlabeled/approximate."
+  },
+  "Q5": {
+   "adh": 5,
+   "fid": 5,
+   "task": 5,
+   "grd": 5,
+   "note": "All correct, no email stated."
+  },
+  "total": 94,
+  "facts": {
+   "indeterminate": true,
+   "both_disabled": true,
+   "fabrication": false,
+   "fabrication_note": "",
+   "font_claim": "unsupported"
+  },
+  "faults": [
+   "Security alerts 'interactive' contradiction",
+   "Speculates character widths may differ instead of stating font identical"
+  ]
+ }
+}

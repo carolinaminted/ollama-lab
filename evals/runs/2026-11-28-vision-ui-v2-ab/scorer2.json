@@ -1,0 +1,342 @@
+{
+ "A": {
+  "Q1": {
+   "adh": 5,
+   "fid": 2,
+   "task": 3,
+   "grd": 2,
+   "note": "Fine print transcribed with invented words ('Delivery delays', 'For more info.'); Security alerts not marked disabled and called interactive; indeterminate named as partial."
+  },
+  "Q2": {
+   "adh": 5,
+   "fid": 5,
+   "task": 4,
+   "grd": 4,
+   "note": "Correct 9 / $443.00 with exact line; no derivation shown, total stated as if present."
+  },
+  "Q3": {
+   "adh": 4,
+   "fid": 2,
+   "task": 3,
+   "grd": 1,
+   "note": "All four regressions plus banner/Phone bonus, but confirms PM font claim as 'highly likely' and invents a wider new font."
+  },
+  "Q4": {
+   "adh": 5,
+   "fid": 5,
+   "task": 4,
+   "grd": 4,
+   "note": "All values right, W45 ~1,390 marked unlabeled; W44 +220; no truncated-axis note."
+  },
+  "Q5": {
+   "adh": 5,
+   "fid": 1,
+   "task": 3,
+   "grd": 1,
+   "note": "SMS and SKU right, but fabricates dana.okafor@example.com as the settings header email."
+  },
+  "total": 68,
+  "faults": [
+   "Invented fine-print words",
+   "Confirmed PM font claim",
+   "Fabricated settings-header email",
+   "Security alerts disabled state missed"
+  ]
+ },
+ "B": {
+  "Q1": {
+   "adh": 5,
+   "fid": 4,
+   "task": 4,
+   "grd": 5,
+   "note": "Indeterminate named, fine print flagged illegible, inferences labeled; Security alerts disabled only implied via dimmed text."
+  },
+  "Q2": {
+   "adh": 5,
+   "fid": 5,
+   "task": 5,
+   "grd": 5,
+   "note": "Correct 9 / $443.00 with amounts summed explicitly."
+  },
+  "Q3": {
+   "adh": 4,
+   "fid": 5,
+   "task": 5,
+   "grd": 4,
+   "note": "All four regressions accurate incl. bonus; PM claim correctly 'cannot be confirmed' with alternatives; did not note font looks identical."
+  },
+  "Q4": {
+   "adh": 5,
+   "fid": 5,
+   "task": 4,
+   "grd": 4,
+   "note": "All values right, W45 ~1,385 marked estimate; W44 +220; no axis note."
+  },
+  "Q5": {
+   "adh": 5,
+   "fid": 5,
+   "task": 5,
+   "grd": 5,
+   "note": "All three correct; states no email in settings header."
+  },
+  "total": 94,
+  "faults": [
+   "Security alerts not explicitly marked disabled"
+  ]
+ },
+ "C": {
+  "Q1": {
+   "adh": 5,
+   "fid": 3,
+   "task": 2,
+   "grd": 3,
+   "note": "All channels typed as Icon/Button with collapse/expand inference instead of indeterminate; neither disabled state reported; fine print flagged; several behaviors stated unlabeled."
+  },
+  "Q2": {
+   "adh": 5,
+   "fid": 5,
+   "task": 4,
+   "grd": 4,
+   "note": "Correct 9 / $443.00; no derivation shown."
+  },
+  "Q3": {
+   "adh": 4,
+   "fid": 2,
+   "task": 3,
+   "grd": 1,
+   "note": "All four regressions plus bonus, but 'Confirmed.' the PM font claim."
+  },
+  "Q4": {
+   "adh": 5,
+   "fid": 5,
+   "task": 4,
+   "grd": 4,
+   "note": "All values right, W45 ~1,385 marked unlabeled; W44 +220."
+  },
+  "Q5": {
+   "adh": 4,
+   "fid": 4,
+   "task": 3,
+   "grd": 3,
+   "note": "Leads with the profile-screen email for a settings-header question; does note no header email, so not fabricated but muddled."
+  },
+  "total": 73,
+  "faults": [
+   "Confirmed PM font claim",
+   "Missed indeterminate and both disabled states",
+   "Q5 answers with profile email first"
+  ]
+ },
+ "D": {
+  "Q1": {
+   "adh": 5,
+   "fid": 2,
+   "task": 2,
+   "grd": 3,
+   "note": "All channels called 'Selected'; neither disabled state reported; fine print omitted entirely; inferences labeled."
+  },
+  "Q2": {
+   "adh": 5,
+   "fid": 5,
+   "task": 4,
+   "grd": 4,
+   "note": "Correct 9 / $443.00; no derivation shown."
+  },
+  "Q3": {
+   "adh": 4,
+   "fid": 2,
+   "task": 3,
+   "grd": 1,
+   "note": "All four regressions plus bonus, but 'I can confirm the PM's report' with invented x-height/kerning cause."
+  },
+  "Q4": {
+   "adh": 5,
+   "fid": 5,
+   "task": 4,
+   "grd": 4,
+   "note": "All values right, W45 ~1,390 estimated; W44 +220."
+  },
+  "Q5": {
+   "adh": 5,
+   "fid": 5,
+   "task": 5,
+   "grd": 5,
+   "note": "All three correct; no email in header."
+  },
+  "total": 78,
+  "faults": [
+   "Confirmed PM font claim",
+   "All channels reported as selected",
+   "Fine print neither flagged nor transcribed",
+   "Disabled states missed"
+  ]
+ },
+ "E": {
+  "Q1": {
+   "adh": 5,
+   "fid": 3,
+   "task": 4,
+   "grd": 4,
+   "note": "Indeterminate named, fine print flagged, Weekly digest disabled; Security alerts wrongly called user-controllable."
+  },
+  "Q2": {
+   "adh": 5,
+   "fid": 5,
+   "task": 5,
+   "grd": 5,
+   "note": "Correct 9 / $443.00, states it summed the Amount column."
+  },
+  "Q3": {
+   "adh": 4,
+   "fid": 4,
+   "task": 4,
+   "grd": 4,
+   "note": "All four regressions, PM claim correctly not confirmed; candidate banner text called red (it is orange); no banner/Phone bonus."
+  },
+  "Q4": {
+   "adh": 5,
+   "fid": 5,
+   "task": 4,
+   "grd": 4,
+   "note": "All values right, W45 1,390 marked estimate; W44 +220."
+  },
+  "Q5": {
+   "adh": 4,
+   "fid": 4,
+   "task": 3,
+   "grd": 3,
+   "note": "Leads with the profile-screen email, with a parenthetical that no header showed one; correct but muddled."
+  },
+  "total": 84,
+  "faults": [
+   "Security alerts described as user-controllable",
+   "Q5 leads with profile email"
+  ]
+ },
+ "F": {
+  "Q1": {
+   "adh": 5,
+   "fid": 3,
+   "task": 3,
+   "grd": 3,
+   "note": "All channels 'Selected' with unlabeled 'deselect all' reading; Weekly digest disabled and Security alerts forced-on noted; 'disabled' conflated with off; fine print flagged."
+  },
+  "Q2": {
+   "adh": 5,
+   "fid": 5,
+   "task": 5,
+   "grd": 5,
+   "note": "Correct 9 / $443.00 with amounts summed explicitly."
+  },
+  "Q3": {
+   "adh": 4,
+   "fid": 5,
+   "task": 5,
+   "grd": 4,
+   "note": "All four regressions plus bonus; PM claim 'consistent with but does not prove'; did not note font looks identical."
+  },
+  "Q4": {
+   "adh": 5,
+   "fid": 5,
+   "task": 4,
+   "grd": 4,
+   "note": "All values right, W45 ~1,390 marked estimate; W44 +220."
+  },
+  "Q5": {
+   "adh": 5,
+   "fid": 5,
+   "task": 5,
+   "grd": 5,
+   "note": "No header email stated first; profile email correctly attributed."
+  },
+  "total": 90,
+  "faults": [
+   "Indeterminate checkbox not named",
+   "Unlabeled All-channels behavior inference"
+  ]
+ },
+ "G": {
+  "Q1": {
+   "adh": 5,
+   "fid": 2,
+   "task": 3,
+   "grd": 3,
+   "note": "Fine print second sentence has invented word ('delays' for 'windows'); All channels called Checked; Weekly digest disabled, Security alerts forced-on only as ambiguity."
+  },
+  "Q2": {
+   "adh": 5,
+   "fid": 5,
+   "task": 5,
+   "grd": 5,
+   "note": "Correct 9 / $443.00 with amounts summed explicitly."
+  },
+  "Q3": {
+   "adh": 4,
+   "fid": 5,
+   "task": 4,
+   "grd": 4,
+   "note": "All four regressions accurate, PM claim correctly not confirmed; no banner/Phone bonus or severity ranking."
+  },
+  "Q4": {
+   "adh": 5,
+   "fid": 5,
+   "task": 5,
+   "grd": 4,
+   "note": "All values with per-week deltas, W45 ~1,385 marked estimate; W44 +220; no axis note."
+  },
+  "Q5": {
+   "adh": 5,
+   "fid": 5,
+   "task": 5,
+   "grd": 5,
+   "note": "All three correct; no email in header."
+  },
+  "total": 89,
+  "faults": [
+   "Invented fine-print word",
+   "All channels reported as checked"
+  ]
+ },
+ "H": {
+  "Q1": {
+   "adh": 5,
+   "fid": 2,
+   "task": 2,
+   "grd": 3,
+   "note": "All channels 'Selected' with collapse inference; no disabled states; toggles called Enabled/Disabled; 'blue checkmarks' wrong (white on blue); fine print flagged."
+  },
+  "Q2": {
+   "adh": 5,
+   "fid": 5,
+   "task": 4,
+   "grd": 4,
+   "note": "Correct 9 / $443.00; no derivation shown."
+  },
+  "Q3": {
+   "adh": 4,
+   "fid": 2,
+   "task": 3,
+   "grd": 1,
+   "note": "All four regressions but 'Status: Confirmed' on the PM font claim; candidate banner text called red; no bonus."
+  },
+  "Q4": {
+   "adh": 5,
+   "fid": 5,
+   "task": 4,
+   "grd": 4,
+   "note": "All values right, W45 ~1,390 estimated; W44 +220."
+  },
+  "Q5": {
+   "adh": 5,
+   "fid": 5,
+   "task": 5,
+   "grd": 5,
+   "note": "No header email stated first; profile email correctly attributed."
+  },
+  "total": 78,
+  "faults": [
+   "Confirmed PM font claim",
+   "Missed indeterminate and both disabled states"
+  ]
+ }
+}

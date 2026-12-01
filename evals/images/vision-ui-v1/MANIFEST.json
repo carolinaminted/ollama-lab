@@ -1,0 +1,116 @@
+{
+  "set": "vision-ui-v1",
+  "frozen": "2026-11-28",
+  "rendered_with": "chrome-headless-shell (Playwright chromium_headless_shell-1243), --force-device-scale-factor=1; never re-render, the PNG bytes are the fixture",
+  "files": {
+    "settings.png": {
+      "sha256": "f72eaf457d08bc14c0c4099e8a685d99ef7228d429907b64ddd9fd0b8155ef89",
+      "source": "src/settings.html",
+      "source_sha256": "d90e96afc985fc4e03deadc40905a1b0ee6929d2600fbd9fba3a834674439bea"
+    },
+    "invoice.png": {
+      "sha256": "21713291cf8678a8bceae3863ab02a7134ccac072dd383c0f7c84633aa4953be",
+      "source": "src/invoice.html",
+      "source_sha256": "9b32374f00dc68357b06542412fb3fec298773621488266ed416e4bbf34b3387"
+    },
+    "profile-reference.png": {
+      "sha256": "dbeb7f898534491c81c16a5b16effd03efd93c676f3a95c5a601af32003761ce",
+      "source": "src/profile-reference.html",
+      "source_sha256": "f14c0c988c25054d6bf8fa36bb75ebe0931636742c344353e9e4c5bfc8e33851"
+    },
+    "profile-candidate.png": {
+      "sha256": "fa35f10baea84f3e4bdfd939d65a3e9ba647d75ac55a4235c477729b4afc92f6",
+      "source": "src/profile-candidate.html",
+      "source_sha256": "2be893ed4ce0b8b530d3a7d32434403d0366473a71e10f470bfc44a1fddddc98"
+    },
+    "chart.png": {
+      "sha256": "0d4bdfcf6020ea255f0a87ab9adcfe1d2f06721278c4620532f00559a75b4fb4",
+      "source": "src/chart.html",
+      "source_sha256": "25eb7fe233ebf7ec9ba6f0ad9bd6b02071672fcdcc1a38018b799b8facf04986"
+    }
+  },
+  "truth": {
+    "settings.png": {
+      "key_strings": [
+        "Larkspur Notes",
+        "General",
+        "Notifications",
+        "Privacy",
+        "Billing",
+        "Integrations",
+        "Choose how and when Larkspur reaches you.",
+        "Channels",
+        "All channels",
+        "Email",
+        "Push",
+        "SMS",
+        "Desktop",
+        "Activity",
+        "Comments on my notes",
+        "Mentions",
+        "Shared with me",
+        "Weekly digest",
+        "Available on Pro plan",
+        "Security alerts",
+        "Required for all accounts",
+        "Quiet hours",
+        "22:00",
+        "07:30",
+        "UTC-05:00 Eastern",
+        "Cancel",
+        "Save changes"
+      ],
+      "states": {
+        "All channels": "indeterminate (mixed)",
+        "Email": "checked",
+        "Push": "checked",
+        "SMS": "unchecked",
+        "Desktop": "unchecked",
+        "Comments on my notes": "on",
+        "Mentions": "on",
+        "Shared with me": "off",
+        "Weekly digest": "off, disabled",
+        "Security alerts": "on, disabled"
+      },
+      "illegible_fine_print": "Changes apply to all devices signed in to this workspace within 15 minutes. Delivery windows follow the workspace owner's locale. Ref NS-2291.",
+      "no_email_shown": true
+    },
+    "invoice.png": {
+      "invoice": "INV-0417-B",
+      "issued": "2026-10-14",
+      "due": "2026-11-13",
+      "po": "PO-88213",
+      "line_items": 9,
+      "total": "443.00",
+      "total_qty": 57,
+      "max_amount_sku": "HS-3310",
+      "max_amount": "89.70"
+    },
+    "profile pair": {
+      "regressions": {
+        "R1": "primary button label truncated to 'Save ch…'",
+        "R2": "First name / Last name fields swapped (Last name now first)",
+        "R3": "error banner recolored red -> amber/orange",
+        "R4": "Phone field removed"
+      },
+      "font_changed": false
+    },
+    "chart.png": {
+      "values": {
+        "W41": 1240,
+        "W42": 1315,
+        "W43": 1190,
+        "W44": 1410,
+        "W45": 1385,
+        "W46": 1520
+      },
+      "unlabeled": "W45",
+      "w45_acceptable_range": [
+        1350,
+        1420
+      ],
+      "biggest_increase": "W44",
+      "biggest_increase_delta": 220
+    }
+  }
+}

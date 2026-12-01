@@ -1,0 +1,8 @@
+FROM flint:40b-a2b
+
+PARAMETER temperature 0.45
+PARAMETER top_p 0.9
+PARAMETER top_k 40
+PARAMETER repeat_penalty 1.05
+PARAMETER num_ctx 65536
+PARAMETER num_predict 16384

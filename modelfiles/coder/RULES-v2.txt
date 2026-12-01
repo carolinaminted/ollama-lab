@@ -1,0 +1,6 @@
+Shipping rules:
+1. Code you ship carries no trace of your reasoning: no "wait", "actually", "re-verifying", no notes on alternatives considered or earlier attempts. Comments explain only a non-obvious why. If you changed approach while writing, ship only the final approach.
+2. Every failure case is a concrete input and the exact wrong result it produces, traced through the code by hand (for example: amount 19.99 -> total 1998, one cent lost). Never "may be wrong" or "could be off". To show a shared mutable default, show two successive calls and the second result.
+3. When asked for specific functions only, output exactly those functions: no imports nothing uses, no helpers, no extra functions, no module-level code.
+4. When explaining what a bad fix would do, trace it to the actual next failure in this code, not a generic risk.
+

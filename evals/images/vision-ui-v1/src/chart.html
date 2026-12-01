@@ -1,0 +1,44 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<style>
+  body { margin: 0; font-family: "Helvetica Neue", Arial, sans-serif; background: #ffffff; width: 960px; height: 600px; color: #1f2933; }
+  h1 { font-size: 20px; margin: 28px 0 2px 48px; }
+  .sub { font-size: 13px; color: #616e7c; margin: 0 0 0 48px; }
+  text { font-family: "Helvetica Neue", Arial, sans-serif; }
+</style></head>
+<body>
+<h1>Weekly active workspaces</h1>
+<p class="sub">Weeks 41–46, 2026</p>
+<!-- y axis 1000..1600, plot top y=40, bottom y=460 => 0.7 px per unit. W45 (1385) deliberately has no value label. -->
+<svg width="960" height="510" viewBox="0 0 960 510">
+  <g stroke="#e4e7eb" stroke-width="1">
+    <line x1="90" x2="900" y1="460" y2="460" stroke="#9aa5b1"/>
+    <line x1="90" x2="900" y1="390" y2="390"/>
+    <line x1="90" x2="900" y1="320" y2="320"/>
+    <line x1="90" x2="900" y1="250" y2="250"/>
+    <line x1="90" x2="900" y1="180" y2="180"/>
+    <line x1="90" x2="900" y1="110" y2="110"/>
+    <line x1="90" x2="900" y1="40" y2="40"/>
+  </g>
+  <g font-size="12" fill="#616e7c" text-anchor="end">
+    <text x="80" y="464">1,000</text><text x="80" y="394">1,100</text><text x="80" y="324">1,200</text>
+    <text x="80" y="254">1,300</text><text x="80" y="184">1,400</text><text x="80" y="114">1,500</text><text x="80" y="44">1,600</text>
+  </g>
+  <g fill="#3b82c4">
+    <rect x="130" width="80" y="292" height="168"/>
+    <rect x="260" width="80" y="239.5" height="220.5"/>
+    <rect x="390" width="80" y="327" height="133"/>
+    <rect x="520" width="80" y="173" height="287"/>
+    <rect x="650" width="80" y="190.5" height="269.5"/>
+    <rect x="780" width="80" y="96" height="364"/>
+  </g>
+  <g font-size="13" fill="#1f2933" text-anchor="middle" font-weight="600">
+    <text x="170" y="284">1,240</text><text x="300" y="231">1,315</text><text x="430" y="319">1,190</text>
+    <text x="560" y="165">1,410</text><text x="820" y="88">1,520</text>
+  </g>
+  <g font-size="13" fill="#3e4c59" text-anchor="middle">
+    <text x="170" y="482">W41</text><text x="300" y="482">W42</text><text x="430" y="482">W43</text>
+    <text x="560" y="482">W44</text><text x="690" y="482">W45</text><text x="820" y="482">W46</text>
+  </g>
+</svg>
+</body></html>

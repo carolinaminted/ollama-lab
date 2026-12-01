@@ -1,0 +1,186 @@
+{
+  "A": {
+    "model": "architect-nemosuper-noprompt",
+    "run": 2,
+    "metrics": [
+      {
+        "turn": "Q1",
+        "wall_s": 72.8,
+        "out_tokens": 3139,
+        "tok_per_s": 52.6,
+        "prompt_eval_s": 3.62,
+        "load_s": 9.51
+      },
+      {
+        "turn": "Q2",
+        "wall_s": 99.83,
+        "out_tokens": 5222,
+        "tok_per_s": 53.3,
+        "prompt_eval_s": 1.83,
+        "load_s": 0.0
+      },
+      {
+        "turn": "Q3",
+        "wall_s": 41.83,
+        "out_tokens": 2215,
+        "tok_per_s": 55.3,
+        "prompt_eval_s": 1.77,
+        "load_s": 0.0
+      },
+      {
+        "turn": "Q4",
+        "wall_s": 123.2,
+        "out_tokens": 7544,
+        "tok_per_s": 61.9,
+        "prompt_eval_s": 1.29,
+        "load_s": 0.0
+      },
+      {
+        "turn": "Q5",
+        "wall_s": 41.69,
+        "out_tokens": 2041,
+        "tok_per_s": 51.8,
+        "prompt_eval_s": 2.31,
+        "load_s": 0.01
+      }
+    ]
+  },
+  "B": {
+    "model": "architect-nemosuper",
+    "run": 1,
+    "metrics": [
+      {
+        "turn": "Q1",
+        "wall_s": 86.15,
+        "out_tokens": 3932,
+        "tok_per_s": 54.8,
+        "prompt_eval_s": 4.25,
+        "load_s": 10.2
+      },
+      {
+        "turn": "Q2",
+        "wall_s": 85.69,
+        "out_tokens": 4682,
+        "tok_per_s": 55.4,
+        "prompt_eval_s": 1.14,
+        "load_s": 0.01
+      },
+      {
+        "turn": "Q3",
+        "wall_s": 61.75,
+        "out_tokens": 3492,
+        "tok_per_s": 57.3,
+        "prompt_eval_s": 0.84,
+        "load_s": 0.02
+      },
+      {
+        "turn": "Q4",
+        "wall_s": 34.02,
+        "out_tokens": 1691,
+        "tok_per_s": 51.2,
+        "prompt_eval_s": 0.98,
+        "load_s": 0.02
+      },
+      {
+        "turn": "Q5",
+        "wall_s": 52.67,
+        "out_tokens": 2618,
+        "tok_per_s": 50.4,
+        "prompt_eval_s": 0.73,
+        "load_s": 0.0
+      }
+    ]
+  },
+  "C": {
+    "model": "architect-nemosuper-noprompt",
+    "run": 1,
+    "metrics": [
+      {
+        "turn": "Q1",
+        "wall_s": 71.84,
+        "out_tokens": 3041,
+        "tok_per_s": 53.9,
+        "prompt_eval_s": 4.41,
+        "load_s": 10.98
+      },
+      {
+        "turn": "Q2",
+        "wall_s": 95.64,
+        "out_tokens": 4861,
+        "tok_per_s": 51.8,
+        "prompt_eval_s": 1.77,
+        "load_s": 0.01
+      },
+      {
+        "turn": "Q3",
+        "wall_s": 58.4,
+        "out_tokens": 3075,
+        "tok_per_s": 54.3,
+        "prompt_eval_s": 1.75,
+        "load_s": 0.01
+      },
+      {
+        "turn": "Q4",
+        "wall_s": 97.72,
+        "out_tokens": 5680,
+        "tok_per_s": 58.9,
+        "prompt_eval_s": 1.2,
+        "load_s": 0.0
+      },
+      {
+        "turn": "Q5",
+        "wall_s": 42.25,
+        "out_tokens": 2237,
+        "tok_per_s": 57.5,
+        "prompt_eval_s": 3.36,
+        "load_s": 0.0
+      }
+    ]
+  },
+  "D": {
+    "model": "architect-nemosuper",
+    "run": 2,
+    "metrics": [
+      {
+        "turn": "Q1",
+        "wall_s": 88.95,
+        "out_tokens": 4100,
+        "tok_per_s": 56.7,
+        "prompt_eval_s": 4.55,
+        "load_s": 12.15
+      },
+      {
+        "turn": "Q2",
+        "wall_s": 92.14,
+        "out_tokens": 4820,
+        "tok_per_s": 52.9,
+        "prompt_eval_s": 0.95,
+        "load_s": 0.02
+      },
+      {
+        "turn": "Q3",
+        "wall_s": 51.13,
+        "out_tokens": 2792,
+        "tok_per_s": 55.6,
+        "prompt_eval_s": 0.95,
+        "load_s": 0.0
+      },
+      {
+        "turn": "Q4",
+        "wall_s": 26.13,
+        "out_tokens": 1360,
+        "tok_per_s": 54.1,
+        "prompt_eval_s": 0.98,
+        "load_s": 0.01
+      },
+      {
+        "turn": "Q5",
+        "wall_s": 42.81,
+        "out_tokens": 2370,
+        "tok_per_s": 56.0,
+        "prompt_eval_s": 0.5,
+        "load_s": 0.02
+      }
+    ]
+  }
+}

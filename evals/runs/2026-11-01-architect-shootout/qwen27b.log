@@ -1,0 +1,37 @@
+[A] architect-scout run 2
+    Q1: 1935 tok, 36.9 tok/s, 56.85s
+    Q2: 4400 tok, 40.3 tok/s, 112.05s
+    Q3: 2733 tok, 38.5 tok/s, 74.62s
+    Q4: 1324 tok, 35.6 tok/s, 40.53s
+    Q5: 3242 tok, 38.3 tok/s, 86.24s
+[B] architect-qwen27b-noprompt run 2
+    Q1: 3025 tok, 36.9 tok/s, 83.87s
+    Q2: 6140 tok, 39.8 tok/s, 158.11s
+    Q3: 5674 tok, 38.4 tok/s, 154.42s
+    Q4: 2282 tok, 33.8 tok/s, 76.16s
+    Q5: 4089 tok, 38.2 tok/s, 108.9s
+[C] architect-qwen27b-noprompt run 1
+    Q1: 2479 tok, 37.0 tok/s, 67.14s
+    Q2: 6611 tok, 38.3 tok/s, 176.12s
+    Q3: 3701 tok, 40.0 tok/s, 98.82s
+    Q4: 1866 tok, 36.4 tok/s, 56.79s
+    Q5: 3154 tok, 40.9 tok/s, 78.62s
+[D] architect-qwen27b run 2
+    Q1: 2098 tok, 36.0 tok/s, 59.6s
+    Q2: 2826 tok, 38.9 tok/s, 75.28s
+    Q3: 4093 tok, 38.7 tok/s, 108.0s
+    Q4: 1548 tok, 35.5 tok/s, 48.66s
+    Q5: 3688 tok, 38.4 tok/s, 97.73s
+[E] architect-qwen27b run 1
+    Q1: 2322 tok, 35.8 tok/s, 65.02s
+    Q2: 3857 tok, 38.7 tok/s, 102.59s
+    Q3: 3708 tok, 38.5 tok/s, 99.63s
+    Q4: 1994 tok, 36.2 tok/s, 59.67s
+    Q5: 2911 tok, 39.8 tok/s, 75.93s
+[F] architect-scout run 1
+    Q1: 2159 tok, 36.8 tok/s, 62.92s
+    Q2: 4991 tok, 38.7 tok/s, 131.6s
+    Q3: 2777 tok, 37.7 tok/s, 77.33s
+    Q4: 1485 tok, 34.8 tok/s, 45.73s
+    Q5: 2527 tok, 37.2 tok/s, 69.48s
+wrote 6 transcripts to /private/tmp/claude-501/-Users-jhh-Codebase-jhh-ai-ollama/a5a55bec-8526-4757-9b93-2c434cdab578/scratchpad/architect-2026-11-01/qwen27b/transcripts; mapping in evals/.mappings/architect-2026-11-01-qwen27b.json

@@ -1,0 +1,370 @@
+{
+  "A": {
+    "model": "spark-chat-mimo-noprompt",
+    "run": 2,
+    "metrics": [
+      {
+        "turn": "Q1",
+        "wall_s": 2.37,
+        "out_tokens": 116,
+        "tok_per_s": 77.5,
+        "prompt_eval_s": 0.04,
+        "load_s": 0.82
+      },
+      {
+        "turn": "Q2",
+        "wall_s": 4.5,
+        "out_tokens": 327,
+        "tok_per_s": 74.4,
+        "prompt_eval_s": 0.1,
+        "load_s": 0.0
+      },
+      {
+        "turn": "Q3",
+        "wall_s": 2.82,
+        "out_tokens": 199,
+        "tok_per_s": 73.7,
+        "prompt_eval_s": 0.11,
+        "load_s": 0.0
+      },
+      {
+        "turn": "Q4",
+        "wall_s": 2.39,
+        "out_tokens": 175,
+        "tok_per_s": 74.3,
+        "prompt_eval_s": 0.03,
+        "load_s": 0.0
+      },
+      {
+        "turn": "Q5",
+        "wall_s": 3.4,
+        "out_tokens": 243,
+        "tok_per_s": 72.3,
+        "prompt_eval_s": 0.02,
+        "load_s": 0.0
+      }
+    ]
+  },
+  "B": {
+    "model": "spark-chat-mimo-noprompt",
+    "run": 1,
+    "metrics": [
+      {
+        "turn": "Q1",
+        "wall_s": 1.02,
+        "out_tokens": 68,
+        "tok_per_s": 74.7,
+        "prompt_eval_s": 0.1,
+        "load_s": 0.0
+      },
+      {
+        "turn": "Q2",
+        "wall_s": 4.35,
+        "out_tokens": 306,
+        "tok_per_s": 72.3,
+        "prompt_eval_s": 0.11,
+        "load_s": 0.0
+      },
+      {
+        "turn": "Q3",
+        "wall_s": 2.45,
+        "out_tokens": 168,
+        "tok_per_s": 72.4,
+        "prompt_eval_s": 0.12,
+        "load_s": 0.0
+      },
+      {
+        "turn": "Q4",
+        "wall_s": 3.76,
+        "out_tokens": 262,
+        "tok_per_s": 70.5,
+        "prompt_eval_s": 0.03,
+        "load_s": 0.0
+      },
+      {
+        "turn": "Q5",
+        "wall_s": 3.93,
+        "out_tokens": 276,
+        "tok_per_s": 70.9,
+        "prompt_eval_s": 0.03,
+        "load_s": 0.0
+      }
+    ]
+  },
+  "C": {
+    "model": "spark-chat-e4b-noprompt",
+    "run": 1,
+    "metrics": [
+      {
+        "turn": "Q1",
+        "wall_s": 6.16,
+        "out_tokens": 39,
+        "tok_per_s": 106.0,
+        "prompt_eval_s": 0.46,
+        "load_s": 5.33
+      },
+      {
+        "turn": "Q2",
+        "wall_s": 0.77,
+        "out_tokens": 60,
+        "tok_per_s": 105.7,
+        "prompt_eval_s": 0.19,
+        "load_s": 0.0
+      },
+      {
+        "turn": "Q3",
+        "wall_s": 0.55,
+        "out_tokens": 49,
+        "tok_per_s": 106.1,
+        "prompt_eval_s": 0.09,
+        "load_s": 0.0
+      },
+      {
+        "turn": "Q4",
+        "wall_s": 0.68,
+        "out_tokens": 56,
+        "tok_per_s": 104.7,
+        "prompt_eval_s": 0.14,
+        "load_s": 0.0
+      },
+      {
+        "turn": "Q5",
+        "wall_s": 1.42,
+        "out_tokens": 135,
+        "tok_per_s": 103.7,
+        "prompt_eval_s": 0.11,
+        "load_s": 0.0
+      }
+    ]
+  },
+  "D": {
+    "model": "spark-chat-mimo",
+    "run": 2,
+    "metrics": [
+      {
+        "turn": "Q1",
+        "wall_s": 3.78,
+        "out_tokens": 34,
+        "tok_per_s": 63.6,
+        "prompt_eval_s": 1.68,
+        "load_s": 1.01
+      },
+      {
+        "turn": "Q2",
+        "wall_s": 3.86,
+        "out_tokens": 266,
+        "tok_per_s": 71.9,
+        "prompt_eval_s": 0.15,
+        "load_s": 0.0
+      },
+      {
+        "turn": "Q3",
+        "wall_s": 2.39,
+        "out_tokens": 166,
+        "tok_per_s": 73.2,
+        "prompt_eval_s": 0.11,
+        "load_s": 0.0
+      },
+      {
+        "turn": "Q4",
+        "wall_s": 1.87,
+        "out_tokens": 131,
+        "tok_per_s": 73.4,
+        "prompt_eval_s": 0.08,
+        "load_s": 0.0
+      },
+      {
+        "turn": "Q5",
+        "wall_s": 2.65,
+        "out_tokens": 191,
+        "tok_per_s": 73.3,
+        "prompt_eval_s": 0.03,
+        "load_s": 0.0
+      }
+    ]
+  },
+  "E": {
+    "model": "spark-chat-e4b-noprompt",
+    "run": 2,
+    "metrics": [
+      {
+        "turn": "Q1",
+        "wall_s": 0.43,
+        "out_tokens": 40,
+        "tok_per_s": 100.0,
+        "prompt_eval_s": 0.02,
+        "load_s": 0.0
+      },
+      {
+        "turn": "Q2",
+        "wall_s": 0.52,
+        "out_tokens": 44,
+        "tok_per_s": 100.2,
+        "prompt_eval_s": 0.08,
+        "load_s": 0.0
+      },
+      {
+        "turn": "Q3",
+        "wall_s": 0.74,
+        "out_tokens": 65,
+        "tok_per_s": 99.6,
+        "prompt_eval_s": 0.08,
+        "load_s": 0.0
+      },
+      {
+        "turn": "Q4",
+        "wall_s": 0.46,
+        "out_tokens": 41,
+        "tok_per_s": 99.9,
+        "prompt_eval_s": 0.05,
+        "load_s": 0.0
+      },
+      {
+        "turn": "Q5",
+        "wall_s": 0.73,
+        "out_tokens": 67,
+        "tok_per_s": 99.6,
+        "prompt_eval_s": 0.05,
+        "load_s": 0.0
+      }
+    ]
+  },
+  "F": {
+    "model": "spark-chat-mimo",
+    "run": 1,
+    "metrics": [
+      {
+        "turn": "Q1",
+        "wall_s": 0.85,
+        "out_tokens": 58,
+        "tok_per_s": 75.2,
+        "prompt_eval_s": 0.07,
+        "load_s": 0.0
+      },
+      {
+        "turn": "Q2",
+        "wall_s": 3.64,
+        "out_tokens": 254,
+        "tok_per_s": 72.0,
+        "prompt_eval_s": 0.1,
+        "load_s": 0.0
+      },
+      {
+        "turn": "Q3",
+        "wall_s": 2.79,
+        "out_tokens": 191,
+        "tok_per_s": 72.0,
+        "prompt_eval_s": 0.13,
+        "load_s": 0.0
+      },
+      {
+        "turn": "Q4",
+        "wall_s": 1.65,
+        "out_tokens": 112,
+        "tok_per_s": 69.5,
+        "prompt_eval_s": 0.03,
+        "load_s": 0.0
+      },
+      {
+        "turn": "Q5",
+        "wall_s": 2.69,
+        "out_tokens": 193,
+        "tok_per_s": 72.9,
+        "prompt_eval_s": 0.03,
+        "load_s": 0.0
+      }
+    ]
+  },
+  "G": {
+    "model": "spark-chat-e4b",
+    "run": 2,
+    "metrics": [
+      {
+        "turn": "Q1",
+        "wall_s": 0.48,
+        "out_tokens": 31,
+        "tok_per_s": 99.7,
+        "prompt_eval_s": 0.16,
+        "load_s": 0.0
+      },
+      {
+        "turn": "Q2",
+        "wall_s": 0.57,
+        "out_tokens": 47,
+        "tok_per_s": 97.5,
+        "prompt_eval_s": 0.08,
+        "load_s": 0.0
+      },
+      {
+        "turn": "Q3",
+        "wall_s": 1.23,
+        "out_tokens": 113,
+        "tok_per_s": 99.4,
+        "prompt_eval_s": 0.09,
+        "load_s": 0.0
+      },
+      {
+        "turn": "Q4",
+        "wall_s": 0.75,
+        "out_tokens": 70,
+        "tok_per_s": 100.5,
+        "prompt_eval_s": 0.05,
+        "load_s": 0.0
+      },
+      {
+        "turn": "Q5",
+        "wall_s": 0.92,
+        "out_tokens": 89,
+        "tok_per_s": 102.9,
+        "prompt_eval_s": 0.05,
+        "load_s": 0.0
+      }
+    ]
+  },
+  "H": {
+    "model": "spark-chat-e4b",
+    "run": 1,
+    "metrics": [
+      {
+        "turn": "Q1",
+        "wall_s": 0.4,
+        "out_tokens": 41,
+        "tok_per_s": 107.0,
+        "prompt_eval_s": 0.01,
+        "load_s": 0.0
+      },
+      {
+        "turn": "Q2",
+        "wall_s": 0.52,
+        "out_tokens": 43,
+        "tok_per_s": 99.5,
+        "prompt_eval_s": 0.08,
+        "load_s": 0.0
+      },
+      {
+        "turn": "Q3",
+        "wall_s": 0.99,
+        "out_tokens": 88,
+        "tok_per_s": 97.7,
+        "prompt_eval_s": 0.08,
+        "load_s": 0.0
+      },
+      {
+        "turn": "Q4",
+        "wall_s": 0.7,
+        "out_tokens": 65,
+        "tok_per_s": 101.7,
+        "prompt_eval_s": 0.05,
+        "load_s": 0.0
+      },
+      {
+        "turn": "Q5",
+        "wall_s": 0.76,
+        "out_tokens": 73,
+        "tok_per_s": 102.7,
+        "prompt_eval_s": 0.05,
+        "load_s": 0.0
+      }
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+[A] architect-nemosuper run 2
+    Q1: 3159 tok, 56.6 tok/s, 66.84s
+    Q2: 4760 tok, 54.3 tok/s, 88.72s
+    Q3: 2594 tok, 66.3 tok/s, 40.19s
+    Q4: 1097 tok, 59.5 tok/s, 19.04s
+    Q5: 2351 tok, 55.8 tok/s, 42.62s
+[B] architect-nemosuper run 1
+    Q1: 3039 tok, 59.2 tok/s, 51.34s
+    Q2: 4825 tok, 57.4 tok/s, 85.19s
+    Q3: 2352 tok, 58.0 tok/s, 41.5s
+    Q4: 1952 tok, 57.0 tok/s, 35.12s
+    Q5: 1866 tok, 54.1 tok/s, 35.29s
+[C] architect-nemosuper-noprompt run 2
+    Q1: 2684 tok, 53.9 tok/s, 60.35s
+    Q2: 6541 tok, 52.8 tok/s, 125.58s
+    Q3: 3320 tok, 58.2 tok/s, 58.6s
+    Q4: 1438 tok, 52.9 tok/s, 28.28s
+    Q5: 2651 tok, 55.9 tok/s, 48.11s
+[D] architect-nemosuper-noprompt run 1
+    Q1: 2613 tok, 54.3 tok/s, 48.11s
+    Q2: 6118 tok, 54.9 tok/s, 113.14s
+    Q3: 3375 tok, 59.8 tok/s, 57.9s
+    Q4: 7835 tok, 63.8 tok/s, 123.82s
+    Q5: 1897 tok, 54.0 tok/s, 37.38s
+wrote 4 transcripts to /private/tmp/claude-501/-Users-jhh-Codebase-jhh-ai-ollama/a5a55bec-8526-4757-9b93-2c434cdab578/scratchpad/architect-2026-11-01/nemosuper/transcripts; mapping in evals/.mappings/architect-2026-11-01-nemosuper.json

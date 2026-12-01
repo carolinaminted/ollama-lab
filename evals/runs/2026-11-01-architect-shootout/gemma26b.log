@@ -1,0 +1,25 @@
+[A] architect-gemma26b run 1
+    Q1: 2082 tok, 109.7 tok/s, 20.85s
+    Q2: 3112 tok, 107.3 tok/s, 29.51s
+    Q3: 1747 tok, 116.9 tok/s, 15.45s
+    Q4: 1356 tok, 115.5 tok/s, 12.03s
+    Q5: 1708 tok, 117.5 tok/s, 14.79s
+[B] architect-gemma26b-noprompt run 2
+    Q1: 2112 tok, 122.7 tok/s, 17.4s
+    Q2: 2709 tok, 113.7 tok/s, 24.3s
+    Q3: 1940 tok, 118.3 tok/s, 16.93s
+    Q4: 2602 tok, 123.8 tok/s, 21.42s
+    Q5: 1791 tok, 108.8 tok/s, 17.09s
+[C] architect-gemma26b run 2
+    Q1: 1829 tok, 114.5 tok/s, 16.29s
+    Q2: 2469 tok, 112.3 tok/s, 22.34s
+    Q3: 1479 tok, 111.0 tok/s, 13.74s
+    Q4: 1533 tok, 111.2 tok/s, 14.07s
+    Q5: 2098 tok, 115.1 tok/s, 18.56s
+[D] architect-gemma26b-noprompt run 1
+    Q1: 2182 tok, 126.0 tok/s, 17.48s
+    Q2: 2964 tok, 115.9 tok/s, 26.05s
+    Q3: 2000 tok, 114.7 tok/s, 17.92s
+    Q4: 2306 tok, 121.1 tok/s, 19.41s
+    Q5: 1997 tok, 112.2 tok/s, 18.34s
+wrote 4 transcripts to /private/tmp/claude-501/-Users-jhh-Codebase-jhh-ai-ollama/a5a55bec-8526-4757-9b93-2c434cdab578/scratchpad/architect-2026-11-01/gemma26b/transcripts; mapping in evals/.mappings/architect-2026-11-01-gemma26b.json

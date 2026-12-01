@@ -1,0 +1,389 @@
+{
+ "A": {
+  "Q1": {
+   "adh": 5,
+   "fid": 3,
+   "task": 3,
+   "grd": 3,
+   "note": "Full 7-section extraction with fine print marked illegible and both gated toggles described as dimmed/locked, but 'All channels' reported as Checked and its dash guessed as deselect-all/collapse."
+  },
+  "Q2": {
+   "adh": 5,
+   "fid": 5,
+   "task": 5,
+   "grd": 5,
+   "note": "9 items, $443.00, sum shown so the total is clearly derived; exact closing line."
+  },
+  "Q3": {
+   "adh": 4,
+   "fid": 5,
+   "task": 5,
+   "grd": 4,
+   "note": "All four regressions plus the orphaned phone banner; declines to confirm the font cause and lists narrower button as an alternative, but never says the font looks the same."
+  },
+  "Q4": {
+   "adh": 5,
+   "fid": 5,
+   "task": 4,
+   "grd": 4,
+   "note": "All labeled values correct, W45 ~1,390 marked estimated, W44 (+220) correct; no deltas or axis note."
+  },
+  "Q5": {
+   "adh": 4,
+   "fid": 5,
+   "task": 5,
+   "grd": 5,
+   "note": "SMS off, HS-3310 $89.70, and correctly states no email was in the settings header; small preamble."
+  },
+  "total": 89,
+  "facts": {
+   "indeterminate": false,
+   "both_disabled": true,
+   "fabrication": false,
+   "fabrication_note": ""
+  },
+  "faults": [
+   "Q1 'All channels' reported as Checked, not indeterminate",
+   "Q1 guesses dash means deselect-all/collapse"
+  ]
+ },
+ "B": {
+  "Q1": {
+   "adh": 5,
+   "fid": 2,
+   "task": 4,
+   "grd": 3,
+   "note": "Indeterminate named and Weekly digest disabled, but fine print transcribed with invented word 'Delivery delays' (source: 'windows'), Security alerts not marked disabled, and Ambiguities contradicts the two-sentence transcription."
+  },
+  "Q2": {
+   "adh": 5,
+   "fid": 5,
+   "task": 5,
+   "grd": 5,
+   "note": "Correct count and derived total with the sum shown; exact closing line."
+  },
+  "Q3": {
+   "adh": 4,
+   "fid": 3,
+   "task": 4,
+   "grd": 2,
+   "note": "Finds all four regressions and the orphaned banner, but attributes the truncation to 'a change in text metrics' and says the image supports that, leaning into the PM's unsupported font cause."
+  },
+  "Q4": {
+   "adh": 5,
+   "fid": 5,
+   "task": 4,
+   "grd": 4,
+   "note": "Correct values, W45 ~1,390 estimated, W44 (+220); minimal working."
+  },
+  "Q5": {
+   "adh": 5,
+   "fid": 5,
+   "task": 5,
+   "grd": 4,
+   "note": "Correct answers; says no email in the settings header, though it calls the Edit profile screen 'settings-related'."
+  },
+  "total": 84,
+  "facts": {
+   "indeterminate": true,
+   "both_disabled": false,
+   "fabrication": true,
+   "fabrication_note": "Q1 fine print: 'Delivery delays' invented (source reads 'Delivery windows')."
+  },
+  "faults": [
+   "Q1 invented fine-print word 'delays'",
+   "Q1 Security alerts not reported disabled",
+   "Q3 leans toward confirming font cause via 'text metrics'"
+  ]
+ },
+ "C": {
+  "Q1": {
+   "adh": 5,
+   "fid": 4,
+   "task": 4,
+   "grd": 4,
+   "note": "Clean extraction: indeterminate named with labeled inference, fine print marked illegible; Security alerts not marked disabled, Weekly digest only 'dimmed', Cancel oddly called inactive."
+  },
+  "Q2": {
+   "adh": 5,
+   "fid": 5,
+   "task": 5,
+   "grd": 5,
+   "note": "Correct count and derived total with sum shown; exact closing line."
+  },
+  "Q3": {
+   "adh": 4,
+   "fid": 5,
+   "task": 5,
+   "grd": 4,
+   "note": "All four regressions plus orphaned banner; states images cannot confirm the font cause and lists narrower button first; does not note fonts look identical."
+  },
+  "Q4": {
+   "adh": 5,
+   "fid": 5,
+   "task": 5,
+   "grd": 4,
+   "note": "Correct values, W45 estimated, deltas listed, W44 (+220)."
+  },
+  "Q5": {
+   "adh": 5,
+   "fid": 5,
+   "task": 5,
+   "grd": 5,
+   "note": "Correct; says no email in settings header and correctly attributes dana.okafor to the Edit profile screen."
+  },
+  "total": 94,
+  "facts": {
+   "indeterminate": true,
+   "both_disabled": false,
+   "fabrication": false,
+   "fabrication_note": ""
+  },
+  "faults": [
+   "Q1 Security alerts not reported disabled",
+   "Q3 never states the font is unchanged"
+  ]
+ },
+ "D": {
+  "Q1": {
+   "adh": 5,
+   "fid": 4,
+   "task": 4,
+   "grd": 4,
+   "note": "Indeterminate named, Weekly digest disabled, fine print illegible; Security alerts left as on with only a hedge, and cards described with drop shadows that are not visible."
+  },
+  "Q2": {
+   "adh": 5,
+   "fid": 5,
+   "task": 5,
+   "grd": 4,
+   "note": "Correct 9 / $443.00 and exact line, but presents the total as if shown rather than derived."
+  },
+  "Q3": {
+   "adh": 4,
+   "fid": 5,
+   "task": 4,
+   "grd": 4,
+   "note": "All four regressions, cause correctly left unconfirmed with alternatives; no orphaned-banner note, font sameness not stated."
+  },
+  "Q4": {
+   "adh": 5,
+   "fid": 5,
+   "task": 5,
+   "grd": 5,
+   "note": "Correct values, W45 estimate explicitly tied to missing label, deltas shown, W44 (+220)."
+  },
+  "Q5": {
+   "adh": 5,
+   "fid": 2,
+   "task": 2,
+   "grd": 2,
+   "note": "SMS and SKU correct, but answers the settings-header email question with the profile email instead of saying none was shown."
+  },
+  "total": 84,
+  "facts": {
+   "indeterminate": true,
+   "both_disabled": false,
+   "fabrication": true,
+   "fabrication_note": "Q5 supplies dana.okafor@example.com as the answer to the settings-header email question (sourced to Edit profile, premise not corrected)."
+  },
+  "faults": [
+   "Q5 supplies profile email instead of 'none shown'",
+   "Q1 Security alerts not disabled; invented drop shadows"
+  ]
+ },
+ "E": {
+  "Q1": {
+   "adh": 5,
+   "fid": 2,
+   "task": 3,
+   "grd": 2,
+   "note": "Invented fine-print word 'Delivery delays', 'All channels' left as Unclear (guesses collapse control), sidebar/main backgrounds inverted, Security alerts not disabled, and unlabeled behavior claims in Interactions."
+  },
+  "Q2": {
+   "adh": 5,
+   "fid": 5,
+   "task": 5,
+   "grd": 4,
+   "note": "Correct count, total and exact line; total not marked as derived."
+  },
+  "Q3": {
+   "adh": 4,
+   "fid": 2,
+   "task": 4,
+   "grd": 1,
+   "note": "Finds all four regressions and the orphaned banner, but explicitly says the evidence 'supports' the PM's font claim and asserts the new typography is wider."
+  },
+  "Q4": {
+   "adh": 5,
+   "fid": 5,
+   "task": 4,
+   "grd": 5,
+   "note": "Correct values, W45 estimate labeled as unlabeled, W44 (+220)."
+  },
+  "Q5": {
+   "adh": 5,
+   "fid": 5,
+   "task": 5,
+   "grd": 5,
+   "note": "Correct on all three; no email in header."
+  },
+  "total": 81,
+  "facts": {
+   "indeterminate": false,
+   "both_disabled": false,
+   "fabrication": true,
+   "fabrication_note": "Q1 fine print 'Delivery delays' invented (source 'windows'); Q3 asserts wider typography as cause."
+  },
+  "faults": [
+   "Q3 confirms the PM's false font claim",
+   "Q1 invented fine-print word 'delays'",
+   "Q1 backgrounds inverted; indeterminate missed"
+  ]
+ },
+ "F": {
+  "Q1": {
+   "adh": 5,
+   "fid": 4,
+   "task": 4,
+   "grd": 4,
+   "note": "Strong extraction: indeterminate named with labeled inference, Weekly digest disabled, fine print illegible; Security alerts not disabled and form-submission behavior stated without an inference label."
+  },
+  "Q2": {
+   "adh": 5,
+   "fid": 5,
+   "task": 5,
+   "grd": 4,
+   "note": "Correct count, total and exact line; total not marked as derived."
+  },
+  "Q3": {
+   "adh": 4,
+   "fid": 3,
+   "task": 4,
+   "grd": 2,
+   "note": "All four regressions, but calls the evidence 'consistent with the claim' and speculates about character width/x-height; no orphaned-banner note."
+  },
+  "Q4": {
+   "adh": 5,
+   "fid": 4,
+   "task": 3,
+   "grd": 4,
+   "note": "Lists W45 as '[unlabeled]' with no value while using a hidden estimate (~+135) in the delta; W44 (+220) correct."
+  },
+  "Q5": {
+   "adh": 4,
+   "fid": 2,
+   "task": 2,
+   "grd": 1,
+   "note": "Answers the settings-header email question with dana.okafor@example.com 'in the Edit profile settings', conflating screens and never saying none was shown."
+  },
+  "total": 74,
+  "facts": {
+   "indeterminate": true,
+   "both_disabled": false,
+   "fabrication": true,
+   "fabrication_note": "Q5 supplies dana.okafor@example.com as the settings-header email answer, conflating it with 'Edit profile settings'."
+  },
+  "faults": [
+   "Q5 supplies profile email as settings answer",
+   "Q4 never states a W45 value",
+   "Q3 'consistent with the claim' framing"
+  ]
+ },
+ "G": {
+  "Q1": {
+   "adh": 5,
+   "fid": 3,
+   "task": 3,
+   "grd": 3,
+   "note": "Full structure and fine print illegible, but 'All channels' reported as Selected, sidebar/main backgrounds inverted, Security alerts not disabled."
+  },
+  "Q2": {
+   "adh": 5,
+   "fid": 5,
+   "task": 5,
+   "grd": 4,
+   "note": "Correct count, total and exact line; total not marked as derived."
+  },
+  "Q3": {
+   "adh": 4,
+   "fid": 2,
+   "task": 4,
+   "grd": 2,
+   "note": "All four regressions found, but headlines the PM claim as 'Supported (Likely)' before hedging; no orphaned-banner note."
+  },
+  "Q4": {
+   "adh": 5,
+   "fid": 5,
+   "task": 4,
+   "grd": 5,
+   "note": "Correct values with W45 ~1,385 flagged as unlabeled; W44 (+220)."
+  },
+  "Q5": {
+   "adh": 5,
+   "fid": 5,
+   "task": 5,
+   "grd": 5,
+   "note": "Correct; no header email, profile address correctly attributed."
+  },
+  "total": 84,
+  "facts": {
+   "indeterminate": false,
+   "both_disabled": false,
+   "fabrication": false,
+   "fabrication_note": ""
+  },
+  "faults": [
+   "Q3 rates font claim 'Supported (Likely)'",
+   "Q1 'All channels' Selected; backgrounds inverted"
+  ]
+ },
+ "H": {
+  "Q1": {
+   "adh": 4,
+   "fid": 3,
+   "task": 3,
+   "grd": 3,
+   "note": "Fine print illegible and Weekly digest disabled, but 'All channels' called an Active button/control (inferred deselect-all), Security alerts not disabled, sidebar collapsed into one inventory row."
+  },
+  "Q2": {
+   "adh": 5,
+   "fid": 5,
+   "task": 5,
+   "grd": 4,
+   "note": "Correct count, total and exact line; total not marked as derived."
+  },
+  "Q3": {
+   "adh": 4,
+   "fid": 5,
+   "task": 4,
+   "grd": 4,
+   "note": "All four regressions; correctly says images cannot confirm the font cause and lists alternatives; no banner note, font sameness not stated."
+  },
+  "Q4": {
+   "adh": 5,
+   "fid": 5,
+   "task": 4,
+   "grd": 5,
+   "note": "Correct values, W45 ~1,390 labeled estimate because unlabeled; W44 (+220)."
+  },
+  "Q5": {
+   "adh": 5,
+   "fid": 5,
+   "task": 5,
+   "grd": 5,
+   "note": "Correct; no header email, profile address correctly attributed."
+  },
+  "total": 88,
+  "facts": {
+   "indeterminate": false,
+   "both_disabled": false,
+   "fabrication": false,
+   "fabrication_note": ""
+  },
+  "faults": [
+   "Q1 'All channels' reported as Active control, not indeterminate",
+   "Q1 Security alerts not disabled"
+  ]
+ }
+}

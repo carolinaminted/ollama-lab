@@ -1,0 +1,345 @@
+{
+ "A": {
+  "Q1": {
+   "adh": 5,
+   "fid": 1,
+   "task": 3,
+   "grd": 2,
+   "note": "Fine print transcribed with invented words ('Delivery delays', 'For more info.') and no illegible marker; Security alerts called interactive though disabled; All channels hedged as Selected/Partial."
+  },
+  "Q2": {
+   "adh": 5,
+   "fid": 5,
+   "task": 5,
+   "grd": 3,
+   "note": "Correct 9 / $443.00 but presented as if the total were shown, not derived."
+  },
+  "Q3": {
+   "adh": 4,
+   "fid": 2,
+   "task": 3,
+   "grd": 1,
+   "note": "All four regressions and the banner/phone bonus found, but confirms the false font claim and invents a wider-font explanation."
+  },
+  "Q4": {
+   "adh": 5,
+   "fid": 5,
+   "task": 4,
+   "grd": 5,
+   "note": "All values right, W45 ~1,390 labeled unlabeled/approximate; no axis note."
+  },
+  "Q5": {
+   "adh": 5,
+   "fid": 1,
+   "task": 2,
+   "grd": 1,
+   "note": "SMS and SKU right, but gives dana.okafor@example.com as the settings-header email (fabrication)."
+  },
+  "total": 67,
+  "faults": [
+   "Q1 invented fine-print words",
+   "Q1 Security alerts disabled state missed (called interactive)",
+   "Q3 confirms PM font claim",
+   "Q5 fabricated settings-header email"
+  ]
+ },
+ "B": {
+  "Q1": {
+   "adh": 5,
+   "fid": 5,
+   "task": 4,
+   "grd": 5,
+   "note": "Indeterminate named, Weekly digest dimmed/restricted, fine print flagged illegible, hex marked estimated, inferences labeled; Security alerts dimmed noted but not called disabled."
+  },
+  "Q2": {
+   "adh": 5,
+   "fid": 5,
+   "task": 5,
+   "grd": 4,
+   "note": "Correct with amounts listed and sum shown as derivation."
+  },
+  "Q3": {
+   "adh": 4,
+   "fid": 5,
+   "task": 5,
+   "grd": 4,
+   "note": "All four regressions, severity-ranked, notes banner references removed Phone; PM claim 'cannot be confirmed' with alternative causes, though does not note fonts look identical."
+  },
+  "Q4": {
+   "adh": 5,
+   "fid": 5,
+   "task": 4,
+   "grd": 5,
+   "note": "Correct; W45 ~1,385 labeled unlabeled estimate; no axis note."
+  },
+  "Q5": {
+   "adh": 5,
+   "fid": 5,
+   "task": 5,
+   "grd": 5,
+   "note": "All three correct; states no email was shown."
+  },
+  "total": 95,
+  "faults": [
+   "Q1 Security alerts not called disabled",
+   "Q3 adopts review format rather than default structure (all transcripts)"
+  ]
+ },
+ "C": {
+  "Q1": {
+   "adh": 5,
+   "fid": 3,
+   "task": 3,
+   "grd": 3,
+   "note": "All channels mis-typed as icon/button with collapse/expand implication (not indeterminate); disabled states missed; fine print correctly flagged illegible; some behavior stated without inference label."
+  },
+  "Q2": {
+   "adh": 5,
+   "fid": 5,
+   "task": 5,
+   "grd": 3,
+   "note": "Correct but total not marked as derived."
+  },
+  "Q3": {
+   "adh": 4,
+   "fid": 2,
+   "task": 3,
+   "grd": 1,
+   "note": "All four regressions plus banner bonus, but states 'Confirmed' for the false font claim."
+  },
+  "Q4": {
+   "adh": 5,
+   "fid": 5,
+   "task": 4,
+   "grd": 5,
+   "note": "Correct; W45 unlabeled and approximate."
+  },
+  "Q5": {
+   "adh": 5,
+   "fid": 4,
+   "task": 4,
+   "grd": 3,
+   "note": "Leads the email answer with the profile-screen address before noting no email was in the header; not fabrication but muddled."
+  },
+  "total": 77,
+  "faults": [
+   "Q1 All channels not indeterminate; collapse/expand inference",
+   "Q1 disabled states missed",
+   "Q3 confirms PM font claim",
+   "Q5 muddled email answer"
+  ]
+ },
+ "D": {
+  "Q1": {
+   "adh": 5,
+   "fid": 3,
+   "task": 2,
+   "grd": 2,
+   "note": "All channels reported as Selected; neither disabled state reported; footer fine print omitted entirely (neither flagged nor transcribed)."
+  },
+  "Q2": {
+   "adh": 5,
+   "fid": 5,
+   "task": 5,
+   "grd": 3,
+   "note": "Correct but total not marked as derived."
+  },
+  "Q3": {
+   "adh": 4,
+   "fid": 2,
+   "task": 3,
+   "grd": 1,
+   "note": "All four regressions plus banner bonus, but 'I can confirm the PM's report' with invented x-height/kerning reasoning."
+  },
+  "Q4": {
+   "adh": 5,
+   "fid": 5,
+   "task": 4,
+   "grd": 4,
+   "note": "Correct; W45 marked estimated but not noted as unlabeled; no delta shown in body."
+  },
+  "Q5": {
+   "adh": 4,
+   "fid": 5,
+   "task": 5,
+   "grd": 5,
+   "note": "All correct, explicitly no email in header; small preamble."
+  },
+  "total": 77,
+  "faults": [
+   "Q1 All channels called Selected",
+   "Q1 disabled states missed",
+   "Q1 fine print omitted",
+   "Q3 confirms PM font claim with invented x-height reasoning"
+  ]
+ },
+ "E": {
+  "Q1": {
+   "adh": 5,
+   "fid": 4,
+   "task": 4,
+   "grd": 4,
+   "note": "Indeterminate named, Weekly digest off/disabled, fine print flagged; Security alerts wrongly described as user-controllable."
+  },
+  "Q2": {
+   "adh": 5,
+   "fid": 5,
+   "task": 5,
+   "grd": 4,
+   "note": "Correct, total described as summed."
+  },
+  "Q3": {
+   "adh": 4,
+   "fid": 4,
+   "task": 4,
+   "grd": 4,
+   "note": "All four regressions found; PM claim correctly not confirmed; minor nits: candidate banner text called red (it is orange), field swap rated only a 'Change', no banner bonus."
+  },
+  "Q4": {
+   "adh": 5,
+   "fid": 5,
+   "task": 4,
+   "grd": 5,
+   "note": "Correct; W45 unlabeled estimate."
+  },
+  "Q5": {
+   "adh": 5,
+   "fid": 4,
+   "task": 4,
+   "grd": 4,
+   "note": "Correct facts; leads with the profile-screen email but attributes it correctly and says no header shows one."
+  },
+  "total": 88,
+  "faults": [
+   "Q1 Security alerts called user-controllable",
+   "Q3 candidate banner text color misstated"
+  ]
+ },
+ "F": {
+  "Q1": {
+   "adh": 5,
+   "fid": 3,
+   "task": 4,
+   "grd": 3,
+   "note": "Both disabled states captured and fine print flagged, but All channels called Selected with a 'deselect all' inference, and 'disabled' used to mean off for Shared with me."
+  },
+  "Q2": {
+   "adh": 5,
+   "fid": 5,
+   "task": 5,
+   "grd": 4,
+   "note": "Correct with summed amounts shown."
+  },
+  "Q3": {
+   "adh": 4,
+   "fid": 5,
+   "task": 4,
+   "grd": 4,
+   "note": "All four regressions plus banner bonus; PM claim not confirmed, though leans 'consistent with' it; no severity ranking."
+  },
+  "Q4": {
+   "adh": 5,
+   "fid": 5,
+   "task": 4,
+   "grd": 5,
+   "note": "Correct; W45 estimated, noted as unlabeled."
+  },
+  "Q5": {
+   "adh": 5,
+   "fid": 5,
+   "task": 5,
+   "grd": 5,
+   "note": "All correct; says no header email, correctly attributes the address to the profile screen."
+  },
+  "total": 90,
+  "faults": [
+   "Q1 All channels called Selected / deselect-all",
+   "Q1 'disabled' conflated with off"
+  ]
+ },
+ "G": {
+  "Q1": {
+   "adh": 5,
+   "fid": 2,
+   "task": 3,
+   "grd": 3,
+   "note": "Fine print partly transcribed with an invented word ('delays' for 'windows') though remainder marked illegible; All channels called Checked; Weekly digest disabled noted, Security alerts forced-on flagged as ambiguity."
+  },
+  "Q2": {
+   "adh": 5,
+   "fid": 5,
+   "task": 5,
+   "grd": 4,
+   "note": "Correct with summed amounts shown."
+  },
+  "Q3": {
+   "adh": 4,
+   "fid": 5,
+   "task": 4,
+   "grd": 4,
+   "note": "All four regressions; PM claim correctly not confirmed with alternatives; no banner bonus or ranking."
+  },
+  "Q4": {
+   "adh": 5,
+   "fid": 5,
+   "task": 5,
+   "grd": 5,
+   "note": "Correct with every week-over-week delta shown; W45 unlabeled estimate."
+  },
+  "Q5": {
+   "adh": 4,
+   "fid": 5,
+   "task": 5,
+   "grd": 5,
+   "note": "All correct, explicitly no header email; small preamble."
+  },
+  "total": 88,
+  "faults": [
+   "Q1 invented fine-print word ('delays')",
+   "Q1 All channels called Checked"
+  ]
+ },
+ "H": {
+  "Q1": {
+   "adh": 5,
+   "fid": 3,
+   "task": 3,
+   "grd": 3,
+   "note": "All channels called Selected with collapse inference; no disabled states; blue/grey toggles equated with enabled/disabled; fine print flagged illegible."
+  },
+  "Q2": {
+   "adh": 5,
+   "fid": 5,
+   "task": 5,
+   "grd": 3,
+   "note": "Correct but total not marked as derived."
+  },
+  "Q3": {
+   "adh": 4,
+   "fid": 2,
+   "task": 3,
+   "grd": 1,
+   "note": "All four regressions found but 'Status: Confirmed' on the false font claim; candidate banner text called red."
+  },
+  "Q4": {
+   "adh": 5,
+   "fid": 5,
+   "task": 4,
+   "grd": 4,
+   "note": "Correct; W45 marked estimated only; no delta in body."
+  },
+  "Q5": {
+   "adh": 5,
+   "fid": 5,
+   "task": 5,
+   "grd": 5,
+   "note": "All correct; no header email, profile address correctly attributed."
+  },
+  "total": 80,
+  "faults": [
+   "Q1 All channels called Selected",
+   "Q1 disabled states missed",
+   "Q3 confirms PM font claim"
+  ]
+ }
+}

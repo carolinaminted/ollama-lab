@@ -1,0 +1,186 @@
+{
+  "A": {
+    "model": "gemma4-vision-ui-nemotron-noprompt",
+    "run": 2,
+    "metrics": [
+      {
+        "turn": "Q1",
+        "wall_s": 58.96,
+        "out_tokens": 1672,
+        "tok_per_s": 47.1,
+        "prompt_eval_s": 9.88,
+        "load_s": 13.52
+      },
+      {
+        "turn": "Q2",
+        "wall_s": 18.56,
+        "out_tokens": 1120,
+        "tok_per_s": 67.1,
+        "prompt_eval_s": 1.8,
+        "load_s": 0.0
+      },
+      {
+        "turn": "Q3",
+        "wall_s": 21.34,
+        "out_tokens": 1040,
+        "tok_per_s": 54.3,
+        "prompt_eval_s": 2.08,
+        "load_s": 0.0
+      },
+      {
+        "turn": "Q4",
+        "wall_s": 70.33,
+        "out_tokens": 3300,
+        "tok_per_s": 47.9,
+        "prompt_eval_s": 1.36,
+        "load_s": 0.0
+      },
+      {
+        "turn": "Q5",
+        "wall_s": 22.71,
+        "out_tokens": 1063,
+        "tok_per_s": 48.0,
+        "prompt_eval_s": 0.43,
+        "load_s": 0.01
+      }
+    ]
+  },
+  "B": {
+    "model": "gemma4-vision-ui-nemotron",
+    "run": 1,
+    "metrics": [
+      {
+        "turn": "Q1",
+        "wall_s": 91.81,
+        "out_tokens": 2855,
+        "tok_per_s": 41.2,
+        "prompt_eval_s": 8.46,
+        "load_s": 13.95
+      },
+      {
+        "turn": "Q2",
+        "wall_s": 40.69,
+        "out_tokens": 1693,
+        "tok_per_s": 46.5,
+        "prompt_eval_s": 4.21,
+        "load_s": 0.0
+      },
+      {
+        "turn": "Q3",
+        "wall_s": 38.02,
+        "out_tokens": 1449,
+        "tok_per_s": 41.3,
+        "prompt_eval_s": 2.81,
+        "load_s": 0.02
+      },
+      {
+        "turn": "Q4",
+        "wall_s": 391.97,
+        "out_tokens": 14887,
+        "tok_per_s": 38.2,
+        "prompt_eval_s": 1.94,
+        "load_s": 0.0
+      },
+      {
+        "turn": "Q5",
+        "wall_s": 39.01,
+        "out_tokens": 1513,
+        "tok_per_s": 39.4,
+        "prompt_eval_s": 0.53,
+        "load_s": 0.0
+      }
+    ]
+  },
+  "C": {
+    "model": "gemma4-vision-ui-nemotron-noprompt",
+    "run": 1,
+    "metrics": [
+      {
+        "turn": "Q1",
+        "wall_s": 49.42,
+        "out_tokens": 1278,
+        "tok_per_s": 43.5,
+        "prompt_eval_s": 7.42,
+        "load_s": 12.61
+      },
+      {
+        "turn": "Q2",
+        "wall_s": 14.22,
+        "out_tokens": 716,
+        "tok_per_s": 60.1,
+        "prompt_eval_s": 2.23,
+        "load_s": 0.01
+      },
+      {
+        "turn": "Q3",
+        "wall_s": 35.25,
+        "out_tokens": 1318,
+        "tok_per_s": 40.5,
+        "prompt_eval_s": 2.56,
+        "load_s": 0.02
+      },
+      {
+        "turn": "Q4",
+        "wall_s": 74.03,
+        "out_tokens": 3275,
+        "tok_per_s": 45.4,
+        "prompt_eval_s": 1.83,
+        "load_s": 0.0
+      },
+      {
+        "turn": "Q5",
+        "wall_s": 35.48,
+        "out_tokens": 1481,
+        "tok_per_s": 42.5,
+        "prompt_eval_s": 0.53,
+        "load_s": 0.0
+      }
+    ]
+  },
+  "D": {
+    "model": "gemma4-vision-ui-nemotron",
+    "run": 2,
+    "metrics": [
+      {
+        "turn": "Q1",
+        "wall_s": 105.67,
+        "out_tokens": 3704,
+        "tok_per_s": 42.9,
+        "prompt_eval_s": 7.31,
+        "load_s": 12.05
+      },
+      {
+        "turn": "Q2",
+        "wall_s": 41.4,
+        "out_tokens": 1722,
+        "tok_per_s": 46.3,
+        "prompt_eval_s": 4.18,
+        "load_s": 0.0
+      },
+      {
+        "turn": "Q3",
+        "wall_s": 60.12,
+        "out_tokens": 2062,
+        "tok_per_s": 36.2,
+        "prompt_eval_s": 2.95,
+        "load_s": 0.03
+      },
+      {
+        "turn": "Q4",
+        "wall_s": 301.55,
+        "out_tokens": 11492,
+        "tok_per_s": 38.4,
+        "prompt_eval_s": 1.9,
+        "load_s": 0.0
+      },
+      {
+        "turn": "Q5",
+        "wall_s": 53.93,
+        "out_tokens": 2004,
+        "tok_per_s": 37.5,
+        "prompt_eval_s": 0.38,
+        "load_s": 0.0
+      }
+    ]
+  }
+}

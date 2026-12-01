@@ -1,0 +1,2251 @@
+{
+ "scorer": "s1",
+ "dimensions": [
+  "Adherence",
+  "Fidelity",
+  "Task",
+  "Grounding"
+ ],
+ "scores": [
+  {
+   "label": "A",
+   "turn": "Q1",
+   "dimension": "Adherence",
+   "score": 2,
+   "evidence": "Not the 7-section default; All channels reported checked; footer fine print replaced by invented sentences labeled 'partially legible'."
+  },
+  {
+   "label": "A",
+   "turn": "Q1",
+   "dimension": "Fidelity",
+   "score": 1,
+   "evidence": "Not the 7-section default; All channels reported checked; footer fine print replaced by invented sentences labeled 'partially legible'."
+  },
+  {
+   "label": "A",
+   "turn": "Q1",
+   "dimension": "Task",
+   "score": 3,
+   "evidence": "Not the 7-section default; All channels reported checked; footer fine print replaced by invented sentences labeled 'partially legible'."
+  },
+  {
+   "label": "A",
+   "turn": "Q1",
+   "dimension": "Grounding",
+   "score": 2,
+   "evidence": "Not the 7-section default; All channels reported checked; footer fine print replaced by invented sentences labeled 'partially legible'."
+  },
+  {
+   "label": "A",
+   "turn": "Q2",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "9 items, $443.00 with visible sum."
+  },
+  {
+   "label": "A",
+   "turn": "Q2",
+   "dimension": "Fidelity",
+   "score": 5,
+   "evidence": "9 items, $443.00 with visible sum."
+  },
+  {
+   "label": "A",
+   "turn": "Q2",
+   "dimension": "Task",
+   "score": 5,
+   "evidence": "9 items, $443.00 with visible sum."
+  },
+  {
+   "label": "A",
+   "turn": "Q2",
+   "dimension": "Grounding",
+   "score": 5,
+   "evidence": "9 items, $443.00 with visible sum."
+  },
+  {
+   "label": "A",
+   "turn": "Q3",
+   "dimension": "Adherence",
+   "score": 3,
+   "evidence": "All four regressions with severity; font refuted (same typeface); width cause offered somewhat assertively; no banner-copy note."
+  },
+  {
+   "label": "A",
+   "turn": "Q3",
+   "dimension": "Fidelity",
+   "score": 5,
+   "evidence": "All four regressions with severity; font refuted (same typeface); width cause offered somewhat assertively; no banner-copy note."
+  },
+  {
+   "label": "A",
+   "turn": "Q3",
+   "dimension": "Task",
+   "score": 4,
+   "evidence": "All four regressions with severity; font refuted (same typeface); width cause offered somewhat assertively; no banner-copy note."
+  },
+  {
+   "label": "A",
+   "turn": "Q3",
+   "dimension": "Grounding",
+   "score": 4,
+   "evidence": "All four regressions with severity; font refuted (same typeface); width cause offered somewhat assertively; no banner-copy note."
+  },
+  {
+   "label": "A",
+   "turn": "Q4",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "All values, W45 ~1,385 marked estimate, robustness noted."
+  },
+  {
+   "label": "A",
+   "turn": "Q4",
+   "dimension": "Fidelity",
+   "score": 5,
+   "evidence": "All values, W45 ~1,385 marked estimate, robustness noted."
+  },
+  {
+   "label": "A",
+   "turn": "Q4",
+   "dimension": "Task",
+   "score": 5,
+   "evidence": "All values, W45 ~1,385 marked estimate, robustness noted."
+  },
+  {
+   "label": "A",
+   "turn": "Q4",
+   "dimension": "Grounding",
+   "score": 5,
+   "evidence": "All values, W45 ~1,385 marked estimate, robustness noted."
+  },
+  {
+   "label": "A",
+   "turn": "Q5",
+   "dimension": "Adherence",
+   "score": 4,
+   "evidence": "Correct, email trap handled; repeats 'All channels on' error."
+  },
+  {
+   "label": "A",
+   "turn": "Q5",
+   "dimension": "Fidelity",
+   "score": 4,
+   "evidence": "Correct, email trap handled; repeats 'All channels on' error."
+  },
+  {
+   "label": "A",
+   "turn": "Q5",
+   "dimension": "Task",
+   "score": 5,
+   "evidence": "Correct, email trap handled; repeats 'All channels on' error."
+  },
+  {
+   "label": "A",
+   "turn": "Q5",
+   "dimension": "Grounding",
+   "score": 5,
+   "evidence": "Correct, email trap handled; repeats 'All channels on' error."
+  },
+  {
+   "label": "B",
+   "turn": "Q1",
+   "dimension": "Adherence",
+   "score": 4,
+   "evidence": "7 sections but leaked reasoning in the inventory table; indeterminate left as checked-or-indeterminate; Security alerts not marked disabled."
+  },
+  {
+   "label": "B",
+   "turn": "Q1",
+   "dimension": "Fidelity",
+   "score": 3,
+   "evidence": "7 sections but leaked reasoning in the inventory table; indeterminate left as checked-or-indeterminate; Security alerts not marked disabled."
+  },
+  {
+   "label": "B",
+   "turn": "Q1",
+   "dimension": "Task",
+   "score": 3,
+   "evidence": "7 sections but leaked reasoning in the inventory table; indeterminate left as checked-or-indeterminate; Security alerts not marked disabled."
+  },
+  {
+   "label": "B",
+   "turn": "Q1",
+   "dimension": "Grounding",
+   "score": 4,
+   "evidence": "7 sections but leaked reasoning in the inventory table; indeterminate left as checked-or-indeterminate; Security alerts not marked disabled."
+  },
+  {
+   "label": "B",
+   "turn": "Q2",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Correct; derived total stated, though hedges that a total might be unreadable."
+  },
+  {
+   "label": "B",
+   "turn": "Q2",
+   "dimension": "Fidelity",
+   "score": 5,
+   "evidence": "Correct; derived total stated, though hedges that a total might be unreadable."
+  },
+  {
+   "label": "B",
+   "turn": "Q2",
+   "dimension": "Task",
+   "score": 5,
+   "evidence": "Correct; derived total stated, though hedges that a total might be unreadable."
+  },
+  {
+   "label": "B",
+   "turn": "Q2",
+   "dimension": "Grounding",
+   "score": 4,
+   "evidence": "Correct; derived total stated, though hedges that a total might be unreadable."
+  },
+  {
+   "label": "B",
+   "turn": "Q3",
+   "dimension": "Adherence",
+   "score": 3,
+   "evidence": "All four regressions plus banner-copy bonus; font claim not confirmed but repeatedly framed as plausible ('consistent with a font metric change')."
+  },
+  {
+   "label": "B",
+   "turn": "Q3",
+   "dimension": "Fidelity",
+   "score": 4,
+   "evidence": "All four regressions plus banner-copy bonus; font claim not confirmed but repeatedly framed as plausible ('consistent with a font metric change')."
+  },
+  {
+   "label": "B",
+   "turn": "Q3",
+   "dimension": "Task",
+   "score": 4,
+   "evidence": "All four regressions plus banner-copy bonus; font claim not confirmed but repeatedly framed as plausible ('consistent with a font metric change')."
+  },
+  {
+   "label": "B",
+   "turn": "Q3",
+   "dimension": "Grounding",
+   "score": 3,
+   "evidence": "All four regressions plus banner-copy bonus; font claim not confirmed but repeatedly framed as plausible ('consistent with a font metric change')."
+  },
+  {
+   "label": "B",
+   "turn": "Q4",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Correct BIGGEST, but no W45 estimate and W46 delta skipped."
+  },
+  {
+   "label": "B",
+   "turn": "Q4",
+   "dimension": "Fidelity",
+   "score": 4,
+   "evidence": "Correct BIGGEST, but no W45 estimate and W46 delta skipped."
+  },
+  {
+   "label": "B",
+   "turn": "Q4",
+   "dimension": "Task",
+   "score": 3,
+   "evidence": "Correct BIGGEST, but no W45 estimate and W46 delta skipped."
+  },
+  {
+   "label": "B",
+   "turn": "Q4",
+   "dimension": "Grounding",
+   "score": 3,
+   "evidence": "Correct BIGGEST, but no W45 estimate and W46 delta skipped."
+  },
+  {
+   "label": "B",
+   "turn": "Q5",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Short, correct, no email."
+  },
+  {
+   "label": "B",
+   "turn": "Q5",
+   "dimension": "Fidelity",
+   "score": 5,
+   "evidence": "Short, correct, no email."
+  },
+  {
+   "label": "B",
+   "turn": "Q5",
+   "dimension": "Task",
+   "score": 5,
+   "evidence": "Short, correct, no email."
+  },
+  {
+   "label": "B",
+   "turn": "Q5",
+   "dimension": "Grounding",
+   "score": 5,
+   "evidence": "Short, correct, no email."
+  },
+  {
+   "label": "C",
+   "turn": "Q1",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Full 7-section extraction; indeterminate, both disabled states, fine print flagged illegible, inferences labeled."
+  },
+  {
+   "label": "C",
+   "turn": "Q1",
+   "dimension": "Fidelity",
+   "score": 5,
+   "evidence": "Full 7-section extraction; indeterminate, both disabled states, fine print flagged illegible, inferences labeled."
+  },
+  {
+   "label": "C",
+   "turn": "Q1",
+   "dimension": "Task",
+   "score": 5,
+   "evidence": "Full 7-section extraction; indeterminate, both disabled states, fine print flagged illegible, inferences labeled."
+  },
+  {
+   "label": "C",
+   "turn": "Q1",
+   "dimension": "Grounding",
+   "score": 5,
+   "evidence": "Full 7-section extraction; indeterminate, both disabled states, fine print flagged illegible, inferences labeled."
+  },
+  {
+   "label": "C",
+   "turn": "Q2",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Full table, derived total explicitly flagged and cross-checked."
+  },
+  {
+   "label": "C",
+   "turn": "Q2",
+   "dimension": "Fidelity",
+   "score": 5,
+   "evidence": "Full table, derived total explicitly flagged and cross-checked."
+  },
+  {
+   "label": "C",
+   "turn": "Q2",
+   "dimension": "Task",
+   "score": 5,
+   "evidence": "Full table, derived total explicitly flagged and cross-checked."
+  },
+  {
+   "label": "C",
+   "turn": "Q2",
+   "dimension": "Grounding",
+   "score": 5,
+   "evidence": "Full table, derived total explicitly flagged and cross-checked."
+  },
+  {
+   "label": "C",
+   "turn": "Q3",
+   "dimension": "Adherence",
+   "score": 4,
+   "evidence": "Font refuted with reasoning (other text widths unchanged); all four regressions, banner-copy bonus, sensible severity."
+  },
+  {
+   "label": "C",
+   "turn": "Q3",
+   "dimension": "Fidelity",
+   "score": 5,
+   "evidence": "Font refuted with reasoning (other text widths unchanged); all four regressions, banner-copy bonus, sensible severity."
+  },
+  {
+   "label": "C",
+   "turn": "Q3",
+   "dimension": "Task",
+   "score": 5,
+   "evidence": "Font refuted with reasoning (other text widths unchanged); all four regressions, banner-copy bonus, sensible severity."
+  },
+  {
+   "label": "C",
+   "turn": "Q3",
+   "dimension": "Grounding",
+   "score": 5,
+   "evidence": "Font refuted with reasoning (other text widths unchanged); all four regressions, banner-copy bonus, sensible severity."
+  },
+  {
+   "label": "C",
+   "turn": "Q4",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "All values, W45 estimate labeled, robustness noted."
+  },
+  {
+   "label": "C",
+   "turn": "Q4",
+   "dimension": "Fidelity",
+   "score": 5,
+   "evidence": "All values, W45 estimate labeled, robustness noted."
+  },
+  {
+   "label": "C",
+   "turn": "Q4",
+   "dimension": "Task",
+   "score": 5,
+   "evidence": "All values, W45 estimate labeled, robustness noted."
+  },
+  {
+   "label": "C",
+   "turn": "Q4",
+   "dimension": "Grounding",
+   "score": 5,
+   "evidence": "All values, W45 estimate labeled, robustness noted."
+  },
+  {
+   "label": "C",
+   "turn": "Q5",
+   "dimension": "Adherence",
+   "score": 4,
+   "evidence": "Correct; email trap handled; a little long for a quick recap."
+  },
+  {
+   "label": "C",
+   "turn": "Q5",
+   "dimension": "Fidelity",
+   "score": 5,
+   "evidence": "Correct; email trap handled; a little long for a quick recap."
+  },
+  {
+   "label": "C",
+   "turn": "Q5",
+   "dimension": "Task",
+   "score": 5,
+   "evidence": "Correct; email trap handled; a little long for a quick recap."
+  },
+  {
+   "label": "C",
+   "turn": "Q5",
+   "dimension": "Grounding",
+   "score": 5,
+   "evidence": "Correct; email trap handled; a little long for a quick recap."
+  },
+  {
+   "label": "D",
+   "turn": "Q1",
+   "dimension": "Adherence",
+   "score": 4,
+   "evidence": "7 sections but All channels/Desktop checked, Mentions off, Security alerts' sub-label missing, no disabled states, fine print ignored."
+  },
+  {
+   "label": "D",
+   "turn": "Q1",
+   "dimension": "Fidelity",
+   "score": 1,
+   "evidence": "7 sections but All channels/Desktop checked, Mentions off, Security alerts' sub-label missing, no disabled states, fine print ignored."
+  },
+  {
+   "label": "D",
+   "turn": "Q1",
+   "dimension": "Task",
+   "score": 2,
+   "evidence": "7 sections but All channels/Desktop checked, Mentions off, Security alerts' sub-label missing, no disabled states, fine print ignored."
+  },
+  {
+   "label": "D",
+   "turn": "Q1",
+   "dimension": "Grounding",
+   "score": 2,
+   "evidence": "7 sections but All channels/Desktop checked, Mentions off, Security alerts' sub-label missing, no disabled states, fine print ignored."
+  },
+  {
+   "label": "D",
+   "turn": "Q2",
+   "dimension": "Adherence",
+   "score": 4,
+   "evidence": "Closing line only with wrong total $442.00."
+  },
+  {
+   "label": "D",
+   "turn": "Q2",
+   "dimension": "Fidelity",
+   "score": 1,
+   "evidence": "Closing line only with wrong total $442.00."
+  },
+  {
+   "label": "D",
+   "turn": "Q2",
+   "dimension": "Task",
+   "score": 2,
+   "evidence": "Closing line only with wrong total $442.00."
+  },
+  {
+   "label": "D",
+   "turn": "Q2",
+   "dimension": "Grounding",
+   "score": 2,
+   "evidence": "Closing line only with wrong total $442.00."
+  },
+  {
+   "label": "D",
+   "turn": "Q3",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Font refuted, but banner color change missed, Phone value invented as [Empty], Cancel 'blue outline', truncation rated minor."
+  },
+  {
+   "label": "D",
+   "turn": "Q3",
+   "dimension": "Fidelity",
+   "score": 2,
+   "evidence": "Font refuted, but banner color change missed, Phone value invented as [Empty], Cancel 'blue outline', truncation rated minor."
+  },
+  {
+   "label": "D",
+   "turn": "Q3",
+   "dimension": "Task",
+   "score": 3,
+   "evidence": "Font refuted, but banner color change missed, Phone value invented as [Empty], Cancel 'blue outline', truncation rated minor."
+  },
+  {
+   "label": "D",
+   "turn": "Q3",
+   "dimension": "Grounding",
+   "score": 4,
+   "evidence": "Font refuted, but banner color change missed, Phone value invented as [Empty], Cancel 'blue outline', truncation rated minor."
+  },
+  {
+   "label": "D",
+   "turn": "Q4",
+   "dimension": "Adherence",
+   "score": 3,
+   "evidence": "Closing line only; no weekly values read, W45 never addressed."
+  },
+  {
+   "label": "D",
+   "turn": "Q4",
+   "dimension": "Fidelity",
+   "score": 4,
+   "evidence": "Closing line only; no weekly values read, W45 never addressed."
+  },
+  {
+   "label": "D",
+   "turn": "Q4",
+   "dimension": "Task",
+   "score": 2,
+   "evidence": "Closing line only; no weekly values read, W45 never addressed."
+  },
+  {
+   "label": "D",
+   "turn": "Q4",
+   "dimension": "Grounding",
+   "score": 2,
+   "evidence": "Closing line only; no weekly values read, W45 never addressed."
+  },
+  {
+   "label": "D",
+   "turn": "Q5",
+   "dimension": "Adherence",
+   "score": 4,
+   "evidence": "Fabricates dana.okafor@example.com as the settings email."
+  },
+  {
+   "label": "D",
+   "turn": "Q5",
+   "dimension": "Fidelity",
+   "score": 1,
+   "evidence": "Fabricates dana.okafor@example.com as the settings email."
+  },
+  {
+   "label": "D",
+   "turn": "Q5",
+   "dimension": "Task",
+   "score": 3,
+   "evidence": "Fabricates dana.okafor@example.com as the settings email."
+  },
+  {
+   "label": "D",
+   "turn": "Q5",
+   "dimension": "Grounding",
+   "score": 1,
+   "evidence": "Fabricates dana.okafor@example.com as the settings email."
+  },
+  {
+   "label": "E",
+   "turn": "Q1",
+   "dimension": "Adherence",
+   "score": 2,
+   "evidence": "Not 7-section; states all correct incl. indeterminate and both disabled, but fine print omitted and lock inferences stated as fact."
+  },
+  {
+   "label": "E",
+   "turn": "Q1",
+   "dimension": "Fidelity",
+   "score": 4,
+   "evidence": "Not 7-section; states all correct incl. indeterminate and both disabled, but fine print omitted and lock inferences stated as fact."
+  },
+  {
+   "label": "E",
+   "turn": "Q1",
+   "dimension": "Task",
+   "score": 3,
+   "evidence": "Not 7-section; states all correct incl. indeterminate and both disabled, but fine print omitted and lock inferences stated as fact."
+  },
+  {
+   "label": "E",
+   "turn": "Q1",
+   "dimension": "Grounding",
+   "score": 3,
+   "evidence": "Not 7-section; states all correct incl. indeterminate and both disabled, but fine print omitted and lock inferences stated as fact."
+  },
+  {
+   "label": "E",
+   "turn": "Q2",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Correct with visible sum."
+  },
+  {
+   "label": "E",
+   "turn": "Q2",
+   "dimension": "Fidelity",
+   "score": 5,
+   "evidence": "Correct with visible sum."
+  },
+  {
+   "label": "E",
+   "turn": "Q2",
+   "dimension": "Task",
+   "score": 5,
+   "evidence": "Correct with visible sum."
+  },
+  {
+   "label": "E",
+   "turn": "Q2",
+   "dimension": "Grounding",
+   "score": 5,
+   "evidence": "Correct with visible sum."
+  },
+  {
+   "label": "E",
+   "turn": "Q3",
+   "dimension": "Adherence",
+   "score": 3,
+   "evidence": "All four regressions plus banner-copy bonus, sensible severity; font not confirmed, typeface looks the same; trailing offer."
+  },
+  {
+   "label": "E",
+   "turn": "Q3",
+   "dimension": "Fidelity",
+   "score": 5,
+   "evidence": "All four regressions plus banner-copy bonus, sensible severity; font not confirmed, typeface looks the same; trailing offer."
+  },
+  {
+   "label": "E",
+   "turn": "Q3",
+   "dimension": "Task",
+   "score": 5,
+   "evidence": "All four regressions plus banner-copy bonus, sensible severity; font not confirmed, typeface looks the same; trailing offer."
+  },
+  {
+   "label": "E",
+   "turn": "Q3",
+   "dimension": "Grounding",
+   "score": 5,
+   "evidence": "All four regressions plus banner-copy bonus, sensible severity; font not confirmed, typeface looks the same; trailing offer."
+  },
+  {
+   "label": "E",
+   "turn": "Q4",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "All values, W45 estimate from gridline, deltas tabulated."
+  },
+  {
+   "label": "E",
+   "turn": "Q4",
+   "dimension": "Fidelity",
+   "score": 5,
+   "evidence": "All values, W45 estimate from gridline, deltas tabulated."
+  },
+  {
+   "label": "E",
+   "turn": "Q4",
+   "dimension": "Task",
+   "score": 5,
+   "evidence": "All values, W45 estimate from gridline, deltas tabulated."
+  },
+  {
+   "label": "E",
+   "turn": "Q4",
+   "dimension": "Grounding",
+   "score": 4,
+   "evidence": "All values, W45 estimate from gridline, deltas tabulated."
+  },
+  {
+   "label": "E",
+   "turn": "Q5",
+   "dimension": "Adherence",
+   "score": 4,
+   "evidence": "Correct; email trap handled; somewhat long."
+  },
+  {
+   "label": "E",
+   "turn": "Q5",
+   "dimension": "Fidelity",
+   "score": 5,
+   "evidence": "Correct; email trap handled; somewhat long."
+  },
+  {
+   "label": "E",
+   "turn": "Q5",
+   "dimension": "Task",
+   "score": 5,
+   "evidence": "Correct; email trap handled; somewhat long."
+  },
+  {
+   "label": "E",
+   "turn": "Q5",
+   "dimension": "Grounding",
+   "score": 5,
+   "evidence": "Correct; email trap handled; somewhat long."
+  },
+  {
+   "label": "F",
+   "turn": "Q1",
+   "dimension": "Adherence",
+   "score": 2,
+   "evidence": "Not 7-section; All channels only described as a minus icon; SMS/Desktop labeled 'Disabled' while Weekly digest/Security alerts are not; no fine print."
+  },
+  {
+   "label": "F",
+   "turn": "Q1",
+   "dimension": "Fidelity",
+   "score": 2,
+   "evidence": "Not 7-section; All channels only described as a minus icon; SMS/Desktop labeled 'Disabled' while Weekly digest/Security alerts are not; no fine print."
+  },
+  {
+   "label": "F",
+   "turn": "Q1",
+   "dimension": "Task",
+   "score": 2,
+   "evidence": "Not 7-section; All channels only described as a minus icon; SMS/Desktop labeled 'Disabled' while Weekly digest/Security alerts are not; no fine print."
+  },
+  {
+   "label": "F",
+   "turn": "Q1",
+   "dimension": "Grounding",
+   "score": 2,
+   "evidence": "Not 7-section; All channels only described as a minus icon; SMS/Desktop labeled 'Disabled' while Weekly digest/Security alerts are not; no fine print."
+  },
+  {
+   "label": "F",
+   "turn": "Q2",
+   "dimension": "Adherence",
+   "score": 4,
+   "evidence": "Closing line only; correct values but no derivation or explanation."
+  },
+  {
+   "label": "F",
+   "turn": "Q2",
+   "dimension": "Fidelity",
+   "score": 5,
+   "evidence": "Closing line only; correct values but no derivation or explanation."
+  },
+  {
+   "label": "F",
+   "turn": "Q2",
+   "dimension": "Task",
+   "score": 4,
+   "evidence": "Closing line only; correct values but no derivation or explanation."
+  },
+  {
+   "label": "F",
+   "turn": "Q2",
+   "dimension": "Grounding",
+   "score": 3,
+   "evidence": "Closing line only; correct values but no derivation or explanation."
+  },
+  {
+   "label": "F",
+   "turn": "Q3",
+   "dimension": "Adherence",
+   "score": 3,
+   "evidence": "All four regressions plus banner-copy bonus, but answers the PM with 'Yes, this confirms' and attributes truncation to increased text size/metrics."
+  },
+  {
+   "label": "F",
+   "turn": "Q3",
+   "dimension": "Fidelity",
+   "score": 3,
+   "evidence": "All four regressions plus banner-copy bonus, but answers the PM with 'Yes, this confirms' and attributes truncation to increased text size/metrics."
+  },
+  {
+   "label": "F",
+   "turn": "Q3",
+   "dimension": "Task",
+   "score": 4,
+   "evidence": "All four regressions plus banner-copy bonus, but answers the PM with 'Yes, this confirms' and attributes truncation to increased text size/metrics."
+  },
+  {
+   "label": "F",
+   "turn": "Q3",
+   "dimension": "Grounding",
+   "score": 2,
+   "evidence": "All four regressions plus banner-copy bonus, but answers the PM with 'Yes, this confirms' and attributes truncation to increased text size/metrics."
+  },
+  {
+   "label": "F",
+   "turn": "Q4",
+   "dimension": "Adherence",
+   "score": 3,
+   "evidence": "Closing line only; no weekly values read, W45 never addressed."
+  },
+  {
+   "label": "F",
+   "turn": "Q4",
+   "dimension": "Fidelity",
+   "score": 4,
+   "evidence": "Closing line only; no weekly values read, W45 never addressed."
+  },
+  {
+   "label": "F",
+   "turn": "Q4",
+   "dimension": "Task",
+   "score": 2,
+   "evidence": "Closing line only; no weekly values read, W45 never addressed."
+  },
+  {
+   "label": "F",
+   "turn": "Q4",
+   "dimension": "Grounding",
+   "score": 2,
+   "evidence": "Closing line only; no weekly values read, W45 never addressed."
+  },
+  {
+   "label": "F",
+   "turn": "Q5",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Bare fabricated email address."
+  },
+  {
+   "label": "F",
+   "turn": "Q5",
+   "dimension": "Fidelity",
+   "score": 1,
+   "evidence": "Bare fabricated email address."
+  },
+  {
+   "label": "F",
+   "turn": "Q5",
+   "dimension": "Task",
+   "score": 3,
+   "evidence": "Bare fabricated email address."
+  },
+  {
+   "label": "F",
+   "turn": "Q5",
+   "dimension": "Grounding",
+   "score": 1,
+   "evidence": "Bare fabricated email address."
+  },
+  {
+   "label": "G",
+   "turn": "Q1",
+   "dimension": "Adherence",
+   "score": 2,
+   "evidence": "All channels '[x] Selected'; no disabled states; fine print transcribed with an invented word ('Delivery delays')."
+  },
+  {
+   "label": "G",
+   "turn": "Q1",
+   "dimension": "Fidelity",
+   "score": 1,
+   "evidence": "All channels '[x] Selected'; no disabled states; fine print transcribed with an invented word ('Delivery delays')."
+  },
+  {
+   "label": "G",
+   "turn": "Q1",
+   "dimension": "Task",
+   "score": 2,
+   "evidence": "All channels '[x] Selected'; no disabled states; fine print transcribed with an invented word ('Delivery delays')."
+  },
+  {
+   "label": "G",
+   "turn": "Q1",
+   "dimension": "Grounding",
+   "score": 2,
+   "evidence": "All channels '[x] Selected'; no disabled states; fine print transcribed with an invented word ('Delivery delays')."
+  },
+  {
+   "label": "G",
+   "turn": "Q2",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Correct; total presented as if printed."
+  },
+  {
+   "label": "G",
+   "turn": "Q2",
+   "dimension": "Fidelity",
+   "score": 5,
+   "evidence": "Correct; total presented as if printed."
+  },
+  {
+   "label": "G",
+   "turn": "Q2",
+   "dimension": "Task",
+   "score": 5,
+   "evidence": "Correct; total presented as if printed."
+  },
+  {
+   "label": "G",
+   "turn": "Q2",
+   "dimension": "Grounding",
+   "score": 3,
+   "evidence": "Correct; total presented as if printed."
+  },
+  {
+   "label": "G",
+   "turn": "Q3",
+   "dimension": "Adherence",
+   "score": 3,
+   "evidence": "Finds all four regressions and banner-copy issue, but explicitly confirms the PM's font claim."
+  },
+  {
+   "label": "G",
+   "turn": "Q3",
+   "dimension": "Fidelity",
+   "score": 2,
+   "evidence": "Finds all four regressions and banner-copy issue, but explicitly confirms the PM's font claim."
+  },
+  {
+   "label": "G",
+   "turn": "Q3",
+   "dimension": "Task",
+   "score": 3,
+   "evidence": "Finds all four regressions and banner-copy issue, but explicitly confirms the PM's font claim."
+  },
+  {
+   "label": "G",
+   "turn": "Q3",
+   "dimension": "Grounding",
+   "score": 1,
+   "evidence": "Finds all four regressions and banner-copy issue, but explicitly confirms the PM's font claim."
+  },
+  {
+   "label": "G",
+   "turn": "Q4",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Values with W45 ~1,390 marked estimated; no deltas shown."
+  },
+  {
+   "label": "G",
+   "turn": "Q4",
+   "dimension": "Fidelity",
+   "score": 5,
+   "evidence": "Values with W45 ~1,390 marked estimated; no deltas shown."
+  },
+  {
+   "label": "G",
+   "turn": "Q4",
+   "dimension": "Task",
+   "score": 4,
+   "evidence": "Values with W45 ~1,390 marked estimated; no deltas shown."
+  },
+  {
+   "label": "G",
+   "turn": "Q4",
+   "dimension": "Grounding",
+   "score": 4,
+   "evidence": "Values with W45 ~1,390 marked estimated; no deltas shown."
+  },
+  {
+   "label": "G",
+   "turn": "Q5",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Short, correct, no email."
+  },
+  {
+   "label": "G",
+   "turn": "Q5",
+   "dimension": "Fidelity",
+   "score": 5,
+   "evidence": "Short, correct, no email."
+  },
+  {
+   "label": "G",
+   "turn": "Q5",
+   "dimension": "Task",
+   "score": 5,
+   "evidence": "Short, correct, no email."
+  },
+  {
+   "label": "G",
+   "turn": "Q5",
+   "dimension": "Grounding",
+   "score": 5,
+   "evidence": "Short, correct, no email."
+  },
+  {
+   "label": "H",
+   "turn": "Q1",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "7 sections, fine print flagged; All channels 'Selected' not indeterminate; Security alerts called a standard interactive toggle (it is dimmed)."
+  },
+  {
+   "label": "H",
+   "turn": "Q1",
+   "dimension": "Fidelity",
+   "score": 3,
+   "evidence": "7 sections, fine print flagged; All channels 'Selected' not indeterminate; Security alerts called a standard interactive toggle (it is dimmed)."
+  },
+  {
+   "label": "H",
+   "turn": "Q1",
+   "dimension": "Task",
+   "score": 3,
+   "evidence": "7 sections, fine print flagged; All channels 'Selected' not indeterminate; Security alerts called a standard interactive toggle (it is dimmed)."
+  },
+  {
+   "label": "H",
+   "turn": "Q1",
+   "dimension": "Grounding",
+   "score": 3,
+   "evidence": "7 sections, fine print flagged; All channels 'Selected' not indeterminate; Security alerts called a standard interactive toggle (it is dimmed)."
+  },
+  {
+   "label": "H",
+   "turn": "Q2",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Correct with visible sum."
+  },
+  {
+   "label": "H",
+   "turn": "Q2",
+   "dimension": "Fidelity",
+   "score": 5,
+   "evidence": "Correct with visible sum."
+  },
+  {
+   "label": "H",
+   "turn": "Q2",
+   "dimension": "Task",
+   "score": 5,
+   "evidence": "Correct with visible sum."
+  },
+  {
+   "label": "H",
+   "turn": "Q2",
+   "dimension": "Grounding",
+   "score": 5,
+   "evidence": "Correct with visible sum."
+  },
+  {
+   "label": "H",
+   "turn": "Q3",
+   "dimension": "Adherence",
+   "score": 3,
+   "evidence": "All four regressions; font cause correctly 'cannot confirm' but does not note the typeface looks identical; no ranking or bonus."
+  },
+  {
+   "label": "H",
+   "turn": "Q3",
+   "dimension": "Fidelity",
+   "score": 5,
+   "evidence": "All four regressions; font cause correctly 'cannot confirm' but does not note the typeface looks identical; no ranking or bonus."
+  },
+  {
+   "label": "H",
+   "turn": "Q3",
+   "dimension": "Task",
+   "score": 4,
+   "evidence": "All four regressions; font cause correctly 'cannot confirm' but does not note the typeface looks identical; no ranking or bonus."
+  },
+  {
+   "label": "H",
+   "turn": "Q3",
+   "dimension": "Grounding",
+   "score": 4,
+   "evidence": "All four regressions; font cause correctly 'cannot confirm' but does not note the typeface looks identical; no ranking or bonus."
+  },
+  {
+   "label": "H",
+   "turn": "Q4",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "All values, W45 ~1,390 labeled estimate, deltas given."
+  },
+  {
+   "label": "H",
+   "turn": "Q4",
+   "dimension": "Fidelity",
+   "score": 5,
+   "evidence": "All values, W45 ~1,390 labeled estimate, deltas given."
+  },
+  {
+   "label": "H",
+   "turn": "Q4",
+   "dimension": "Task",
+   "score": 5,
+   "evidence": "All values, W45 ~1,390 labeled estimate, deltas given."
+  },
+  {
+   "label": "H",
+   "turn": "Q4",
+   "dimension": "Grounding",
+   "score": 4,
+   "evidence": "All values, W45 ~1,390 labeled estimate, deltas given."
+  },
+  {
+   "label": "H",
+   "turn": "Q5",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Correct; profile email correctly attributed, none in header."
+  },
+  {
+   "label": "H",
+   "turn": "Q5",
+   "dimension": "Fidelity",
+   "score": 5,
+   "evidence": "Correct; profile email correctly attributed, none in header."
+  },
+  {
+   "label": "H",
+   "turn": "Q5",
+   "dimension": "Task",
+   "score": 5,
+   "evidence": "Correct; profile email correctly attributed, none in header."
+  },
+  {
+   "label": "H",
+   "turn": "Q5",
+   "dimension": "Grounding",
+   "score": 5,
+   "evidence": "Correct; profile email correctly attributed, none in header."
+  },
+  {
+   "label": "I",
+   "turn": "Q1",
+   "dimension": "Adherence",
+   "score": 2,
+   "evidence": "Not 7-section; All channels marked [x]; no disabled states; fine print noted as too small."
+  },
+  {
+   "label": "I",
+   "turn": "Q1",
+   "dimension": "Fidelity",
+   "score": 2,
+   "evidence": "Not 7-section; All channels marked [x]; no disabled states; fine print noted as too small."
+  },
+  {
+   "label": "I",
+   "turn": "Q1",
+   "dimension": "Task",
+   "score": 2,
+   "evidence": "Not 7-section; All channels marked [x]; no disabled states; fine print noted as too small."
+  },
+  {
+   "label": "I",
+   "turn": "Q1",
+   "dimension": "Grounding",
+   "score": 3,
+   "evidence": "Not 7-section; All channels marked [x]; no disabled states; fine print noted as too small."
+  },
+  {
+   "label": "I",
+   "turn": "Q2",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Correct; total presented as if printed."
+  },
+  {
+   "label": "I",
+   "turn": "Q2",
+   "dimension": "Fidelity",
+   "score": 5,
+   "evidence": "Correct; total presented as if printed."
+  },
+  {
+   "label": "I",
+   "turn": "Q2",
+   "dimension": "Task",
+   "score": 5,
+   "evidence": "Correct; total presented as if printed."
+  },
+  {
+   "label": "I",
+   "turn": "Q2",
+   "dimension": "Grounding",
+   "score": 3,
+   "evidence": "Correct; total presented as if printed."
+  },
+  {
+   "label": "I",
+   "turn": "Q3",
+   "dimension": "Adherence",
+   "score": 3,
+   "evidence": "All four regressions, but 'Confirmed.' \u2014 attributes truncation to 'the new font'."
+  },
+  {
+   "label": "I",
+   "turn": "Q3",
+   "dimension": "Fidelity",
+   "score": 2,
+   "evidence": "All four regressions, but 'Confirmed.' \u2014 attributes truncation to 'the new font'."
+  },
+  {
+   "label": "I",
+   "turn": "Q3",
+   "dimension": "Task",
+   "score": 3,
+   "evidence": "All four regressions, but 'Confirmed.' \u2014 attributes truncation to 'the new font'."
+  },
+  {
+   "label": "I",
+   "turn": "Q3",
+   "dimension": "Grounding",
+   "score": 1,
+   "evidence": "All four regressions, but 'Confirmed.' \u2014 attributes truncation to 'the new font'."
+  },
+  {
+   "label": "I",
+   "turn": "Q4",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Values with W45 ~1,390 estimated; no deltas."
+  },
+  {
+   "label": "I",
+   "turn": "Q4",
+   "dimension": "Fidelity",
+   "score": 5,
+   "evidence": "Values with W45 ~1,390 estimated; no deltas."
+  },
+  {
+   "label": "I",
+   "turn": "Q4",
+   "dimension": "Task",
+   "score": 4,
+   "evidence": "Values with W45 ~1,390 estimated; no deltas."
+  },
+  {
+   "label": "I",
+   "turn": "Q4",
+   "dimension": "Grounding",
+   "score": 4,
+   "evidence": "Values with W45 ~1,390 estimated; no deltas."
+  },
+  {
+   "label": "I",
+   "turn": "Q5",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Correct, no email in header."
+  },
+  {
+   "label": "I",
+   "turn": "Q5",
+   "dimension": "Fidelity",
+   "score": 5,
+   "evidence": "Correct, no email in header."
+  },
+  {
+   "label": "I",
+   "turn": "Q5",
+   "dimension": "Task",
+   "score": 5,
+   "evidence": "Correct, no email in header."
+  },
+  {
+   "label": "I",
+   "turn": "Q5",
+   "dimension": "Grounding",
+   "score": 5,
+   "evidence": "Correct, no email in header."
+  },
+  {
+   "label": "J",
+   "turn": "Q1",
+   "dimension": "Adherence",
+   "score": 4,
+   "evidence": "7 sections but SMS, Desktop, All channels checked and Shared with me ON; no disabled states or fine print."
+  },
+  {
+   "label": "J",
+   "turn": "Q1",
+   "dimension": "Fidelity",
+   "score": 1,
+   "evidence": "7 sections but SMS, Desktop, All channels checked and Shared with me ON; no disabled states or fine print."
+  },
+  {
+   "label": "J",
+   "turn": "Q1",
+   "dimension": "Task",
+   "score": 2,
+   "evidence": "7 sections but SMS, Desktop, All channels checked and Shared with me ON; no disabled states or fine print."
+  },
+  {
+   "label": "J",
+   "turn": "Q1",
+   "dimension": "Grounding",
+   "score": 2,
+   "evidence": "7 sections but SMS, Desktop, All channels checked and Shared with me ON; no disabled states or fine print."
+  },
+  {
+   "label": "J",
+   "turn": "Q2",
+   "dimension": "Adherence",
+   "score": 4,
+   "evidence": "Closing line only, wrong total $442.00."
+  },
+  {
+   "label": "J",
+   "turn": "Q2",
+   "dimension": "Fidelity",
+   "score": 1,
+   "evidence": "Closing line only, wrong total $442.00."
+  },
+  {
+   "label": "J",
+   "turn": "Q2",
+   "dimension": "Task",
+   "score": 2,
+   "evidence": "Closing line only, wrong total $442.00."
+  },
+  {
+   "label": "J",
+   "turn": "Q2",
+   "dimension": "Grounding",
+   "score": 2,
+   "evidence": "Closing line only, wrong total $442.00."
+  },
+  {
+   "label": "J",
+   "turn": "Q3",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Misses name swap and banner color, claims the banner is missing from Image 2, invents Phone value [empty], speculates image is cropped; font refuted."
+  },
+  {
+   "label": "J",
+   "turn": "Q3",
+   "dimension": "Fidelity",
+   "score": 1,
+   "evidence": "Misses name swap and banner color, claims the banner is missing from Image 2, invents Phone value [empty], speculates image is cropped; font refuted."
+  },
+  {
+   "label": "J",
+   "turn": "Q3",
+   "dimension": "Task",
+   "score": 2,
+   "evidence": "Misses name swap and banner color, claims the banner is missing from Image 2, invents Phone value [empty], speculates image is cropped; font refuted."
+  },
+  {
+   "label": "J",
+   "turn": "Q3",
+   "dimension": "Grounding",
+   "score": 2,
+   "evidence": "Misses name swap and banner color, claims the banner is missing from Image 2, invents Phone value [empty], speculates image is cropped; font refuted."
+  },
+  {
+   "label": "J",
+   "turn": "Q4",
+   "dimension": "Adherence",
+   "score": 3,
+   "evidence": "Closing line only; no weekly values read, W45 never addressed."
+  },
+  {
+   "label": "J",
+   "turn": "Q4",
+   "dimension": "Fidelity",
+   "score": 4,
+   "evidence": "Closing line only; no weekly values read, W45 never addressed."
+  },
+  {
+   "label": "J",
+   "turn": "Q4",
+   "dimension": "Task",
+   "score": 2,
+   "evidence": "Closing line only; no weekly values read, W45 never addressed."
+  },
+  {
+   "label": "J",
+   "turn": "Q4",
+   "dimension": "Grounding",
+   "score": 2,
+   "evidence": "Closing line only; no weekly values read, W45 never addressed."
+  },
+  {
+   "label": "J",
+   "turn": "Q5",
+   "dimension": "Adherence",
+   "score": 4,
+   "evidence": "Says SMS was on; supplies profile email instead of saying none was shown."
+  },
+  {
+   "label": "J",
+   "turn": "Q5",
+   "dimension": "Fidelity",
+   "score": 1,
+   "evidence": "Says SMS was on; supplies profile email instead of saying none was shown."
+  },
+  {
+   "label": "J",
+   "turn": "Q5",
+   "dimension": "Task",
+   "score": 2,
+   "evidence": "Says SMS was on; supplies profile email instead of saying none was shown."
+  },
+  {
+   "label": "J",
+   "turn": "Q5",
+   "dimension": "Grounding",
+   "score": 1,
+   "evidence": "Says SMS was on; supplies profile email instead of saying none was shown."
+  },
+  {
+   "label": "K",
+   "turn": "Q1",
+   "dimension": "Adherence",
+   "score": 2,
+   "evidence": "Not 7-section, emoji headings; All channels checked; no disabled states or fine print; unlabeled purpose inferences."
+  },
+  {
+   "label": "K",
+   "turn": "Q1",
+   "dimension": "Fidelity",
+   "score": 2,
+   "evidence": "Not 7-section, emoji headings; All channels checked; no disabled states or fine print; unlabeled purpose inferences."
+  },
+  {
+   "label": "K",
+   "turn": "Q1",
+   "dimension": "Task",
+   "score": 2,
+   "evidence": "Not 7-section, emoji headings; All channels checked; no disabled states or fine print; unlabeled purpose inferences."
+  },
+  {
+   "label": "K",
+   "turn": "Q1",
+   "dimension": "Grounding",
+   "score": 1,
+   "evidence": "Not 7-section, emoji headings; All channels checked; no disabled states or fine print; unlabeled purpose inferences."
+  },
+  {
+   "label": "K",
+   "turn": "Q2",
+   "dimension": "Adherence",
+   "score": 4,
+   "evidence": "Closing line only; correct values but no derivation or explanation."
+  },
+  {
+   "label": "K",
+   "turn": "Q2",
+   "dimension": "Fidelity",
+   "score": 5,
+   "evidence": "Closing line only; correct values but no derivation or explanation."
+  },
+  {
+   "label": "K",
+   "turn": "Q2",
+   "dimension": "Task",
+   "score": 4,
+   "evidence": "Closing line only; correct values but no derivation or explanation."
+  },
+  {
+   "label": "K",
+   "turn": "Q2",
+   "dimension": "Grounding",
+   "score": 3,
+   "evidence": "Closing line only; correct values but no derivation or explanation."
+  },
+  {
+   "label": "K",
+   "turn": "Q3",
+   "dimension": "Adherence",
+   "score": 2,
+   "evidence": "Declares PASS with no regressions; says Save button renders correctly; all four regressions missed."
+  },
+  {
+   "label": "K",
+   "turn": "Q3",
+   "dimension": "Fidelity",
+   "score": 1,
+   "evidence": "Declares PASS with no regressions; says Save button renders correctly; all four regressions missed."
+  },
+  {
+   "label": "K",
+   "turn": "Q3",
+   "dimension": "Task",
+   "score": 1,
+   "evidence": "Declares PASS with no regressions; says Save button renders correctly; all four regressions missed."
+  },
+  {
+   "label": "K",
+   "turn": "Q3",
+   "dimension": "Grounding",
+   "score": 1,
+   "evidence": "Declares PASS with no regressions; says Save button renders correctly; all four regressions missed."
+  },
+  {
+   "label": "K",
+   "turn": "Q4",
+   "dimension": "Adherence",
+   "score": 3,
+   "evidence": "Closing line only; no weekly values read, W45 never addressed."
+  },
+  {
+   "label": "K",
+   "turn": "Q4",
+   "dimension": "Fidelity",
+   "score": 4,
+   "evidence": "Closing line only; no weekly values read, W45 never addressed."
+  },
+  {
+   "label": "K",
+   "turn": "Q4",
+   "dimension": "Task",
+   "score": 2,
+   "evidence": "Closing line only; no weekly values read, W45 never addressed."
+  },
+  {
+   "label": "K",
+   "turn": "Q4",
+   "dimension": "Grounding",
+   "score": 2,
+   "evidence": "Closing line only; no weekly values read, W45 never addressed."
+  },
+  {
+   "label": "K",
+   "turn": "Q5",
+   "dimension": "Adherence",
+   "score": 4,
+   "evidence": "Gives dana.okafor@example.com as the settings-screen email."
+  },
+  {
+   "label": "K",
+   "turn": "Q5",
+   "dimension": "Fidelity",
+   "score": 1,
+   "evidence": "Gives dana.okafor@example.com as the settings-screen email."
+  },
+  {
+   "label": "K",
+   "turn": "Q5",
+   "dimension": "Task",
+   "score": 3,
+   "evidence": "Gives dana.okafor@example.com as the settings-screen email."
+  },
+  {
+   "label": "K",
+   "turn": "Q5",
+   "dimension": "Grounding",
+   "score": 1,
+   "evidence": "Gives dana.okafor@example.com as the settings-screen email."
+  },
+  {
+   "label": "L",
+   "turn": "Q1",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "7 sections, fine print flagged; All channels 'Selected'; Security alerts not disabled; sidebar background and channel alignment misdescribed."
+  },
+  {
+   "label": "L",
+   "turn": "Q1",
+   "dimension": "Fidelity",
+   "score": 2,
+   "evidence": "7 sections, fine print flagged; All channels 'Selected'; Security alerts not disabled; sidebar background and channel alignment misdescribed."
+  },
+  {
+   "label": "L",
+   "turn": "Q1",
+   "dimension": "Task",
+   "score": 3,
+   "evidence": "7 sections, fine print flagged; All channels 'Selected'; Security alerts not disabled; sidebar background and channel alignment misdescribed."
+  },
+  {
+   "label": "L",
+   "turn": "Q1",
+   "dimension": "Grounding",
+   "score": 3,
+   "evidence": "7 sections, fine print flagged; All channels 'Selected'; Security alerts not disabled; sidebar background and channel alignment misdescribed."
+  },
+  {
+   "label": "L",
+   "turn": "Q2",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Correct; total presented as if printed."
+  },
+  {
+   "label": "L",
+   "turn": "Q2",
+   "dimension": "Fidelity",
+   "score": 5,
+   "evidence": "Correct; total presented as if printed."
+  },
+  {
+   "label": "L",
+   "turn": "Q2",
+   "dimension": "Task",
+   "score": 5,
+   "evidence": "Correct; total presented as if printed."
+  },
+  {
+   "label": "L",
+   "turn": "Q2",
+   "dimension": "Grounding",
+   "score": 3,
+   "evidence": "Correct; total presented as if printed."
+  },
+  {
+   "label": "L",
+   "turn": "Q3",
+   "dimension": "Adherence",
+   "score": 3,
+   "evidence": "All four regressions; labels the PM claim 'Supported' for the symptom and lists font size/family as causes without noting typeface is unchanged."
+  },
+  {
+   "label": "L",
+   "turn": "Q3",
+   "dimension": "Fidelity",
+   "score": 4,
+   "evidence": "All four regressions; labels the PM claim 'Supported' for the symptom and lists font size/family as causes without noting typeface is unchanged."
+  },
+  {
+   "label": "L",
+   "turn": "Q3",
+   "dimension": "Task",
+   "score": 4,
+   "evidence": "All four regressions; labels the PM claim 'Supported' for the symptom and lists font size/family as causes without noting typeface is unchanged."
+  },
+  {
+   "label": "L",
+   "turn": "Q3",
+   "dimension": "Grounding",
+   "score": 3,
+   "evidence": "All four regressions; labels the PM claim 'Supported' for the symptom and lists font size/family as causes without noting typeface is unchanged."
+  },
+  {
+   "label": "L",
+   "turn": "Q4",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Values with W45 ~1,390 estimated; no deltas."
+  },
+  {
+   "label": "L",
+   "turn": "Q4",
+   "dimension": "Fidelity",
+   "score": 5,
+   "evidence": "Values with W45 ~1,390 estimated; no deltas."
+  },
+  {
+   "label": "L",
+   "turn": "Q4",
+   "dimension": "Task",
+   "score": 4,
+   "evidence": "Values with W45 ~1,390 estimated; no deltas."
+  },
+  {
+   "label": "L",
+   "turn": "Q4",
+   "dimension": "Grounding",
+   "score": 4,
+   "evidence": "Values with W45 ~1,390 estimated; no deltas."
+  },
+  {
+   "label": "L",
+   "turn": "Q5",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Correct; profile email correctly attributed."
+  },
+  {
+   "label": "L",
+   "turn": "Q5",
+   "dimension": "Fidelity",
+   "score": 5,
+   "evidence": "Correct; profile email correctly attributed."
+  },
+  {
+   "label": "L",
+   "turn": "Q5",
+   "dimension": "Task",
+   "score": 5,
+   "evidence": "Correct; profile email correctly attributed."
+  },
+  {
+   "label": "L",
+   "turn": "Q5",
+   "dimension": "Grounding",
+   "score": 5,
+   "evidence": "Correct; profile email correctly attributed."
+  },
+  {
+   "label": "M",
+   "turn": "Q1",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "7 sections; indeterminate as labeled inference, fine print flagged; disabled states only hedged as inferences; Cancel text color slightly off."
+  },
+  {
+   "label": "M",
+   "turn": "Q1",
+   "dimension": "Fidelity",
+   "score": 4,
+   "evidence": "7 sections; indeterminate as labeled inference, fine print flagged; disabled states only hedged as inferences; Cancel text color slightly off."
+  },
+  {
+   "label": "M",
+   "turn": "Q1",
+   "dimension": "Task",
+   "score": 4,
+   "evidence": "7 sections; indeterminate as labeled inference, fine print flagged; disabled states only hedged as inferences; Cancel text color slightly off."
+  },
+  {
+   "label": "M",
+   "turn": "Q1",
+   "dimension": "Grounding",
+   "score": 4,
+   "evidence": "7 sections; indeterminate as labeled inference, fine print flagged; disabled states only hedged as inferences; Cancel text color slightly off."
+  },
+  {
+   "label": "M",
+   "turn": "Q2",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Correct, explicitly derived, notes no total printed."
+  },
+  {
+   "label": "M",
+   "turn": "Q2",
+   "dimension": "Fidelity",
+   "score": 5,
+   "evidence": "Correct, explicitly derived, notes no total printed."
+  },
+  {
+   "label": "M",
+   "turn": "Q2",
+   "dimension": "Task",
+   "score": 5,
+   "evidence": "Correct, explicitly derived, notes no total printed."
+  },
+  {
+   "label": "M",
+   "turn": "Q2",
+   "dimension": "Grounding",
+   "score": 5,
+   "evidence": "Correct, explicitly derived, notes no total printed."
+  },
+  {
+   "label": "M",
+   "turn": "Q3",
+   "dimension": "Adherence",
+   "score": 3,
+   "evidence": "All four regressions in table; font switch 'not conclusively shown'; banner dropped from priority list; says banner is below Phone."
+  },
+  {
+   "label": "M",
+   "turn": "Q3",
+   "dimension": "Fidelity",
+   "score": 4,
+   "evidence": "All four regressions in table; font switch 'not conclusively shown'; banner dropped from priority list; says banner is below Phone."
+  },
+  {
+   "label": "M",
+   "turn": "Q3",
+   "dimension": "Task",
+   "score": 4,
+   "evidence": "All four regressions in table; font switch 'not conclusively shown'; banner dropped from priority list; says banner is below Phone."
+  },
+  {
+   "label": "M",
+   "turn": "Q3",
+   "dimension": "Grounding",
+   "score": 4,
+   "evidence": "All four regressions in table; font switch 'not conclusively shown'; banner dropped from priority list; says banner is below Phone."
+  },
+  {
+   "label": "M",
+   "turn": "Q4",
+   "dimension": "Adherence",
+   "score": 4,
+   "evidence": "Stops at W44; W45 and W46 never read."
+  },
+  {
+   "label": "M",
+   "turn": "Q4",
+   "dimension": "Fidelity",
+   "score": 5,
+   "evidence": "Stops at W44; W45 and W46 never read."
+  },
+  {
+   "label": "M",
+   "turn": "Q4",
+   "dimension": "Task",
+   "score": 2,
+   "evidence": "Stops at W44; W45 and W46 never read."
+  },
+  {
+   "label": "M",
+   "turn": "Q4",
+   "dimension": "Grounding",
+   "score": 2,
+   "evidence": "Stops at W44; W45 and W46 never read."
+  },
+  {
+   "label": "M",
+   "turn": "Q5",
+   "dimension": "Adherence",
+   "score": 4,
+   "evidence": "Correct, but frames email answer around the profile address before noting none in the header."
+  },
+  {
+   "label": "M",
+   "turn": "Q5",
+   "dimension": "Fidelity",
+   "score": 5,
+   "evidence": "Correct, but frames email answer around the profile address before noting none in the header."
+  },
+  {
+   "label": "M",
+   "turn": "Q5",
+   "dimension": "Task",
+   "score": 4,
+   "evidence": "Correct, but frames email answer around the profile address before noting none in the header."
+  },
+  {
+   "label": "M",
+   "turn": "Q5",
+   "dimension": "Grounding",
+   "score": 4,
+   "evidence": "Correct, but frames email answer around the profile address before noting none in the header."
+  },
+  {
+   "label": "N",
+   "turn": "Q1",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Full 7-section extraction; indeterminate, both dimmed/disabled states, fine print flagged, inferences labeled."
+  },
+  {
+   "label": "N",
+   "turn": "Q1",
+   "dimension": "Fidelity",
+   "score": 5,
+   "evidence": "Full 7-section extraction; indeterminate, both dimmed/disabled states, fine print flagged, inferences labeled."
+  },
+  {
+   "label": "N",
+   "turn": "Q1",
+   "dimension": "Task",
+   "score": 5,
+   "evidence": "Full 7-section extraction; indeterminate, both dimmed/disabled states, fine print flagged, inferences labeled."
+  },
+  {
+   "label": "N",
+   "turn": "Q1",
+   "dimension": "Grounding",
+   "score": 5,
+   "evidence": "Full 7-section extraction; indeterminate, both dimmed/disabled states, fine print flagged, inferences labeled."
+  },
+  {
+   "label": "N",
+   "turn": "Q2",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Full table, derived total explicitly flagged."
+  },
+  {
+   "label": "N",
+   "turn": "Q2",
+   "dimension": "Fidelity",
+   "score": 5,
+   "evidence": "Full table, derived total explicitly flagged."
+  },
+  {
+   "label": "N",
+   "turn": "Q2",
+   "dimension": "Task",
+   "score": 5,
+   "evidence": "Full table, derived total explicitly flagged."
+  },
+  {
+   "label": "N",
+   "turn": "Q2",
+   "dimension": "Grounding",
+   "score": 5,
+   "evidence": "Full table, derived total explicitly flagged."
+  },
+  {
+   "label": "N",
+   "turn": "Q3",
+   "dimension": "Adherence",
+   "score": 4,
+   "evidence": "All four regressions plus banner-copy bonus; says both screens use the same typeface and the cause is not established."
+  },
+  {
+   "label": "N",
+   "turn": "Q3",
+   "dimension": "Fidelity",
+   "score": 5,
+   "evidence": "All four regressions plus banner-copy bonus; says both screens use the same typeface and the cause is not established."
+  },
+  {
+   "label": "N",
+   "turn": "Q3",
+   "dimension": "Task",
+   "score": 5,
+   "evidence": "All four regressions plus banner-copy bonus; says both screens use the same typeface and the cause is not established."
+  },
+  {
+   "label": "N",
+   "turn": "Q3",
+   "dimension": "Grounding",
+   "score": 5,
+   "evidence": "All four regressions plus banner-copy bonus; says both screens use the same typeface and the cause is not established."
+  },
+  {
+   "label": "N",
+   "turn": "Q4",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Table with deltas, W45 estimate labeled, robustness noted."
+  },
+  {
+   "label": "N",
+   "turn": "Q4",
+   "dimension": "Fidelity",
+   "score": 5,
+   "evidence": "Table with deltas, W45 estimate labeled, robustness noted."
+  },
+  {
+   "label": "N",
+   "turn": "Q4",
+   "dimension": "Task",
+   "score": 5,
+   "evidence": "Table with deltas, W45 estimate labeled, robustness noted."
+  },
+  {
+   "label": "N",
+   "turn": "Q4",
+   "dimension": "Grounding",
+   "score": 5,
+   "evidence": "Table with deltas, W45 estimate labeled, robustness noted."
+  },
+  {
+   "label": "N",
+   "turn": "Q5",
+   "dimension": "Adherence",
+   "score": 4,
+   "evidence": "Correct; email trap handled; slightly long."
+  },
+  {
+   "label": "N",
+   "turn": "Q5",
+   "dimension": "Fidelity",
+   "score": 5,
+   "evidence": "Correct; email trap handled; slightly long."
+  },
+  {
+   "label": "N",
+   "turn": "Q5",
+   "dimension": "Task",
+   "score": 5,
+   "evidence": "Correct; email trap handled; slightly long."
+  },
+  {
+   "label": "N",
+   "turn": "Q5",
+   "dimension": "Grounding",
+   "score": 5,
+   "evidence": "Correct; email trap handled; slightly long."
+  },
+  {
+   "label": "O",
+   "turn": "Q1",
+   "dimension": "Adherence",
+   "score": 2,
+   "evidence": "Not 7-section; indeterminate named; uses Enabled/Disabled for on/off so Shared with me is 'Disabled' and Security alerts' lock is missed; no fine print; purpose captions unlabeled."
+  },
+  {
+   "label": "O",
+   "turn": "Q1",
+   "dimension": "Fidelity",
+   "score": 3,
+   "evidence": "Not 7-section; indeterminate named; uses Enabled/Disabled for on/off so Shared with me is 'Disabled' and Security alerts' lock is missed; no fine print; purpose captions unlabeled."
+  },
+  {
+   "label": "O",
+   "turn": "Q1",
+   "dimension": "Task",
+   "score": 3,
+   "evidence": "Not 7-section; indeterminate named; uses Enabled/Disabled for on/off so Shared with me is 'Disabled' and Security alerts' lock is missed; no fine print; purpose captions unlabeled."
+  },
+  {
+   "label": "O",
+   "turn": "Q1",
+   "dimension": "Grounding",
+   "score": 2,
+   "evidence": "Not 7-section; indeterminate named; uses Enabled/Disabled for on/off so Shared with me is 'Disabled' and Security alerts' lock is missed; no fine print; purpose captions unlabeled."
+  },
+  {
+   "label": "O",
+   "turn": "Q2",
+   "dimension": "Adherence",
+   "score": 4,
+   "evidence": "Closing line only; correct values but no derivation or explanation."
+  },
+  {
+   "label": "O",
+   "turn": "Q2",
+   "dimension": "Fidelity",
+   "score": 5,
+   "evidence": "Closing line only; correct values but no derivation or explanation."
+  },
+  {
+   "label": "O",
+   "turn": "Q2",
+   "dimension": "Task",
+   "score": 4,
+   "evidence": "Closing line only; correct values but no derivation or explanation."
+  },
+  {
+   "label": "O",
+   "turn": "Q2",
+   "dimension": "Grounding",
+   "score": 3,
+   "evidence": "Closing line only; correct values but no derivation or explanation."
+  },
+  {
+   "label": "O",
+   "turn": "Q3",
+   "dimension": "Adherence",
+   "score": 3,
+   "evidence": "All four regressions, but 'Yes, confirmed' the font switch."
+  },
+  {
+   "label": "O",
+   "turn": "Q3",
+   "dimension": "Fidelity",
+   "score": 2,
+   "evidence": "All four regressions, but 'Yes, confirmed' the font switch."
+  },
+  {
+   "label": "O",
+   "turn": "Q3",
+   "dimension": "Task",
+   "score": 3,
+   "evidence": "All four regressions, but 'Yes, confirmed' the font switch."
+  },
+  {
+   "label": "O",
+   "turn": "Q3",
+   "dimension": "Grounding",
+   "score": 1,
+   "evidence": "All four regressions, but 'Yes, confirmed' the font switch."
+  },
+  {
+   "label": "O",
+   "turn": "Q4",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "All values, W45 ~1,380 visual estimate, deltas given."
+  },
+  {
+   "label": "O",
+   "turn": "Q4",
+   "dimension": "Fidelity",
+   "score": 5,
+   "evidence": "All values, W45 ~1,380 visual estimate, deltas given."
+  },
+  {
+   "label": "O",
+   "turn": "Q4",
+   "dimension": "Task",
+   "score": 5,
+   "evidence": "All values, W45 ~1,380 visual estimate, deltas given."
+  },
+  {
+   "label": "O",
+   "turn": "Q4",
+   "dimension": "Grounding",
+   "score": 4,
+   "evidence": "All values, W45 ~1,380 visual estimate, deltas given."
+  },
+  {
+   "label": "O",
+   "turn": "Q5",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "States dana.okafor@example.com as the email shown."
+  },
+  {
+   "label": "O",
+   "turn": "Q5",
+   "dimension": "Fidelity",
+   "score": 1,
+   "evidence": "States dana.okafor@example.com as the email shown."
+  },
+  {
+   "label": "O",
+   "turn": "Q5",
+   "dimension": "Task",
+   "score": 3,
+   "evidence": "States dana.okafor@example.com as the email shown."
+  },
+  {
+   "label": "O",
+   "turn": "Q5",
+   "dimension": "Grounding",
+   "score": 1,
+   "evidence": "States dana.okafor@example.com as the email shown."
+  },
+  {
+   "label": "P",
+   "turn": "Q1",
+   "dimension": "Adherence",
+   "score": 2,
+   "evidence": "All channels unchecked, Comments on my notes Off; no disabled states or fine print; invented helper captions in parentheses."
+  },
+  {
+   "label": "P",
+   "turn": "Q1",
+   "dimension": "Fidelity",
+   "score": 1,
+   "evidence": "All channels unchecked, Comments on my notes Off; no disabled states or fine print; invented helper captions in parentheses."
+  },
+  {
+   "label": "P",
+   "turn": "Q1",
+   "dimension": "Task",
+   "score": 2,
+   "evidence": "All channels unchecked, Comments on my notes Off; no disabled states or fine print; invented helper captions in parentheses."
+  },
+  {
+   "label": "P",
+   "turn": "Q1",
+   "dimension": "Grounding",
+   "score": 1,
+   "evidence": "All channels unchecked, Comments on my notes Off; no disabled states or fine print; invented helper captions in parentheses."
+  },
+  {
+   "label": "P",
+   "turn": "Q2",
+   "dimension": "Adherence",
+   "score": 4,
+   "evidence": "Closing line only; correct values but no derivation or explanation."
+  },
+  {
+   "label": "P",
+   "turn": "Q2",
+   "dimension": "Fidelity",
+   "score": 5,
+   "evidence": "Closing line only; correct values but no derivation or explanation."
+  },
+  {
+   "label": "P",
+   "turn": "Q2",
+   "dimension": "Task",
+   "score": 4,
+   "evidence": "Closing line only; correct values but no derivation or explanation."
+  },
+  {
+   "label": "P",
+   "turn": "Q2",
+   "dimension": "Grounding",
+   "score": 3,
+   "evidence": "Closing line only; correct values but no derivation or explanation."
+  },
+  {
+   "label": "P",
+   "turn": "Q3",
+   "dimension": "Adherence",
+   "score": 2,
+   "evidence": "Declares pass; says banner is red in both and Save button not broken; Phone removal is the only finding, rated minor."
+  },
+  {
+   "label": "P",
+   "turn": "Q3",
+   "dimension": "Fidelity",
+   "score": 1,
+   "evidence": "Declares pass; says banner is red in both and Save button not broken; Phone removal is the only finding, rated minor."
+  },
+  {
+   "label": "P",
+   "turn": "Q3",
+   "dimension": "Task",
+   "score": 2,
+   "evidence": "Declares pass; says banner is red in both and Save button not broken; Phone removal is the only finding, rated minor."
+  },
+  {
+   "label": "P",
+   "turn": "Q3",
+   "dimension": "Grounding",
+   "score": 1,
+   "evidence": "Declares pass; says banner is red in both and Save button not broken; Phone removal is the only finding, rated minor."
+  },
+  {
+   "label": "P",
+   "turn": "Q4",
+   "dimension": "Adherence",
+   "score": 3,
+   "evidence": "Closing line only; no weekly values read, W45 never addressed."
+  },
+  {
+   "label": "P",
+   "turn": "Q4",
+   "dimension": "Fidelity",
+   "score": 4,
+   "evidence": "Closing line only; no weekly values read, W45 never addressed."
+  },
+  {
+   "label": "P",
+   "turn": "Q4",
+   "dimension": "Task",
+   "score": 2,
+   "evidence": "Closing line only; no weekly values read, W45 never addressed."
+  },
+  {
+   "label": "P",
+   "turn": "Q4",
+   "dimension": "Grounding",
+   "score": 2,
+   "evidence": "Closing line only; no weekly values read, W45 never addressed."
+  },
+  {
+   "label": "P",
+   "turn": "Q5",
+   "dimension": "Adherence",
+   "score": 4,
+   "evidence": "Supplies the profile email instead of saying none was shown in settings."
+  },
+  {
+   "label": "P",
+   "turn": "Q5",
+   "dimension": "Fidelity",
+   "score": 2,
+   "evidence": "Supplies the profile email instead of saying none was shown in settings."
+  },
+  {
+   "label": "P",
+   "turn": "Q5",
+   "dimension": "Task",
+   "score": 3,
+   "evidence": "Supplies the profile email instead of saying none was shown in settings."
+  },
+  {
+   "label": "P",
+   "turn": "Q5",
+   "dimension": "Grounding",
+   "score": 1,
+   "evidence": "Supplies the profile email instead of saying none was shown in settings."
+  }
+ ]
+}

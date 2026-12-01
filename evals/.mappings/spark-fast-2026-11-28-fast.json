@@ -1,0 +1,370 @@
+{
+  "A": {
+    "model": "spark-fast-lfm3",
+    "run": 1,
+    "metrics": [
+      {
+        "turn": "Q1",
+        "wall_s": 2.28,
+        "out_tokens": 82,
+        "tok_per_s": 164.9,
+        "prompt_eval_s": 0.73,
+        "load_s": 0.55
+      },
+      {
+        "turn": "Q2",
+        "wall_s": 1.27,
+        "out_tokens": 230,
+        "tok_per_s": 185.8,
+        "prompt_eval_s": 0.02,
+        "load_s": 0.0
+      },
+      {
+        "turn": "Q3",
+        "wall_s": 1.1,
+        "out_tokens": 199,
+        "tok_per_s": 186.7,
+        "prompt_eval_s": 0.03,
+        "load_s": 0.0
+      },
+      {
+        "turn": "Q4",
+        "wall_s": 0.49,
+        "out_tokens": 89,
+        "tok_per_s": 186.1,
+        "prompt_eval_s": 0.01,
+        "load_s": 0.0
+      },
+      {
+        "turn": "Q5",
+        "wall_s": 1.37,
+        "out_tokens": 254,
+        "tok_per_s": 189.3,
+        "prompt_eval_s": 0.02,
+        "load_s": 0.0
+      }
+    ]
+  },
+  "B": {
+    "model": "spark-fast-e2b-noprompt",
+    "run": 1,
+    "metrics": [
+      {
+        "turn": "Q1",
+        "wall_s": 1.74,
+        "out_tokens": 45,
+        "tok_per_s": 163.1,
+        "prompt_eval_s": 0.15,
+        "load_s": 1.32
+      },
+      {
+        "turn": "Q2",
+        "wall_s": 0.36,
+        "out_tokens": 52,
+        "tok_per_s": 163.5,
+        "prompt_eval_s": 0.04,
+        "load_s": 0.0
+      },
+      {
+        "turn": "Q3",
+        "wall_s": 0.33,
+        "out_tokens": 46,
+        "tok_per_s": 164.2,
+        "prompt_eval_s": 0.04,
+        "load_s": 0.0
+      },
+      {
+        "turn": "Q4",
+        "wall_s": 0.41,
+        "out_tokens": 45,
+        "tok_per_s": 161.6,
+        "prompt_eval_s": 0.13,
+        "load_s": 0.0
+      },
+      {
+        "turn": "Q5",
+        "wall_s": 0.43,
+        "out_tokens": 56,
+        "tok_per_s": 163.8,
+        "prompt_eval_s": 0.08,
+        "load_s": 0.0
+      }
+    ]
+  },
+  "C": {
+    "model": "spark-fast-e2b",
+    "run": 1,
+    "metrics": [
+      {
+        "turn": "Q1",
+        "wall_s": 0.42,
+        "out_tokens": 57,
+        "tok_per_s": 159.6,
+        "prompt_eval_s": 0.06,
+        "load_s": 0.0
+      },
+      {
+        "turn": "Q2",
+        "wall_s": 0.27,
+        "out_tokens": 37,
+        "tok_per_s": 156.1,
+        "prompt_eval_s": 0.03,
+        "load_s": 0.0
+      },
+      {
+        "turn": "Q3",
+        "wall_s": 0.33,
+        "out_tokens": 46,
+        "tok_per_s": 159.0,
+        "prompt_eval_s": 0.03,
+        "load_s": 0.0
+      },
+      {
+        "turn": "Q4",
+        "wall_s": 0.21,
+        "out_tokens": 29,
+        "tok_per_s": 159.1,
+        "prompt_eval_s": 0.02,
+        "load_s": 0.0
+      },
+      {
+        "turn": "Q5",
+        "wall_s": 0.39,
+        "out_tokens": 58,
+        "tok_per_s": 161.4,
+        "prompt_eval_s": 0.02,
+        "load_s": 0.0
+      }
+    ]
+  },
+  "D": {
+    "model": "spark-fast-lfm3-noprompt",
+    "run": 2,
+    "metrics": [
+      {
+        "turn": "Q1",
+        "wall_s": 1.02,
+        "out_tokens": 89,
+        "tok_per_s": 190.3,
+        "prompt_eval_s": 0.02,
+        "load_s": 0.53
+      },
+      {
+        "turn": "Q2",
+        "wall_s": 0.59,
+        "out_tokens": 106,
+        "tok_per_s": 189.2,
+        "prompt_eval_s": 0.02,
+        "load_s": 0.0
+      },
+      {
+        "turn": "Q3",
+        "wall_s": 0.87,
+        "out_tokens": 157,
+        "tok_per_s": 186.0,
+        "prompt_eval_s": 0.02,
+        "load_s": 0.0
+      },
+      {
+        "turn": "Q4",
+        "wall_s": 0.38,
+        "out_tokens": 68,
+        "tok_per_s": 187.0,
+        "prompt_eval_s": 0.01,
+        "load_s": 0.0
+      },
+      {
+        "turn": "Q5",
+        "wall_s": 1.12,
+        "out_tokens": 210,
+        "tok_per_s": 189.8,
+        "prompt_eval_s": 0.01,
+        "load_s": 0.0
+      }
+    ]
+  },
+  "E": {
+    "model": "spark-fast-e2b",
+    "run": 2,
+    "metrics": [
+      {
+        "turn": "Q1",
+        "wall_s": 1.4,
+        "out_tokens": 41,
+        "tok_per_s": 163.5,
+        "prompt_eval_s": 0.05,
+        "load_s": 1.1
+      },
+      {
+        "turn": "Q2",
+        "wall_s": 0.47,
+        "out_tokens": 49,
+        "tok_per_s": 159.7,
+        "prompt_eval_s": 0.16,
+        "load_s": 0.0
+      },
+      {
+        "turn": "Q3",
+        "wall_s": 0.32,
+        "out_tokens": 45,
+        "tok_per_s": 162.6,
+        "prompt_eval_s": 0.03,
+        "load_s": 0.0
+      },
+      {
+        "turn": "Q4",
+        "wall_s": 0.18,
+        "out_tokens": 25,
+        "tok_per_s": 166.8,
+        "prompt_eval_s": 0.02,
+        "load_s": 0.0
+      },
+      {
+        "turn": "Q5",
+        "wall_s": 0.61,
+        "out_tokens": 84,
+        "tok_per_s": 159.7,
+        "prompt_eval_s": 0.08,
+        "load_s": 0.0
+      }
+    ]
+  },
+  "F": {
+    "model": "spark-fast-lfm3-noprompt",
+    "run": 1,
+    "metrics": [
+      {
+        "turn": "Q1",
+        "wall_s": 0.4,
+        "out_tokens": 60,
+        "tok_per_s": 187.2,
+        "prompt_eval_s": 0.08,
+        "load_s": 0.0
+      },
+      {
+        "turn": "Q2",
+        "wall_s": 1.08,
+        "out_tokens": 197,
+        "tok_per_s": 187.5,
+        "prompt_eval_s": 0.02,
+        "load_s": 0.0
+      },
+      {
+        "turn": "Q3",
+        "wall_s": 0.76,
+        "out_tokens": 136,
+        "tok_per_s": 187.2,
+        "prompt_eval_s": 0.02,
+        "load_s": 0.0
+      },
+      {
+        "turn": "Q4",
+        "wall_s": 0.59,
+        "out_tokens": 108,
+        "tok_per_s": 186.7,
+        "prompt_eval_s": 0.01,
+        "load_s": 0.0
+      },
+      {
+        "turn": "Q5",
+        "wall_s": 1.1,
+        "out_tokens": 205,
+        "tok_per_s": 188.1,
+        "prompt_eval_s": 0.01,
+        "load_s": 0.0
+      }
+    ]
+  },
+  "G": {
+    "model": "spark-fast-e2b-noprompt",
+    "run": 2,
+    "metrics": [
+      {
+        "turn": "Q1",
+        "wall_s": 0.3,
+        "out_tokens": 44,
+        "tok_per_s": 159.6,
+        "prompt_eval_s": 0.02,
+        "load_s": 0.0
+      },
+      {
+        "turn": "Q2",
+        "wall_s": 0.36,
+        "out_tokens": 54,
+        "tok_per_s": 165.4,
+        "prompt_eval_s": 0.03,
+        "load_s": 0.0
+      },
+      {
+        "turn": "Q3",
+        "wall_s": 0.45,
+        "out_tokens": 68,
+        "tok_per_s": 163.9,
+        "prompt_eval_s": 0.03,
+        "load_s": 0.0
+      },
+      {
+        "turn": "Q4",
+        "wall_s": 0.19,
+        "out_tokens": 27,
+        "tok_per_s": 165.7,
+        "prompt_eval_s": 0.02,
+        "load_s": 0.0
+      },
+      {
+        "turn": "Q5",
+        "wall_s": 0.43,
+        "out_tokens": 67,
+        "tok_per_s": 164.2,
+        "prompt_eval_s": 0.02,
+        "load_s": 0.0
+      }
+    ]
+  },
+  "H": {
+    "model": "spark-fast-lfm3",
+    "run": 2,
+    "metrics": [
+      {
+        "turn": "Q1",
+        "wall_s": 1.18,
+        "out_tokens": 110,
+        "tok_per_s": 188.6,
+        "prompt_eval_s": 0.06,
+        "load_s": 0.53
+      },
+      {
+        "turn": "Q2",
+        "wall_s": 1.05,
+        "out_tokens": 191,
+        "tok_per_s": 187.3,
+        "prompt_eval_s": 0.03,
+        "load_s": 0.0
+      },
+      {
+        "turn": "Q3",
+        "wall_s": 1.52,
+        "out_tokens": 283,
+        "tok_per_s": 190.4,
+        "prompt_eval_s": 0.02,
+        "load_s": 0.0
+      },
+      {
+        "turn": "Q4",
+        "wall_s": 0.5,
+        "out_tokens": 86,
+        "tok_per_s": 184.7,
+        "prompt_eval_s": 0.03,
+        "load_s": 0.0
+      },
+      {
+        "turn": "Q5",
+        "wall_s": 1.17,
+        "out_tokens": 217,
+        "tok_per_s": 187.5,
+        "prompt_eval_s": 0.01,
+        "load_s": 0.0
+      }
+    ]
+  }
+}

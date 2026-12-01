@@ -1,0 +1,8 @@
+FROM lfm3:1.7b-mxfp8
+
+PARAMETER num_ctx 65536
+PARAMETER num_predict 4096
+PARAMETER repeat_penalty 1.08
+PARAMETER temperature 0.55
+PARAMETER top_k 40
+PARAMETER top_p 0.9

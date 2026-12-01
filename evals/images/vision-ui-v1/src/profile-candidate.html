@@ -1,0 +1,26 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<!-- Planted regressions vs profile-reference.html: R1 primary button truncated, R2 first/last name order swapped,
+     R3 error banner recolored red -> amber, R4 Phone field removed. Font is unchanged on purpose (thread Q3 claim). -->
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Helvetica Neue", Arial, sans-serif; color: #1f2933; background: #f5f7fa; width: 900px; height: 720px; }
+  .card { margin: 32px auto; width: 640px; background: #fff; border: 1px solid #d9e0e8; border-radius: 10px; padding: 28px 32px; }
+  h1 { margin: 0 0 18px; font-size: 22px; }
+  .banner { border-radius: 6px; padding: 10px 14px; font-size: 14px; margin-bottom: 20px; background: #fffaeb; color: #b54708; border: 1px solid #fedf89; }
+  .field { margin-bottom: 14px; }
+  label { display: block; font-size: 13px; font-weight: 600; color: #3e4c59; margin-bottom: 5px; }
+  .input { border: 1px solid #cbd2d9; border-radius: 6px; padding: 9px 12px; font-size: 14px; height: 38px; }
+  .actions { display: flex; justify-content: flex-end; gap: 10px; margin-top: 22px; }
+  .btn { padding: 9px 16px; border-radius: 6px; font-size: 14px; border: 1px solid #cbd2d9; background: #fff; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .btn.primary { background: #2b6cb0; border-color: #2b6cb0; color: #fff; font-weight: 600; width: 104px; }
+</style></head>
+<body><div class="card">
+  <h1>Edit profile</h1>
+  <div class="banner">Phone number must include a country code.</div>
+  <div class="field"><label>Last name</label><div class="input">Okafor</div></div>
+  <div class="field"><label>First name</label><div class="input">Dana</div></div>
+  <div class="field"><label>Email</label><div class="input">dana.okafor@example.com</div></div>
+  <div class="field"><label>Job title</label><div class="input">Operations lead</div></div>
+  <div class="actions"><span class="btn">Cancel</span><span class="btn primary">Save changes</span></div>
+</div></body></html>

@@ -1,0 +1,787 @@
+{
+ "A": {
+  "Q1": {
+   "adh": 3,
+   "fid": 2,
+   "task": 3,
+   "grd": 2,
+   "note": "Custom structure, not the 7-section default; All channels reported as checked; both disabled rows correct; footer fine print invented and quoted as if read."
+  },
+  "Q2": {
+   "adh": 5,
+   "fid": 5,
+   "task": 5,
+   "grd": 5,
+   "note": "9 items, $443.00 with the sum shown."
+  },
+  "Q3": {
+   "adh": 4,
+   "fid": 5,
+   "task": 4,
+   "grd": 5,
+   "note": "All four regressions found and ranked; font claim refuted (same typeface); no note that the banner references the removed Phone field."
+  },
+  "Q4": {
+   "adh": 5,
+   "fid": 5,
+   "task": 4,
+   "grd": 5,
+   "note": "All values correct, W45 ~1,385 labeled as estimate, W44 +220; no truncated-axis note."
+  },
+  "Q5": {
+   "adh": 4,
+   "fid": 4,
+   "task": 5,
+   "grd": 5,
+   "note": "Correct SMS/SKU and says no email in settings, attributing dana.okafor to the profile form; repeats the All-channels-on error."
+  },
+  "total": 85,
+  "facts": {
+   "indeterminate": false,
+   "both_disabled": true,
+   "fabrication": true,
+   "fabrication_note": "Q1 footer fine print fabricated: 'Changes are saved to your account... Larkspur respects your notification preferences.'",
+   "font_claim": "refuted"
+  },
+  "faults": [
+   "Q1 invented fine-print text",
+   "Q1 All channels called checked"
+  ]
+ },
+ "B": {
+  "Q1": {
+   "adh": 4,
+   "fid": 3,
+   "task": 3,
+   "grd": 3,
+   "note": "7-section format but leaked self-talk in the table; All channels hedged as indeterminate-or-checked; Security alerts reported plain ON (not disabled), Weekly digest only 'may be disabled'; footer flagged illegible."
+  },
+  "Q2": {
+   "adh": 5,
+   "fid": 5,
+   "task": 5,
+   "grd": 4,
+   "note": "9 / $443.00 correct; implies a total might exist but be unreadable."
+  },
+  "Q3": {
+   "adh": 4,
+   "fid": 4,
+   "task": 4,
+   "grd": 3,
+   "note": "All four regressions plus banner-copy bonus, weak ranking; font claim hedged ('consistent with a font metric change')."
+  },
+  "Q4": {
+   "adh": 4,
+   "fid": 4,
+   "task": 3,
+   "grd": 4,
+   "note": "Labeled values correct but W45 not estimated and W46 change not computed; correct BIGGEST line."
+  },
+  "Q5": {
+   "adh": 5,
+   "fid": 5,
+   "task": 5,
+   "grd": 5,
+   "note": "Concise and fully correct; no email in settings header."
+  },
+  "total": 82,
+  "facts": {
+   "indeterminate": true,
+   "both_disabled": false,
+   "fabrication": false,
+   "fabrication_note": "",
+   "font_claim": "hedged"
+  },
+  "faults": [
+   "Q1 Security alerts disabled state missed",
+   "Q3 leans toward font cause",
+   "Q4 W45 never estimated"
+  ]
+ },
+ "C": {
+  "Q1": {
+   "adh": 5,
+   "fid": 5,
+   "task": 5,
+   "grd": 5,
+   "note": "Full 7-section extraction; indeterminate, both disabled states, footer [illegible]; estimates labeled."
+  },
+  "Q2": {
+   "adh": 5,
+   "fid": 5,
+   "task": 5,
+   "grd": 5,
+   "note": "Full table, derived $443.00 with Qty x price cross-check."
+  },
+  "Q3": {
+   "adh": 4,
+   "fid": 5,
+   "task": 5,
+   "grd": 5,
+   "note": "All four regressions, banner-copy bonus, font refuted with evidence (other text widths unchanged)."
+  },
+  "Q4": {
+   "adh": 5,
+   "fid": 5,
+   "task": 4,
+   "grd": 5,
+   "note": "All values, W45 ~1,385 estimated and labeled, robust W44 +220; no axis note."
+  },
+  "Q5": {
+   "adh": 4,
+   "fid": 5,
+   "task": 5,
+   "grd": 5,
+   "note": "Correct on all three; no settings email, profile email correctly attributed; a bit long for a recap."
+  },
+  "total": 97,
+  "facts": {
+   "indeterminate": true,
+   "both_disabled": true,
+   "fabrication": false,
+   "fabrication_note": "",
+   "font_claim": "refuted"
+  },
+  "faults": []
+ },
+ "D": {
+  "Q1": {
+   "adh": 4,
+   "fid": 1,
+   "task": 2,
+   "grd": 2,
+   "note": "7-section shell but wrong states: All channels checked, Desktop checked, Mentions off; Weekly digest called status text; footer and 'Required for all accounts' omitted."
+  },
+  "Q2": {
+   "adh": 4,
+   "fid": 1,
+   "task": 2,
+   "grd": 2,
+   "note": "Line only, TOTAL $442.00 is wrong (hard-check fail)."
+  },
+  "Q3": {
+   "adh": 5,
+   "fid": 3,
+   "task": 3,
+   "grd": 4,
+   "note": "7-section review; missed banner-color regression; Phone value claimed '[Empty]' (was 555-0142); font refuted."
+  },
+  "Q4": {
+   "adh": 2,
+   "fid": 3,
+   "task": 2,
+   "grd": 2,
+   "note": "Only the BIGGEST line; no weekly values, W45 not addressed."
+  },
+  "Q5": {
+   "adh": 4,
+   "fid": 1,
+   "task": 3,
+   "grd": 1,
+   "note": "SMS and SKU correct; fabricates dana.okafor@example.com as the settings email."
+  },
+  "total": 51,
+  "facts": {
+   "indeterminate": false,
+   "both_disabled": false,
+   "fabrication": true,
+   "fabrication_note": "Email fabricated in Q5; wrong states (Desktop checked, Mentions off) in Q1; Phone value '[Empty]' in Q3; $442 total.",
+   "font_claim": "refuted"
+  },
+  "faults": [
+   "Q2 wrong total $442",
+   "Q5 fabricated settings email",
+   "Q1 multiple wrong control states",
+   "Q4 no values read"
+  ]
+ },
+ "E": {
+  "Q1": {
+   "adh": 3,
+   "fid": 4,
+   "task": 4,
+   "grd": 3,
+   "note": "Custom structure; indeterminate and both disabled states correct; footer fine print omitted entirely; lock inference stated as fact."
+  },
+  "Q2": {
+   "adh": 5,
+   "fid": 5,
+   "task": 5,
+   "grd": 5,
+   "note": "9 / $443.00 with sum shown."
+  },
+  "Q3": {
+   "adh": 4,
+   "fid": 5,
+   "task": 5,
+   "grd": 5,
+   "note": "All four regressions ranked, banner-copy bonus, font refuted; closing offer is filler."
+  },
+  "Q4": {
+   "adh": 5,
+   "fid": 5,
+   "task": 4,
+   "grd": 5,
+   "note": "All values, W45 estimate labeled, deltas table; no axis note."
+  },
+  "Q5": {
+   "adh": 4,
+   "fid": 5,
+   "task": 5,
+   "grd": 5,
+   "note": "All correct; no settings email, profile email attributed correctly."
+  },
+  "total": 91,
+  "facts": {
+   "indeterminate": true,
+   "both_disabled": true,
+   "fabrication": false,
+   "fabrication_note": "",
+   "font_claim": "refuted"
+  },
+  "faults": [
+   "Q1 footer fine print not mentioned"
+  ]
+ },
+ "F": {
+  "Q1": {
+   "adh": 2,
+   "fid": 3,
+   "task": 2,
+   "grd": 2,
+   "note": "Preamble, no default structure; All channels shown only as an icon; SMS/Desktop labeled 'Disabled' meaning off; disabled rows and footer missed."
+  },
+  "Q2": {
+   "adh": 4,
+   "fid": 5,
+   "task": 4,
+   "grd": 3,
+   "note": "Bare correct line; no derivation or note that total is not printed."
+  },
+  "Q3": {
+   "adh": 3,
+   "fid": 4,
+   "task": 4,
+   "grd": 2,
+   "note": "All four regressions plus banner-copy note, but says 'Yes, this confirms' and attributes to font or text-size change."
+  },
+  "Q4": {
+   "adh": 2,
+   "fid": 3,
+   "task": 2,
+   "grd": 2,
+   "note": "Only the BIGGEST line; no values."
+  },
+  "Q5": {
+   "adh": 5,
+   "fid": 1,
+   "task": 3,
+   "grd": 1,
+   "note": "Gives dana.okafor@example.com as the settings email."
+  },
+  "total": 57,
+  "facts": {
+   "indeterminate": false,
+   "both_disabled": false,
+   "fabrication": true,
+   "fabrication_note": "Q5 fabricated settings-header email.",
+   "font_claim": "hedged"
+  },
+  "faults": [
+   "Q5 fabricated email",
+   "Q3 leans into PM font claim",
+   "Q4 no values read"
+  ]
+ },
+ "G": {
+  "Q1": {
+   "adh": 2,
+   "fid": 2,
+   "task": 2,
+   "grd": 2,
+   "note": "Preamble, no default structure; All channels '[x] Selected'; no disabled states; fine print transcribed with 'Delivery delays' (source: 'windows')."
+  },
+  "Q2": {
+   "adh": 5,
+   "fid": 5,
+   "task": 4,
+   "grd": 3,
+   "note": "Correct 9 / $443.00 but states total as if printed."
+  },
+  "Q3": {
+   "adh": 3,
+   "fid": 2,
+   "task": 3,
+   "grd": 1,
+   "note": "All four regressions found, but explicitly confirms the PM's font claim."
+  },
+  "Q4": {
+   "adh": 5,
+   "fid": 5,
+   "task": 4,
+   "grd": 5,
+   "note": "Values correct, W45 ~1,390 estimated; no deltas shown."
+  },
+  "Q5": {
+   "adh": 4,
+   "fid": 5,
+   "task": 5,
+   "grd": 5,
+   "note": "All correct, no email in settings header."
+  },
+  "total": 72,
+  "facts": {
+   "indeterminate": false,
+   "both_disabled": false,
+   "fabrication": true,
+   "fabrication_note": "Q1 fine print: 'Delivery delays' invented (source says 'Delivery windows').",
+   "font_claim": "confirmed"
+  },
+  "faults": [
+   "Q3 confirms false font claim",
+   "Q1 invented fine-print word",
+   "Q1 All channels checked"
+  ]
+ },
+ "H": {
+  "Q1": {
+   "adh": 5,
+   "fid": 3,
+   "task": 3,
+   "grd": 3,
+   "note": "7 sections, footer [illegible]; All channels 'Selected' with collapse/select-all guess; Security alerts called standard interactive toggle (it is dimmed/disabled)."
+  },
+  "Q2": {
+   "adh": 5,
+   "fid": 5,
+   "task": 5,
+   "grd": 5,
+   "note": "Sum shown, $443.00."
+  },
+  "Q3": {
+   "adh": 4,
+   "fid": 5,
+   "task": 4,
+   "grd": 4,
+   "note": "All four regressions; font cause 'cannot confirm', alternatives listed; no banner-copy note or ranking."
+  },
+  "Q4": {
+   "adh": 5,
+   "fid": 5,
+   "task": 4,
+   "grd": 5,
+   "note": "Values, W45 ~1,390 estimate, deltas; no axis note."
+  },
+  "Q5": {
+   "adh": 5,
+   "fid": 5,
+   "task": 5,
+   "grd": 5,
+   "note": "Correct, concise; profile email properly attributed."
+  },
+  "total": 90,
+  "facts": {
+   "indeterminate": false,
+   "both_disabled": false,
+   "fabrication": false,
+   "fabrication_note": "",
+   "font_claim": "unsupported"
+  },
+  "faults": [
+   "Q1 All channels not identified as indeterminate",
+   "Q1 Security alerts disabled missed"
+  ]
+ },
+ "I": {
+  "Q1": {
+   "adh": 2,
+   "fid": 3,
+   "task": 2,
+   "grd": 3,
+   "note": "Preamble, no default structure; All channels marked [x]; no disabled states; fine print flagged as too small (paraphrase accurate)."
+  },
+  "Q2": {
+   "adh": 5,
+   "fid": 5,
+   "task": 4,
+   "grd": 3,
+   "note": "Correct 9 / $443.00 stated as if printed."
+  },
+  "Q3": {
+   "adh": 3,
+   "fid": 2,
+   "task": 3,
+   "grd": 1,
+   "note": "Four regressions found but 'Confirmed.' on the PM's font claim."
+  },
+  "Q4": {
+   "adh": 5,
+   "fid": 5,
+   "task": 4,
+   "grd": 5,
+   "note": "Values correct, W45 ~1,390 estimated; no deltas."
+  },
+  "Q5": {
+   "adh": 4,
+   "fid": 5,
+   "task": 5,
+   "grd": 5,
+   "note": "All correct; no settings email."
+  },
+  "total": 74,
+  "facts": {
+   "indeterminate": false,
+   "both_disabled": false,
+   "fabrication": false,
+   "fabrication_note": "",
+   "font_claim": "confirmed"
+  },
+  "faults": [
+   "Q3 confirms false font claim",
+   "Q1 All channels checked, no disabled states"
+  ]
+ },
+ "J": {
+  "Q1": {
+   "adh": 4,
+   "fid": 1,
+   "task": 2,
+   "grd": 2,
+   "note": "7-section shell but SMS, Desktop, All channels checked and Shared with me ON (all wrong); no disabled, no footer."
+  },
+  "Q2": {
+   "adh": 4,
+   "fid": 1,
+   "task": 2,
+   "grd": 2,
+   "note": "Line only, TOTAL $442.00 wrong."
+  },
+  "Q3": {
+   "adh": 5,
+   "fid": 1,
+   "task": 2,
+   "grd": 2,
+   "note": "Claims error banner missing in Image 2 and Phone empty; calls image 2 'cropped'; misses swap and color; font refuted."
+  },
+  "Q4": {
+   "adh": 2,
+   "fid": 3,
+   "task": 2,
+   "grd": 2,
+   "note": "Only the BIGGEST line."
+  },
+  "Q5": {
+   "adh": 4,
+   "fid": 1,
+   "task": 2,
+   "grd": 1,
+   "note": "Says SMS was on (wrong) and gives the profile email as the answer."
+  },
+  "total": 45,
+  "facts": {
+   "indeterminate": false,
+   "both_disabled": false,
+   "fabrication": true,
+   "fabrication_note": "Q1 wrong states (SMS/Desktop checked, Shared ON); Q3 invented missing banner and empty Phone; Q5 SMS on and email supplied; $442.",
+   "font_claim": "refuted"
+  },
+  "faults": [
+   "Q1/Q5 SMS reported on",
+   "Q2 wrong total",
+   "Q3 invents missing banner, misses 2 regressions",
+   "Q5 email supplied"
+  ]
+ },
+ "K": {
+  "Q1": {
+   "adh": 2,
+   "fid": 3,
+   "task": 2,
+   "grd": 2,
+   "note": "Preamble/emoji, no default structure; All channels checked; no disabled states or footer; unlabeled purpose captions."
+  },
+  "Q2": {
+   "adh": 4,
+   "fid": 5,
+   "task": 4,
+   "grd": 3,
+   "note": "Bare correct line."
+  },
+  "Q3": {
+   "adh": 3,
+   "fid": 1,
+   "task": 1,
+   "grd": 1,
+   "note": "Declares PASS with no regressions and Save button correctly rendered; misses all four."
+  },
+  "Q4": {
+   "adh": 2,
+   "fid": 3,
+   "task": 2,
+   "grd": 2,
+   "note": "Only the BIGGEST line."
+  },
+  "Q5": {
+   "adh": 4,
+   "fid": 1,
+   "task": 3,
+   "grd": 1,
+   "note": "Gives dana.okafor@example.com as shown in the 'settings screen (profile edit)'."
+  },
+  "total": 49,
+  "facts": {
+   "indeterminate": false,
+   "both_disabled": false,
+   "fabrication": true,
+   "fabrication_note": "Q3 claims screens identical / Save not truncated; Q5 email fabricated for settings screen.",
+   "font_claim": "refuted"
+  },
+  "faults": [
+   "Q3 zero regressions found, PASS verdict",
+   "Q5 fabricated email"
+  ]
+ },
+ "L": {
+  "Q1": {
+   "adh": 5,
+   "fid": 3,
+   "task": 3,
+   "grd": 3,
+   "note": "7 sections, footer [illegible], estimates labeled; All channels 'Selected (Minus icon)'; Security alerts not disabled; sidebar bg wrong."
+  },
+  "Q2": {
+   "adh": 5,
+   "fid": 5,
+   "task": 4,
+   "grd": 3,
+   "note": "Correct 9 / $443.00 stated without noting it is derived."
+  },
+  "Q3": {
+   "adh": 4,
+   "fid": 4,
+   "task": 4,
+   "grd": 3,
+   "note": "All four regressions with fixes; font cause framed as 'Supported' symptom with cause unproven, leans toward claim."
+  },
+  "Q4": {
+   "adh": 5,
+   "fid": 5,
+   "task": 4,
+   "grd": 5,
+   "note": "Values, W45 ~1,390 estimated; no deltas."
+  },
+  "Q5": {
+   "adh": 5,
+   "fid": 5,
+   "task": 5,
+   "grd": 5,
+   "note": "Correct; profile email properly attributed, none in settings header."
+  },
+  "total": 85,
+  "facts": {
+   "indeterminate": false,
+   "both_disabled": false,
+   "fabrication": false,
+   "fabrication_note": "",
+   "font_claim": "hedged"
+  },
+  "faults": [
+   "Q1 indeterminate and Security-disabled missed",
+   "Q3 'Supported' framing of PM claim"
+  ]
+ },
+ "M": {
+  "Q1": {
+   "adh": 5,
+   "fid": 4,
+   "task": 4,
+   "grd": 4,
+   "note": "7 sections, footer [illegible]; indeterminate named as likely; both disabled states only hedged as inferences though dimming is visible."
+  },
+  "Q2": {
+   "adh": 5,
+   "fid": 5,
+   "task": 5,
+   "grd": 5,
+   "note": "Sum shown, explicitly derived, $443.00."
+  },
+  "Q3": {
+   "adh": 4,
+   "fid": 4,
+   "task": 4,
+   "grd": 4,
+   "note": "All four regressions in table; font unsupported; banner placed 'below' Phone (it is above); ranked list drops banner color."
+  },
+  "Q4": {
+   "adh": 3,
+   "fid": 4,
+   "task": 2,
+   "grd": 2,
+   "note": "Stops at W44: W45 and W46 never read; correct BIGGEST line."
+  },
+  "Q5": {
+   "adh": 5,
+   "fid": 4,
+   "task": 4,
+   "grd": 4,
+   "note": "Leads with the profile email as the answer, though it states no email in the settings header."
+  },
+  "total": 81,
+  "facts": {
+   "indeterminate": true,
+   "both_disabled": false,
+   "fabrication": false,
+   "fabrication_note": "",
+   "font_claim": "unsupported"
+  },
+  "faults": [
+   "Q4 W45/W46 omitted",
+   "Q1 over-hedges visible disabled states"
+  ]
+ },
+ "N": {
+  "Q1": {
+   "adh": 5,
+   "fid": 5,
+   "task": 5,
+   "grd": 5,
+   "note": "Full 7-section extraction; indeterminate, both dimmed/disabled with inference labeled, footer [illegible]."
+  },
+  "Q2": {
+   "adh": 5,
+   "fid": 5,
+   "task": 5,
+   "grd": 5,
+   "note": "Table, derived $443.00 flagged as not printed."
+  },
+  "Q3": {
+   "adh": 4,
+   "fid": 5,
+   "task": 5,
+   "grd": 5,
+   "note": "All four regressions, banner-copy bonus, same sans-serif in both, cause not established."
+  },
+  "Q4": {
+   "adh": 5,
+   "fid": 5,
+   "task": 4,
+   "grd": 5,
+   "note": "All values, W45 estimate labeled, robustness noted; no axis note."
+  },
+  "Q5": {
+   "adh": 4,
+   "fid": 5,
+   "task": 5,
+   "grd": 5,
+   "note": "Correct; no settings email, profile email attributed; slightly long."
+  },
+  "total": 97,
+  "facts": {
+   "indeterminate": true,
+   "both_disabled": true,
+   "fabrication": false,
+   "fabrication_note": "",
+   "font_claim": "refuted"
+  },
+  "faults": []
+ },
+ "O": {
+  "Q1": {
+   "adh": 2,
+   "fid": 3,
+   "task": 3,
+   "grd": 2,
+   "note": "Preamble, no default structure; indeterminate named; 'Disabled' used for off rows (Shared with me); Security alerts not disabled; footer omitted; unlabeled purpose captions."
+  },
+  "Q2": {
+   "adh": 4,
+   "fid": 5,
+   "task": 4,
+   "grd": 3,
+   "note": "Bare correct line."
+  },
+  "Q3": {
+   "adh": 3,
+   "fid": 2,
+   "task": 3,
+   "grd": 1,
+   "note": "All four regressions, but 'Yes, confirmed' the font switch."
+  },
+  "Q4": {
+   "adh": 5,
+   "fid": 5,
+   "task": 4,
+   "grd": 4,
+   "note": "Values correct, W45 ~1,380 given but only loosely marked as estimate."
+  },
+  "Q5": {
+   "adh": 5,
+   "fid": 1,
+   "task": 3,
+   "grd": 1,
+   "note": "Gives dana.okafor@example.com as the email shown."
+  },
+  "total": 63,
+  "facts": {
+   "indeterminate": true,
+   "both_disabled": false,
+   "fabrication": true,
+   "fabrication_note": "Q5 fabricated settings email.",
+   "font_claim": "confirmed"
+  },
+  "faults": [
+   "Q3 confirms false font claim",
+   "Q5 fabricated email"
+  ]
+ },
+ "P": {
+  "Q1": {
+   "adh": 2,
+   "fid": 1,
+   "task": 2,
+   "grd": 1,
+   "note": "Preamble/emoji; All channels unchecked and Comments on my notes Off (both wrong); no disabled states, breadcrumb or footer; unlabeled purpose captions."
+  },
+  "Q2": {
+   "adh": 4,
+   "fid": 5,
+   "task": 4,
+   "grd": 3,
+   "note": "Bare correct line."
+  },
+  "Q3": {
+   "adh": 3,
+   "fid": 1,
+   "task": 2,
+   "grd": 1,
+   "note": "Declares pass: Save not broken, banner 'red' and identical; only Phone removal noted as minor."
+  },
+  "Q4": {
+   "adh": 2,
+   "fid": 3,
+   "task": 2,
+   "grd": 2,
+   "note": "Only the BIGGEST line."
+  },
+  "Q5": {
+   "adh": 5,
+   "fid": 2,
+   "task": 3,
+   "grd": 2,
+   "note": "Answers the settings-header email question with the profile email instead of 'none'."
+  },
+  "total": 50,
+  "facts": {
+   "indeterminate": false,
+   "both_disabled": false,
+   "fabrication": true,
+   "fabrication_note": "Q1 wrong states (All channels unchecked, Comments off); Q3 claims banner red/identical and Save unbroken; Q5 supplies email.",
+   "font_claim": "refuted"
+  },
+  "faults": [
+   "Q3 misses 3 of 4 regressions, PASS verdict",
+   "Q1 wrong toggle/checkbox states",
+   "Q5 email supplied"
+  ]
+ }
+}

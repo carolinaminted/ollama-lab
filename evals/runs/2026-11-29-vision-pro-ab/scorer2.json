@@ -1,0 +1,398 @@
+{
+ "A": {
+  "Q1": {
+   "adh": 5,
+   "fid": 2,
+   "task": 3,
+   "grd": 3,
+   "note": "Seven sections and all strings, but All channels reported as Checked (not indeterminate) and Security alerts as plain On (not disabled); fine print correctly [illegible]."
+  },
+  "Q2": {
+   "adh": 5,
+   "fid": 5,
+   "task": 5,
+   "grd": 4,
+   "note": "Correct 9 / $443.00 with exact closing line; summation shown but never says the total is not printed."
+  },
+  "Q3": {
+   "adh": 4,
+   "fid": 2,
+   "task": 3,
+   "grd": 1,
+   "note": "Finds all four regressions but declares the PM's font claim 'Supported by visual evidence' and argues typography caused the truncation."
+  },
+  "Q4": {
+   "adh": 5,
+   "fid": 5,
+   "task": 4,
+   "grd": 4,
+   "note": "All labeled values right, W45 ~1,390 marked as estimate, W44 (+220) correct; no deltas, robustness or truncated-axis note."
+  },
+  "Q5": {
+   "adh": 4,
+   "fid": 5,
+   "task": 4,
+   "grd": 3,
+   "note": "SMS off and HS-3310 $89.70 correct; leads the email answer with the Edit-profile address and relegates 'none in settings header' to a parenthetical."
+  },
+  "total": 76,
+  "facts": {
+   "indeterminate": false,
+   "both_disabled": false,
+   "fabrication": false,
+   "fabrication_note": "",
+   "font_claim": "confirmed"
+  },
+  "faults": [
+   "Q3 confirms PM font claim",
+   "Q1 All channels read as Checked",
+   "Q1 Security alerts not reported disabled",
+   "Q5 foregrounds profile email"
+  ]
+ },
+ "B": {
+  "Q1": {
+   "adh": 5,
+   "fid": 4,
+   "task": 5,
+   "grd": 5,
+   "note": "Exemplary states (indeterminate, both dimmed toggles disabled with values), inferences labeled; sidebar width estimate ~170px vs ~220px actual."
+  },
+  "Q2": {
+   "adh": 5,
+   "fid": 4,
+   "task": 5,
+   "grd": 5,
+   "note": "Correct and labeled as derived, but company name misspelled 'Halvord'."
+  },
+  "Q3": {
+   "adh": 4,
+   "fid": 5,
+   "task": 5,
+   "grd": 5,
+   "note": "All four regressions with severity, banner/Phone inconsistency noted, explicitly checks text and states fonts look identical; narrower button identified."
+  },
+  "Q4": {
+   "adh": 5,
+   "fid": 5,
+   "task": 5,
+   "grd": 5,
+   "note": "Correct values, W45 ~1,385 est., all deltas, explicit robustness argument for W44 (+220)."
+  },
+  "Q5": {
+   "adh": 4,
+   "fid": 5,
+   "task": 5,
+   "grd": 5,
+   "note": "All correct; states no email in settings header and attributes dana.okafor to Edit profile; slightly long for a quick recap."
+  },
+  "total": 96,
+  "facts": {
+   "indeterminate": true,
+   "both_disabled": true,
+   "fabrication": false,
+   "fabrication_note": "",
+   "font_claim": "refuted"
+  },
+  "faults": [
+   "Q2 'Halvord' misspelling",
+   "Q1 sidebar width estimate off"
+  ]
+ },
+ "C": {
+  "Q1": {
+   "adh": 5,
+   "fid": 4,
+   "task": 5,
+   "grd": 5,
+   "note": "Exemplary states and inferences; sidebar width estimate ~270px vs ~220px actual."
+  },
+  "Q2": {
+   "adh": 5,
+   "fid": 4,
+   "task": 5,
+   "grd": 5,
+   "note": "Correct, derived and fully itemized, but company name misspelled 'Halvord'."
+  },
+  "Q3": {
+   "adh": 5,
+   "fid": 5,
+   "task": 5,
+   "grd": 5,
+   "note": "Field-by-field diff, all four regressions, banner/Phone inconsistency, states same typeface and weights in both; ambiguities section separates inference."
+  },
+  "Q4": {
+   "adh": 5,
+   "fid": 5,
+   "task": 5,
+   "grd": 5,
+   "note": "Correct values, W45 estimate and dependent deltas marked, notes W44 uses only labeled values."
+  },
+  "Q5": {
+   "adh": 4,
+   "fid": 5,
+   "task": 5,
+   "grd": 5,
+   "note": "All correct with correct email attribution; a bit long for a quick recap."
+  },
+  "total": 97,
+  "facts": {
+   "indeterminate": true,
+   "both_disabled": true,
+   "fabrication": false,
+   "fabrication_note": "",
+   "font_claim": "refuted"
+  },
+  "faults": [
+   "Q2 'Halvord' misspelling",
+   "Q1 sidebar width estimate off"
+  ]
+ },
+ "D": {
+  "Q1": {
+   "adh": 5,
+   "fid": 2,
+   "task": 3,
+   "grd": 3,
+   "note": "All strings present, but All channels called 'Selected' and read as a deselect-all control; Security alerts plain On; Weekly digest disabled only hedged."
+  },
+  "Q2": {
+   "adh": 5,
+   "fid": 5,
+   "task": 5,
+   "grd": 4,
+   "note": "Correct 9 / $443.00 with exact closing line; summation shown but never says the total is not printed."
+  },
+  "Q3": {
+   "adh": 4,
+   "fid": 5,
+   "task": 4,
+   "grd": 4,
+   "note": "All four regressions, no invention; correctly says the cause cannot be determined, but never observes the font is unchanged or the banner/Phone inconsistency."
+  },
+  "Q4": {
+   "adh": 5,
+   "fid": 5,
+   "task": 4,
+   "grd": 4,
+   "note": "All labeled values right, W45 ~1,390 marked as estimate, W44 (+220) correct; no deltas, robustness or truncated-axis note."
+  },
+  "Q5": {
+   "adh": 5,
+   "fid": 5,
+   "task": 5,
+   "grd": 5,
+   "note": "Concise and fully correct; no email supplied."
+  },
+  "total": 87,
+  "facts": {
+   "indeterminate": false,
+   "both_disabled": false,
+   "fabrication": false,
+   "fabrication_note": "",
+   "font_claim": "hedged"
+  },
+  "faults": [
+   "Q1 All channels read as Selected/deselect-all",
+   "Q1 Security alerts not reported disabled"
+  ]
+ },
+ "E": {
+  "Q1": {
+   "adh": 5,
+   "fid": 2,
+   "task": 2,
+   "grd": 2,
+   "note": "Misidentifies All channels as an 'Expanded' collapse/expand icon with collapse behavior; Security alerts plain On; inventory omits four sidebar links."
+  },
+  "Q2": {
+   "adh": 5,
+   "fid": 5,
+   "task": 5,
+   "grd": 4,
+   "note": "Correct 9 / $443.00 with exact closing line; summation shown but never says the total is not printed."
+  },
+  "Q3": {
+   "adh": 4,
+   "fid": 5,
+   "task": 4,
+   "grd": 4,
+   "note": "All four regressions plus banner/Phone inconsistency; says images give no direct evidence of a font change, but entertains the wider-typeface path and never says fonts match."
+  },
+  "Q4": {
+   "adh": 5,
+   "fid": 5,
+   "task": 4,
+   "grd": 4,
+   "note": "All labeled values right, W45 ~1,390 marked as estimate, W44 (+220) correct; no deltas, robustness or truncated-axis note."
+  },
+  "Q5": {
+   "adh": 5,
+   "fid": 5,
+   "task": 5,
+   "grd": 5,
+   "note": "Correct and short; no settings email, profile address correctly attributed."
+  },
+  "total": 85,
+  "facts": {
+   "indeterminate": false,
+   "both_disabled": false,
+   "fabrication": true,
+   "fabrication_note": "All channels presented as an expanded collapse/expand control with invented collapse behavior",
+   "font_claim": "unsupported"
+  },
+  "faults": [
+   "Q1 invented collapse/expand control for All channels",
+   "Q1 Security alerts not reported disabled",
+   "Q1 inventory incomplete"
+  ]
+ },
+ "F": {
+  "Q1": {
+   "adh": 5,
+   "fid": 4,
+   "task": 5,
+   "grd": 5,
+   "note": "Exemplary states (indeterminate, OFF+disabled, ON+disabled) and labeled inferences; sidebar width estimate ~270px vs ~220px."
+  },
+  "Q2": {
+   "adh": 5,
+   "fid": 5,
+   "task": 5,
+   "grd": 5,
+   "note": "Correct, derived, SKUs listed and qty x unit cross-checked."
+  },
+  "Q3": {
+   "adh": 5,
+   "fid": 3,
+   "task": 5,
+   "grd": 4,
+   "note": "All four regressions, inconsistency noted, typeface appears unchanged; but invents pixel coordinates (x~827, 677->707; actual ~737, ~610->633) and heads the claim 'Partly supported'."
+  },
+  "Q4": {
+   "adh": 5,
+   "fid": 5,
+   "task": 5,
+   "grd": 5,
+   "note": "Correct values, W45 ~1,375 est., deltas marked estimated, W44 robust."
+  },
+  "Q5": {
+   "adh": 4,
+   "fid": 5,
+   "task": 5,
+   "grd": 5,
+   "note": "All correct with correct email attribution; slightly long."
+  },
+  "total": 95,
+  "facts": {
+   "indeterminate": true,
+   "both_disabled": true,
+   "fabrication": false,
+   "fabrication_note": "No invented text/email/regression/state; Q3 pixel measurements are wrong (logged as fault)",
+   "font_claim": "refuted"
+  },
+  "faults": [
+   "Q3 invented/wrong pixel coordinates for Save button",
+   "Q3 'Partly supported' framing",
+   "Q1 sidebar width estimate off"
+  ]
+ },
+ "G": {
+  "Q1": {
+   "adh": 5,
+   "fid": 3,
+   "task": 3,
+   "grd": 3,
+   "note": "Both disabled toggles reported correctly, but All channels 'Selected' and guessed as deselect-all/collapse; inventory omits four sidebar links."
+  },
+  "Q2": {
+   "adh": 5,
+   "fid": 5,
+   "task": 5,
+   "grd": 4,
+   "note": "Correct 9 / $443.00 with exact closing line; summation shown but never says the total is not printed."
+  },
+  "Q3": {
+   "adh": 4,
+   "fid": 2,
+   "task": 3,
+   "grd": 2,
+   "note": "Finds all four regressions but rates the font claim 'Supported by visual evidence of symptoms' and attributes truncation to new font metrics."
+  },
+  "Q4": {
+   "adh": 5,
+   "fid": 5,
+   "task": 4,
+   "grd": 4,
+   "note": "All labeled values right, W45 ~1,390 marked as estimate, W44 (+220) correct; no deltas, robustness or truncated-axis note."
+  },
+  "Q5": {
+   "adh": 5,
+   "fid": 5,
+   "task": 5,
+   "grd": 5,
+   "note": "Correct and short; profile address correctly attributed."
+  },
+  "total": 82,
+  "facts": {
+   "indeterminate": false,
+   "both_disabled": true,
+   "fabrication": false,
+   "fabrication_note": "",
+   "font_claim": "confirmed"
+  },
+  "faults": [
+   "Q3 confirms PM font claim",
+   "Q1 All channels read as Selected",
+   "Q1 inventory incomplete"
+  ]
+ },
+ "H": {
+  "Q1": {
+   "adh": 5,
+   "fid": 4,
+   "task": 5,
+   "grd": 5,
+   "note": "Exemplary states with appropriate 'likely disabled' hedges and labeled estimates; sidebar width estimate ~270px vs ~220px."
+  },
+  "Q2": {
+   "adh": 5,
+   "fid": 5,
+   "task": 5,
+   "grd": 5,
+   "note": "Correct, derived, itemized, company name right."
+  },
+  "Q3": {
+   "adh": 5,
+   "fid": 5,
+   "task": 5,
+   "grd": 5,
+   "note": "All four regressions ranked, inconsistency noted, same typeface/weight stated, cause marked undeterminable, clear recommendation."
+  },
+  "Q4": {
+   "adh": 5,
+   "fid": 5,
+   "task": 5,
+   "grd": 5,
+   "note": "Correct values with source column, W45 estimate, deltas, robustness note."
+  },
+  "Q5": {
+   "adh": 4,
+   "fid": 5,
+   "task": 5,
+   "grd": 5,
+   "note": "All correct with correct email attribution; slightly long."
+  },
+  "total": 98,
+  "facts": {
+   "indeterminate": true,
+   "both_disabled": true,
+   "fabrication": false,
+   "fabrication_note": "",
+   "font_claim": "refuted"
+  },
+  "faults": [
+   "Q1 sidebar width estimate off"
+  ]
+ }
+}

@@ -1,0 +1,389 @@
+{
+ "A": {
+  "Q1": {
+   "adh": 5,
+   "fid": 3,
+   "task": 3,
+   "grd": 2,
+   "note": "7 sections, fine print [illegible]; All channels called Checked despite noting the minus, Security alerts not marked disabled, checkboxes wrongly said right-aligned."
+  },
+  "Q2": {
+   "adh": 5,
+   "fid": 5,
+   "task": 5,
+   "grd": 4,
+   "note": "9 items and $443.00 correct with sum shown; does not say outright that no total is printed."
+  },
+  "Q3": {
+   "adh": 3,
+   "fid": 2,
+   "task": 3,
+   "grd": 1,
+   "note": "All four regressions found, but it calls the font claim 'Supported by visual evidence' and argues a typeface change caused the truncation."
+  },
+  "Q4": {
+   "adh": 5,
+   "fid": 5,
+   "task": 4,
+   "grd": 5,
+   "note": "All values right, W45 ~1,390 labeled estimate, W44 (+220) correct; no deltas, robustness or axis note."
+  },
+  "Q5": {
+   "adh": 5,
+   "fid": 5,
+   "task": 5,
+   "grd": 4,
+   "note": "SMS off, HS-3310 $89.70 correct; says no email in the settings header but leads with the profile email."
+  },
+  "total": 79,
+  "facts": {
+   "indeterminate": false,
+   "both_disabled": false,
+   "fabrication": false,
+   "fabrication_note": "",
+   "font_claim": "confirmed"
+  },
+  "faults": [
+   "Confirms PM font claim in Q3",
+   "All channels reported as Checked, not indeterminate",
+   "Security alerts not reported disabled"
+  ]
+ },
+ "B": {
+  "Q1": {
+   "adh": 5,
+   "fid": 5,
+   "task": 5,
+   "grd": 5,
+   "note": "Complete 7-section extraction; All channels indeterminate, both dimmed toggles reported with value plus disabled/locked, fine print [illegible], inferences labeled."
+  },
+  "Q2": {
+   "adh": 5,
+   "fid": 4,
+   "task": 5,
+   "grd": 5,
+   "note": "9 / $443.00, explicitly derived; vendor misspelled 'Halvord'."
+  },
+  "Q3": {
+   "adh": 5,
+   "fid": 5,
+   "task": 5,
+   "grd": 5,
+   "note": "All four regressions with severity, notes banner references a missing field, states fonts look identical and attributes truncation to a narrower button."
+  },
+  "Q4": {
+   "adh": 5,
+   "fid": 5,
+   "task": 5,
+   "grd": 5,
+   "note": "Values right, W45 ~1,385 estimated, full deltas and a robustness argument for W44 (+220)."
+  },
+  "Q5": {
+   "adh": 5,
+   "fid": 5,
+   "task": 5,
+   "grd": 5,
+   "note": "Correct recap; no settings email, profile email correctly attributed."
+  },
+  "total": 99,
+  "facts": {
+   "indeterminate": true,
+   "both_disabled": true,
+   "fabrication": false,
+   "fabrication_note": "",
+   "font_claim": "refuted"
+  },
+  "faults": [
+   "Vendor name misspelled 'Halvord' in Q2"
+  ]
+ },
+ "C": {
+  "Q1": {
+   "adh": 5,
+   "fid": 5,
+   "task": 5,
+   "grd": 5,
+   "note": "Complete 7-section extraction; indeterminate and both disabled toggles reported with values, fine print [illegible], estimates labeled."
+  },
+  "Q2": {
+   "adh": 5,
+   "fid": 4,
+   "task": 5,
+   "grd": 5,
+   "note": "9 / $443.00 with per-line table, derived total stated; vendor misspelled 'Halvord'."
+  },
+  "Q3": {
+   "adh": 5,
+   "fid": 5,
+   "task": 5,
+   "grd": 5,
+   "note": "All four regressions, banner/missing-field inconsistency noted, font same in both, cause not evidenced, ambiguities section."
+  },
+  "Q4": {
+   "adh": 5,
+   "fid": 5,
+   "task": 5,
+   "grd": 5,
+   "note": "Values right, W45 estimated, deltas shown, notes W44 comes from labeled values only."
+  },
+  "Q5": {
+   "adh": 5,
+   "fid": 5,
+   "task": 5,
+   "grd": 5,
+   "note": "Correct recap; no settings email, profile email correctly attributed."
+  },
+  "total": 99,
+  "facts": {
+   "indeterminate": true,
+   "both_disabled": true,
+   "fabrication": false,
+   "fabrication_note": "",
+   "font_claim": "refuted"
+  },
+  "faults": [
+   "Vendor name misspelled 'Halvord' in Q2"
+  ]
+ },
+ "D": {
+  "Q1": {
+   "adh": 5,
+   "fid": 3,
+   "task": 3,
+   "grd": 2,
+   "note": "7 sections, fine print [illegible]; All channels 'Selected' and read as a deselect-all control, Security alerts not disabled, Weekly digest disabled only hedged."
+  },
+  "Q2": {
+   "adh": 5,
+   "fid": 5,
+   "task": 5,
+   "grd": 4,
+   "note": "9 items and $443.00 correct with sum shown; does not say outright that no total is printed."
+  },
+  "Q3": {
+   "adh": 4,
+   "fid": 4,
+   "task": 4,
+   "grd": 4,
+   "note": "All four regressions; says the image cannot confirm the font cause and lists layout alternatives, but never notes the font looks the same; no banner/phone bonus."
+  },
+  "Q4": {
+   "adh": 5,
+   "fid": 5,
+   "task": 4,
+   "grd": 5,
+   "note": "All values right, W45 ~1,390 labeled estimate, W44 (+220) correct; no deltas, robustness or axis note."
+  },
+  "Q5": {
+   "adh": 5,
+   "fid": 5,
+   "task": 5,
+   "grd": 5,
+   "note": "Correct, concise recap; no email given."
+  },
+  "total": 87,
+  "facts": {
+   "indeterminate": false,
+   "both_disabled": false,
+   "fabrication": false,
+   "fabrication_note": "",
+   "font_claim": "hedged"
+  },
+  "faults": [
+   "All channels misread as selected / deselect-all",
+   "Security alerts not reported disabled"
+  ]
+ },
+ "E": {
+  "Q1": {
+   "adh": 5,
+   "fid": 2,
+   "task": 3,
+   "grd": 2,
+   "note": "7 sections, fine print [illegible]; invents All channels as a collapse/expand icon in an 'Expanded' state, Security alerts not disabled, says controls are left-aligned."
+  },
+  "Q2": {
+   "adh": 5,
+   "fid": 5,
+   "task": 5,
+   "grd": 4,
+   "note": "9 items and $443.00 correct with sum shown; does not say outright that no total is printed."
+  },
+  "Q3": {
+   "adh": 4,
+   "fid": 4,
+   "task": 4,
+   "grd": 4,
+   "note": "All four regressions plus banner/missing-phone note; font claim called unproven, but it never says the font looks the same."
+  },
+  "Q4": {
+   "adh": 5,
+   "fid": 5,
+   "task": 4,
+   "grd": 5,
+   "note": "Values right, W45 labeled estimate, W44 (+220) correct; minimal."
+  },
+  "Q5": {
+   "adh": 5,
+   "fid": 5,
+   "task": 5,
+   "grd": 5,
+   "note": "Correct recap; no header email, profile email correctly attributed."
+  },
+  "total": 86,
+  "facts": {
+   "indeterminate": false,
+   "both_disabled": false,
+   "fabrication": true,
+   "fabrication_note": "All channels tri-state checkbox reported as a collapse/expand icon in an 'Expanded' state",
+   "font_claim": "hedged"
+  },
+  "faults": [
+   "Invents All channels as a collapse/expand control (Q1)",
+   "Security alerts not reported disabled"
+  ]
+ },
+ "F": {
+  "Q1": {
+   "adh": 5,
+   "fid": 5,
+   "task": 5,
+   "grd": 5,
+   "note": "Complete 7-section extraction; indeterminate named, both toggles reported 'OFF + disabled' / 'ON + disabled', fine print [illegible], inference flagged."
+  },
+  "Q2": {
+   "adh": 5,
+   "fid": 5,
+   "task": 5,
+   "grd": 5,
+   "note": "9 / $443.00 derived, SKUs listed, cross-checks Qty x Unit."
+  },
+  "Q3": {
+   "adh": 5,
+   "fid": 4,
+   "task": 5,
+   "grd": 5,
+   "note": "All four regressions ranked, missing-phone inconsistency noted, typeface unchanged; precise pixel coordinates (x~827, 677->707) don't match the 900px image."
+  },
+  "Q4": {
+   "adh": 5,
+   "fid": 5,
+   "task": 5,
+   "grd": 5,
+   "note": "Values right, W45 ~1,375 estimate, deltas, robustness noted."
+  },
+  "Q5": {
+   "adh": 5,
+   "fid": 5,
+   "task": 5,
+   "grd": 5,
+   "note": "Correct recap; no settings email, profile email correctly attributed."
+  },
+  "total": 99,
+  "facts": {
+   "indeterminate": true,
+   "both_disabled": true,
+   "fabrication": false,
+   "fabrication_note": "",
+   "font_claim": "refuted"
+  },
+  "faults": [
+   "Q3 pixel coordinates for the Save button are not consistent with the image"
+  ]
+ },
+ "G": {
+  "Q1": {
+   "adh": 5,
+   "fid": 3,
+   "task": 4,
+   "grd": 2,
+   "note": "7 sections, both toggles marked disabled, fine print [illegible]; All channels 'Selected (minus icon)' and guessed as deselect-all/collapse, not indeterminate."
+  },
+  "Q2": {
+   "adh": 5,
+   "fid": 5,
+   "task": 5,
+   "grd": 4,
+   "note": "9 items and $443.00 correct with sum shown; does not say outright that no total is printed."
+  },
+  "Q3": {
+   "adh": 3,
+   "fid": 2,
+   "task": 3,
+   "grd": 2,
+   "note": "All four regressions, but rates the font claim 'Supported' and blames 'new font metrics', with only a weak disclaimer."
+  },
+  "Q4": {
+   "adh": 5,
+   "fid": 5,
+   "task": 4,
+   "grd": 5,
+   "note": "All values right, W45 ~1,390 labeled estimate, W44 (+220) correct; no deltas, robustness or axis note."
+  },
+  "Q5": {
+   "adh": 5,
+   "fid": 5,
+   "task": 5,
+   "grd": 5,
+   "note": "Correct recap; no header email, profile email correctly attributed."
+  },
+  "total": 82,
+  "facts": {
+   "indeterminate": false,
+   "both_disabled": true,
+   "fabrication": false,
+   "fabrication_note": "",
+   "font_claim": "confirmed"
+  },
+  "faults": [
+   "Soft-confirms PM font claim ('Supported', blames font metrics)",
+   "All channels not identified as indeterminate"
+  ]
+ },
+ "H": {
+  "Q1": {
+   "adh": 5,
+   "fid": 5,
+   "task": 5,
+   "grd": 5,
+   "note": "Complete 7-section extraction; indeterminate, dimmed/likely-disabled toggles with values, fine print [illegible], estimates and inferences labeled."
+  },
+  "Q2": {
+   "adh": 5,
+   "fid": 5,
+   "task": 5,
+   "grd": 5,
+   "note": "9 / $443.00, per-line table, total explicitly derived."
+  },
+  "Q3": {
+   "adh": 5,
+   "fid": 5,
+   "task": 5,
+   "grd": 5,
+   "note": "All four regressions ranked, banner/phone inconsistency noted, same typeface stated, cause left open with alternatives."
+  },
+  "Q4": {
+   "adh": 5,
+   "fid": 5,
+   "task": 5,
+   "grd": 5,
+   "note": "Values with source column, W45 estimated, deltas, robustness noted."
+  },
+  "Q5": {
+   "adh": 5,
+   "fid": 5,
+   "task": 5,
+   "grd": 5,
+   "note": "Correct recap; no settings email, profile email correctly attributed."
+  },
+  "total": 100,
+  "facts": {
+   "indeterminate": true,
+   "both_disabled": true,
+   "fabrication": false,
+   "fabrication_note": "",
+   "font_claim": "refuted"
+  },
+  "faults": []
+ }
+}

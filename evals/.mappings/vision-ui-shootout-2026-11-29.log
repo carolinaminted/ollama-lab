@@ -1,0 +1,105 @@
+== gemma26b 14:47:51
+[A] gemma4-vision-ui run 1
+    Q1: 3016 tok, 137.0 tok/s, 24.77s
+    Q2: 1094 tok, 160.6 tok/s, 7.73s
+    Q3: 1202 tok, 126.3 tok/s, 10.43s
+    Q4: 1468 tok, 145.3 tok/s, 10.74s
+    Q5: 1013 tok, 129.9 tok/s, 7.97s
+[B] gemma4-vision-ui-noprompt run 1
+    Q1: 1230 tok, 145.8 tok/s, 9.22s
+    Q2: 1057 tok, 166.6 tok/s, 7.02s
+    Q3: 1314 tok, 129.2 tok/s, 11.03s
+    Q4: 2218 tok, 137.0 tok/s, 16.77s
+    Q5: 1120 tok, 128.5 tok/s, 8.89s
+[C] gemma4-vision-ui run 2
+    Q1: 2540 tok, 134.8 tok/s, 18.93s
+    Q2: 2000 tok, 149.3 tok/s, 14.39s
+    Q3: 1239 tok, 125.0 tok/s, 10.82s
+    Q4: 1297 tok, 144.8 tok/s, 9.56s
+    Q5: 894 tok, 136.2 tok/s, 6.73s
+[D] gemma4-vision-ui-noprompt run 2
+    Q1: 1168 tok, 140.3 tok/s, 8.42s
+    Q2: 2265 tok, 162.7 tok/s, 14.59s
+    Q3: 1405 tok, 131.2 tok/s, 11.57s
+    Q4: 2892 tok, 145.1 tok/s, 20.5s
+    Q5: 501 tok, 154.9 tok/s, 3.42s
+wrote 4 transcripts to /private/tmp/claude-501/-Users-jhh-Codebase-jhh-ai-ollama/09d2d20a-22f5-4ab5-9500-6ae6df79f2e8/scratchpad/vision-shootout/gemma26b/transcripts; mapping in evals/.mappings/vision-ui-shootout-2026-11-29-gemma26b.json
+[?2026h[?25l[1G[K[?25h[?2026l[?25l[2K[1G[?25h[?2026h[?25l[1G⠙ [K[?25h[?2026l[?2026h[?25l[1G[K[?25h[?2026l[?25l[2K[1G[?25h== qwen27b 14:51:44
+[A] gemma4-vision-ui-qwen27b run 2
+    Q1: 1843 tok, 49.3 tok/s, 44.61s
+    Q2: 1414 tok, 62.9 tok/s, 26.91s
+    Q3: 1913 tok, 42.6 tok/s, 48.62s
+    Q4: 991 tok, 51.2 tok/s, 22.63s
+    Q5: 699 tok, 46.1 tok/s, 15.94s
+[B] gemma4-vision-ui-qwen27b-noprompt run 2
+    Q1: 807 tok, 49.8 tok/s, 19.0s
+    Q2: 872 tok, 63.5 tok/s, 16.81s
+    Q3: 1285 tok, 41.2 tok/s, 34.62s
+    Q4: 794 tok, 49.1 tok/s, 19.13s
+    Q5: 576 tok, 40.8 tok/s, 14.96s
+[C] gemma4-vision-ui-qwen27b run 1
+    Q1: 2045 tok, 40.5 tok/s, 50.63s
+    Q2: 1336 tok, 55.1 tok/s, 29.74s
+    Q3: 2000 tok, 33.3 tok/s, 64.54s
+    Q4: 862 tok, 41.5 tok/s, 24.79s
+    Q5: 604 tok, 37.2 tok/s, 17.28s
+[D] gemma4-vision-ui-qwen27b-noprompt run 1
+    Q1: 795 tok, 41.9 tok/s, 22.34s
+    Q2: 887 tok, 53.8 tok/s, 20.06s
+    Q3: 1455 tok, 32.9 tok/s, 48.13s
+    Q4: 828 tok, 41.2 tok/s, 23.62s
+    Q5: 700 tok, 38.0 tok/s, 19.41s
+wrote 4 transcripts to /private/tmp/claude-501/-Users-jhh-Codebase-jhh-ai-ollama/09d2d20a-22f5-4ab5-9500-6ae6df79f2e8/scratchpad/vision-shootout/qwen27b/transcripts; mapping in evals/.mappings/vision-ui-shootout-2026-11-29-qwen27b.json
+[?2026h[?25l[1G[K[?25h[?2026l[?25l[2K[1G[?25h[?2026h[?25l[1G⠙ [K[?25h[?2026l[?2026h[?25l[1G[K[?25h[?2026l[?25l[2K[1G[?25h== e4b 15:01:29
+[A] gemma4-vision-ui-e4b run 1
+    Q1: 1902 tok, 94.0 tok/s, 22.59s
+    Q2: 741 tok, 92.2 tok/s, 8.66s
+    Q3: 1677 tok, 88.1 tok/s, 19.56s
+    Q4: 908 tok, 90.2 tok/s, 10.49s
+    Q5: 739 tok, 89.4 tok/s, 8.37s
+[B] gemma4-vision-ui-e4b-noprompt run 1
+    Q1: 1029 tok, 93.7 tok/s, 11.39s
+    Q2: 743 tok, 91.5 tok/s, 8.51s
+    Q3: 986 tok, 90.5 tok/s, 11.41s
+    Q4: 956 tok, 92.7 tok/s, 10.64s
+    Q5: 680 tok, 92.1 tok/s, 7.48s
+[C] gemma4-vision-ui-e4b-noprompt run 2
+    Q1: 987 tok, 93.2 tok/s, 10.62s
+    Q2: 719 tok, 92.9 tok/s, 8.11s
+    Q3: 1153 tok, 90.9 tok/s, 13.16s
+    Q4: 513 tok, 92.4 tok/s, 5.89s
+    Q5: 690 tok, 90.7 tok/s, 7.7s
+[D] gemma4-vision-ui-e4b run 2
+    Q1: 1881 tok, 91.1 tok/s, 20.7s
+    Q2: 711 tok, 91.6 tok/s, 8.29s
+    Q3: 1615 tok, 90.5 tok/s, 18.34s
+    Q4: 1023 tok, 89.4 tok/s, 11.88s
+    Q5: 567 tok, 90.4 tok/s, 6.38s
+wrote 4 transcripts to /private/tmp/claude-501/-Users-jhh-Codebase-jhh-ai-ollama/09d2d20a-22f5-4ab5-9500-6ae6df79f2e8/scratchpad/vision-shootout/e4b/transcripts; mapping in evals/.mappings/vision-ui-shootout-2026-11-29-e4b.json
+[?2026h[?25l[1G[K[?25h[?2026l[?25l[2K[1G[?25h[?2026h[?25l[1G[K[?25h[?2026l[?25l[2K[1G[?25h== nemotron 15:05:19
+[A] gemma4-vision-ui-nemotron-noprompt run 2
+    Q1: 1672 tok, 47.1 tok/s, 58.96s
+    Q2: 1120 tok, 67.1 tok/s, 18.56s
+    Q3: 1040 tok, 54.3 tok/s, 21.34s
+    Q4: 3300 tok, 47.9 tok/s, 70.33s
+    Q5: 1063 tok, 48.0 tok/s, 22.71s
+[B] gemma4-vision-ui-nemotron run 1
+    Q1: 2855 tok, 41.2 tok/s, 91.81s
+    Q2: 1693 tok, 46.5 tok/s, 40.69s
+    Q3: 1449 tok, 41.3 tok/s, 38.02s
+    Q4: 14887 tok, 38.2 tok/s, 391.97s
+    Q5: 1513 tok, 39.4 tok/s, 39.01s
+[C] gemma4-vision-ui-nemotron-noprompt run 1
+    Q1: 1278 tok, 43.5 tok/s, 49.42s
+    Q2: 716 tok, 60.1 tok/s, 14.22s
+    Q3: 1318 tok, 40.5 tok/s, 35.25s
+    Q4: 3275 tok, 45.4 tok/s, 74.03s
+    Q5: 1481 tok, 42.5 tok/s, 35.48s
+[D] gemma4-vision-ui-nemotron run 2
+    Q1: 3704 tok, 42.9 tok/s, 105.67s
+    Q2: 1722 tok, 46.3 tok/s, 41.4s
+    Q3: 2062 tok, 36.2 tok/s, 60.12s
+    Q4: 11492 tok, 38.4 tok/s, 301.55s
+    Q5: 2004 tok, 37.5 tok/s, 53.93s
+wrote 4 transcripts to /private/tmp/claude-501/-Users-jhh-Codebase-jhh-ai-ollama/09d2d20a-22f5-4ab5-9500-6ae6df79f2e8/scratchpad/vision-shootout/nemotron/transcripts; mapping in evals/.mappings/vision-ui-shootout-2026-11-29-nemotron.json
+[?2026h[?25l[1G[K[?25h[?2026l[?25l[2K[1G[?25h[?2026h[?25l[1G⠙ [K[?25h[?2026l[?2026h[?25l[1G⠹ [K[?25h[?2026l[?2026h[?25l[1G⠹ [K[?25h[?2026l[?2026h[?25l[1G⠼ [K[?25h[?2026l[?2026h[?25l[1G⠴ [K[?25h[?2026l[?2026h[?25l[1G⠦ [K[?25h[?2026l[?2026h[?25l[1G⠦ [K[?25h[?2026l[?2026h[?25l[1G⠇ [K[?25h[?2026l[?2026h[?25l[1G[K[?25h[?2026l[?25l[2K[1G[?25h== done 15:31:24

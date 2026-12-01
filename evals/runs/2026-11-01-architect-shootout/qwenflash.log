@@ -1,0 +1,25 @@
+[A] architect-qwenflash-noprompt run 1
+    Q1: 2863 tok, 45.5 tok/s, 84.75s
+    Q2: 6511 tok, 43.1 tok/s, 174.01s
+    Q3: 3708 tok, 42.9 tok/s, 117.09s
+    Q4: 6917 tok, 52.3 tok/s, 152.41s
+    Q5: 4010 tok, 45.4 tok/s, 148.64s
+[B] architect-qwenflash-noprompt run 2
+    Q1: 2077 tok, 45.7 tok/s, 45.77s
+    Q2: 6746 tok, 44.9 tok/s, 151.57s
+    Q3: 6536 tok, 45.0 tok/s, 182.04s
+    Q4: 3120 tok, 42.9 tok/s, 129.69s
+    Q5: 4485 tok, 44.5 tok/s, 111.99s
+[C] architect-qwenflash run 1
+    Q1: 1472 tok, 45.6 tok/s, 54.5s
+    Q2: 5645 tok, 43.6 tok/s, 130.41s
+    Q3: 2468 tok, 45.4 tok/s, 78.78s
+    Q4: 1583 tok, 42.9 tok/s, 48.73s
+    Q5: 5828 tok, 45.0 tok/s, 134.48s
+[D] architect-qwenflash run 2
+    Q1: 2746 tok, 44.8 tok/s, 61.57s
+    Q2: 4489 tok, 44.0 tok/s, 129.6s
+    Q3: 2540 tok, 44.2 tok/s, 82.25s
+    Q4: 2229 tok, 44.2 tok/s, 74.19s
+    Q5: 4545 tok, 44.1 tok/s, 112.44s
+wrote 4 transcripts to /private/tmp/claude-501/-Users-jhh-Codebase-jhh-ai-ollama/a5a55bec-8526-4757-9b93-2c434cdab578/scratchpad/architect-2026-11-01/qwenflash/transcripts; mapping in evals/.mappings/architect-2026-11-01-qwenflash.json

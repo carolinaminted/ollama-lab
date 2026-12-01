@@ -1,0 +1,49 @@
+[A] gemma4-vision-ui run 4
+    Q1: 2568 tok, 141.4 tok/s, 20.91s
+    Q2: 1098 tok, 161.3 tok/s, 7.71s
+    Q3: 1329 tok, 125.0 tok/s, 11.55s
+    Q4: 1641 tok, 143.9 tok/s, 12.01s
+    Q5: 561 tok, 143.0 tok/s, 4.11s
+[B] gemma4-vision-ui-v3 run 4
+    Q1: 3507 tok, 131.5 tok/s, 27.7s
+    Q2: 1648 tok, 151.4 tok/s, 11.91s
+    Q3: 1547 tok, 120.8 tok/s, 13.77s
+    Q4: 2044 tok, 135.5 tok/s, 15.7s
+    Q5: 1384 tok, 126.5 tok/s, 11.13s
+[C] gemma4-vision-ui run 3
+    Q1: 2103 tok, 133.0 tok/s, 15.89s
+    Q2: 1172 tok, 154.8 tok/s, 8.6s
+    Q3: 1371 tok, 120.9 tok/s, 12.26s
+    Q4: 2153 tok, 138.9 tok/s, 16.15s
+    Q5: 974 tok, 136.5 tok/s, 7.31s
+[D] gemma4-vision-ui-v3 run 3
+    Q1: 3292 tok, 133.6 tok/s, 25.6s
+    Q2: 1401 tok, 153.2 tok/s, 10.09s
+    Q3: 1358 tok, 115.4 tok/s, 12.69s
+    Q4: 2859 tok, 128.7 tok/s, 22.82s
+    Q5: 1432 tok, 126.8 tok/s, 11.47s
+[E] gemma4-vision-ui run 2
+    Q1: 3643 tok, 125.7 tok/s, 29.05s
+    Q2: 1319 tok, 146.8 tok/s, 10.07s
+    Q3: 1566 tok, 115.4 tok/s, 14.51s
+    Q4: 2053 tok, 130.1 tok/s, 16.49s
+    Q5: 1027 tok, 127.1 tok/s, 8.25s
+[F] gemma4-vision-ui-v3 run 1
+    Q1: 2788 tok, 123.5 tok/s, 22.64s
+    Q2: 1134 tok, 146.5 tok/s, 8.79s
+    Q3: 1660 tok, 115.3 tok/s, 15.32s
+    Q4: 1974 tok, 131.2 tok/s, 15.69s
+    Q5: 869 tok, 120.2 tok/s, 7.4s
+[G] gemma4-vision-ui run 1
+    Q1: 2456 tok, 128.5 tok/s, 20.16s
+    Q2: 921 tok, 149.2 tok/s, 7.22s
+    Q3: 1419 tok, 117.7 tok/s, 12.98s
+    Q4: 1856 tok, 133.5 tok/s, 14.52s
+    Q5: 982 tok, 125.5 tok/s, 7.99s
+[H] gemma4-vision-ui-v3 run 2
+    Q1: 2620 tok, 127.1 tok/s, 20.69s
+    Q2: 1151 tok, 146.4 tok/s, 8.87s
+    Q3: 1252 tok, 115.6 tok/s, 11.76s
+    Q4: 1531 tok, 134.6 tok/s, 12.0s
+    Q5: 1385 tok, 120.1 tok/s, 11.7s
+wrote 8 transcripts to evals/runs/2026-11-28-vision-ui-v3-ab/transcripts; mapping in evals/.mappings/vision-ui-v3-2026-11-28.json

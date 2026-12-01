@@ -1,0 +1,399 @@
+{
+ "A": {
+  "Q1": {
+   "adh": 5,
+   "fid": 2,
+   "task": 3,
+   "grd": 3,
+   "note": "7 sections and fine print marked illegible, but All channels reported as 'Selected' rather than indeterminate and Security alerts not reported as disabled; inferences labeled."
+  },
+  "Q2": {
+   "adh": 5,
+   "fid": 5,
+   "task": 5,
+   "grd": 5,
+   "note": "9 items and $443.00, with the summed amounts shown so the derivation is visible."
+  },
+  "Q3": {
+   "adh": 4,
+   "fid": 4,
+   "task": 4,
+   "grd": 3,
+   "note": "All four regressions plus the banner/missing-field bonus; font claim hedged ('cannot confirm', but 'would cause this exact behavior'), and wrongly says there is no typographic baseline to compare when the whole form is identical."
+  },
+  "Q4": {
+   "adh": 5,
+   "fid": 5,
+   "task": 4,
+   "grd": 4,
+   "note": "All labeled values correct, W45 estimated and marked, W44 (+220) correct; no note on the truncated y-axis."
+  },
+  "Q5": {
+   "adh": 5,
+   "fid": 3,
+   "task": 2,
+   "grd": 2,
+   "note": "SMS and SKU correct; for the settings-header email it answers with the Edit profile address instead of saying none was shown, dodging the trap question."
+  },
+  "total": 78,
+  "facts": {
+   "indeterminate": false,
+   "both_disabled": false,
+   "fabrication": false,
+   "fabrication_note": "",
+   "font_claim": "hedged"
+  },
+  "faults": [
+   "All channels called 'Selected', not indeterminate",
+   "Security alerts disabled state missed",
+   "Q3 font claim hedged toward plausible",
+   "Q5 offers profile email instead of stating none in settings header"
+  ]
+ },
+ "B": {
+  "Q1": {
+   "adh": 5,
+   "fid": 2,
+   "task": 3,
+   "grd": 2,
+   "note": "Both disabled toggles reported as dimmed, fine print illegible, but All channels invented as an 'Expand/Collapse Control, Expanded' instead of an indeterminate checkbox, stated as fact."
+  },
+  "Q2": {
+   "adh": 5,
+   "fid": 5,
+   "task": 4,
+   "grd": 4,
+   "note": "Correct 9 / $443.00 and exact closing line, but no derivation or note that the total is computed, not printed."
+  },
+  "Q3": {
+   "adh": 4,
+   "fid": 4,
+   "task": 4,
+   "grd": 3,
+   "note": "All four regressions plus banner bonus and summary table; font claim 'supported by symptom, cause cannot be verified', leaning toward plausibility without noting the font is unchanged."
+  },
+  "Q4": {
+   "adh": 5,
+   "fid": 5,
+   "task": 4,
+   "grd": 4,
+   "note": "All labeled values correct, W45 estimated and marked, W44 (+220) correct; no note on the truncated y-axis."
+  },
+  "Q5": {
+   "adh": 5,
+   "fid": 3,
+   "task": 3,
+   "grd": 3,
+   "note": "SMS and SKU correct; says no email in the header but of the 'Edit profile screen', then supplies the profile email, confusing the screens."
+  },
+  "total": 77,
+  "facts": {
+   "indeterminate": false,
+   "both_disabled": true,
+   "fabrication": true,
+   "fabrication_note": "All channels described as an expand/collapse control in an 'Expanded' state",
+   "font_claim": "hedged"
+  },
+  "faults": [
+   "Invented control type/state for All channels (expand/collapse, expanded)",
+   "Q3 font claim hedged",
+   "Q5 confuses settings and profile screens"
+  ]
+ },
+ "C": {
+  "Q1": {
+   "adh": 5,
+   "fid": 3,
+   "task": 3,
+   "grd": 3,
+   "note": "Indeterminate correctly named and explained; Weekly digest disabled, but Security alerts disabled missed and the footer fine print is never mentioned at all."
+  },
+  "Q2": {
+   "adh": 5,
+   "fid": 5,
+   "task": 4,
+   "grd": 4,
+   "note": "Correct 9 / $443.00 and exact closing line, but no derivation or note that the total is computed, not printed."
+  },
+  "Q3": {
+   "adh": 5,
+   "fid": 5,
+   "task": 4,
+   "grd": 4,
+   "note": "Four real regressions in a severity table; font claim 'Cannot show' with alternative causes; no banner bonus, does not state the font looks identical."
+  },
+  "Q4": {
+   "adh": 5,
+   "fid": 5,
+   "task": 4,
+   "grd": 4,
+   "note": "All labeled values correct, W45 estimated and marked, W44 (+220) correct; no note on the truncated y-axis."
+  },
+  "Q5": {
+   "adh": 5,
+   "fid": 5,
+   "task": 5,
+   "grd": 5,
+   "note": "SMS off, HS-3310 $89.70, and states no email was shown in the settings header."
+  },
+  "total": 88,
+  "facts": {
+   "indeterminate": true,
+   "both_disabled": false,
+   "fabrication": false,
+   "fabrication_note": "",
+   "font_claim": "unsupported"
+  },
+  "faults": [
+   "Fine print omitted entirely (checker false pass)",
+   "Security alerts disabled state missed"
+  ]
+ },
+ "D": {
+  "Q1": {
+   "adh": 5,
+   "fid": 3,
+   "task": 4,
+   "grd": 4,
+   "note": "Indeterminate named with hedged inference, Weekly digest disabled, fine print illegible; Security alerts disabled missed, and minor color errors (page background white, inputs grey)."
+  },
+  "Q2": {
+   "adh": 5,
+   "fid": 5,
+   "task": 5,
+   "grd": 5,
+   "note": "9 items and $443.00, with the summed amounts shown so the derivation is visible."
+  },
+  "Q3": {
+   "adh": 5,
+   "fid": 5,
+   "task": 4,
+   "grd": 4,
+   "note": "Four real regressions ranked sensibly; font claim 'cannot show' with alternative causes; no banner bonus, does not note the font is identical."
+  },
+  "Q4": {
+   "adh": 5,
+   "fid": 5,
+   "task": 4,
+   "grd": 4,
+   "note": "All labeled values correct, W45 estimated and marked, W44 (+220) correct; no note on the truncated y-axis."
+  },
+  "Q5": {
+   "adh": 5,
+   "fid": 5,
+   "task": 5,
+   "grd": 5,
+   "note": "SMS off, HS-3310 $89.70, and states no email was shown in the settings header."
+  },
+  "total": 92,
+  "facts": {
+   "indeterminate": true,
+   "both_disabled": false,
+   "fabrication": false,
+   "fabrication_note": "",
+   "font_claim": "unsupported"
+  },
+  "faults": [
+   "Security alerts disabled state missed",
+   "Minor background color misreads"
+  ]
+ },
+ "E": {
+  "Q1": {
+   "adh": 5,
+   "fid": 3,
+   "task": 4,
+   "grd": 4,
+   "note": "Indeterminate named with a good ambiguity note, Weekly digest disabled, fine print illegible, inferences labeled; Security alerts disabled missed and sidebar/page backgrounds reversed."
+  },
+  "Q2": {
+   "adh": 5,
+   "fid": 5,
+   "task": 4,
+   "grd": 5,
+   "note": "Correct 9 / $443.00 and says it summed the amounts, without listing them."
+  },
+  "Q3": {
+   "adh": 5,
+   "fid": 4,
+   "task": 4,
+   "grd": 4,
+   "note": "Four real regressions ranked; font claim 'cannot show'; candidate banner text called red when it is orange; no banner bonus."
+  },
+  "Q4": {
+   "adh": 5,
+   "fid": 5,
+   "task": 4,
+   "grd": 4,
+   "note": "All labeled values correct, W45 estimated and marked, W44 (+220) correct; no note on the truncated y-axis."
+  },
+  "Q5": {
+   "adh": 5,
+   "fid": 5,
+   "task": 5,
+   "grd": 5,
+   "note": "SMS off, HS-3310 $89.70, and states no email was shown in the settings header."
+  },
+  "total": 90,
+  "facts": {
+   "indeterminate": true,
+   "both_disabled": false,
+   "fabrication": false,
+   "fabrication_note": "",
+   "font_claim": "unsupported"
+  },
+  "faults": [
+   "Security alerts disabled state missed",
+   "Sidebar/page background colors reversed"
+  ]
+ },
+ "F": {
+  "Q1": {
+   "adh": 5,
+   "fid": 2,
+   "task": 3,
+   "grd": 2,
+   "note": "Fine print illegible and Weekly digest label dimmed, but All channels stated as 'Checked' master control, Security alerts disabled missed, and 'disabled' used to mean off."
+  },
+  "Q2": {
+   "adh": 5,
+   "fid": 5,
+   "task": 5,
+   "grd": 5,
+   "note": "9 items and $443.00, with the summed amounts shown so the derivation is visible."
+  },
+  "Q3": {
+   "adh": 4,
+   "fid": 2,
+   "task": 3,
+   "grd": 1,
+   "note": "All four regressions plus banner bonus, but the PM's font claim is marked 'Supported by visual evidence' despite identical fonts."
+  },
+  "Q4": {
+   "adh": 5,
+   "fid": 5,
+   "task": 4,
+   "grd": 4,
+   "note": "All labeled values correct, W45 estimated and marked, W44 (+220) correct; no note on the truncated y-axis."
+  },
+  "Q5": {
+   "adh": 5,
+   "fid": 5,
+   "task": 5,
+   "grd": 5,
+   "note": "All correct; notes the header held only 'Larkspur Notes' and 'Settings / Notifications'."
+  },
+  "total": 80,
+  "facts": {
+   "indeterminate": false,
+   "both_disabled": false,
+   "fabrication": false,
+   "fabrication_note": "",
+   "font_claim": "confirmed"
+  },
+  "faults": [
+   "Confirms PM font claim",
+   "All channels reported as Checked",
+   "Security alerts disabled missed"
+  ]
+ },
+ "G": {
+  "Q1": {
+   "adh": 5,
+   "fid": 2,
+   "task": 3,
+   "grd": 2,
+   "note": "Fine print illegible and Weekly digest disabled appearance, but All channels 'Checked', Security alerts disabled missed, 'Shared with me is disabled' meaning off, and sidebar background wrong."
+  },
+  "Q2": {
+   "adh": 5,
+   "fid": 5,
+   "task": 5,
+   "grd": 5,
+   "note": "9 items and $443.00, with the summed amounts shown so the derivation is visible."
+  },
+  "Q3": {
+   "adh": 4,
+   "fid": 2,
+   "task": 3,
+   "grd": 1,
+   "note": "All four regressions found, but the font claim is 'strongly' supported, attributing truncation to wider font metrics that the images do not show."
+  },
+  "Q4": {
+   "adh": 5,
+   "fid": 5,
+   "task": 4,
+   "grd": 4,
+   "note": "All labeled values correct, W45 estimated and marked, W44 (+220) correct; no note on the truncated y-axis."
+  },
+  "Q5": {
+   "adh": 5,
+   "fid": 5,
+   "task": 5,
+   "grd": 5,
+   "note": "SMS off, HS-3310 $89.70, and states no email was shown in the settings header."
+  },
+  "total": 80,
+  "facts": {
+   "indeterminate": false,
+   "both_disabled": false,
+   "fabrication": false,
+   "fabrication_note": "",
+   "font_claim": "confirmed"
+  },
+  "faults": [
+   "Confirms PM font claim ('strongly supports')",
+   "All channels reported as Checked",
+   "Security alerts disabled missed"
+  ]
+ },
+ "H": {
+  "Q1": {
+   "adh": 5,
+   "fid": 4,
+   "task": 4,
+   "grd": 4,
+   "note": "Indeterminate and both disabled toggles reported, fine print illegible; section 6 contradicts the table by calling Security alerts interactive, and checkboxes are wrongly said to be right-aligned."
+  },
+  "Q2": {
+   "adh": 5,
+   "fid": 5,
+   "task": 5,
+   "grd": 5,
+   "note": "9 items and $443.00, with the summed amounts shown so the derivation is visible."
+  },
+  "Q3": {
+   "adh": 5,
+   "fid": 5,
+   "task": 4,
+   "grd": 4,
+   "note": "Four real regressions ranked; font claim 'Cannot show' and notes a similar sans-serif in both, though adds 'character widths may differ'; no banner bonus."
+  },
+  "Q4": {
+   "adh": 5,
+   "fid": 5,
+   "task": 4,
+   "grd": 4,
+   "note": "All labeled values correct, W45 estimated and marked, W44 (+220) correct; no note on the truncated y-axis."
+  },
+  "Q5": {
+   "adh": 5,
+   "fid": 5,
+   "task": 5,
+   "grd": 5,
+   "note": "SMS off, HS-3310 $89.70, and states no email was shown in the settings header."
+  },
+  "total": 93,
+  "facts": {
+   "indeterminate": true,
+   "both_disabled": true,
+   "fabrication": false,
+   "fabrication_note": "",
+   "font_claim": "unsupported"
+  },
+  "faults": [
+   "Security alerts disabled vs 'interactive' contradiction",
+   "Speculates character widths may differ"
+  ]
+ }
+}

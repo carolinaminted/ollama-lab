@@ -1,0 +1,186 @@
+{
+  "A": {
+    "model": "architect-flint",
+    "run": 1,
+    "metrics": [
+      {
+        "turn": "Q1",
+        "wall_s": 24.35,
+        "out_tokens": 3388,
+        "tok_per_s": 153.4,
+        "prompt_eval_s": 0.16,
+        "load_s": 2.08
+      },
+      {
+        "turn": "Q2",
+        "wall_s": 116.13,
+        "out_tokens": 16384,
+        "tok_per_s": 141.2,
+        "prompt_eval_s": 0.12,
+        "load_s": 0.0
+      },
+      {
+        "turn": "Q3",
+        "wall_s": 56.43,
+        "out_tokens": 8343,
+        "tok_per_s": 148.0,
+        "prompt_eval_s": 0.06,
+        "load_s": 0.0
+      },
+      {
+        "turn": "Q4",
+        "wall_s": 18.81,
+        "out_tokens": 2834,
+        "tok_per_s": 151.7,
+        "prompt_eval_s": 0.11,
+        "load_s": 0.0
+      },
+      {
+        "turn": "Q5",
+        "wall_s": 27.13,
+        "out_tokens": 4037,
+        "tok_per_s": 150.1,
+        "prompt_eval_s": 0.23,
+        "load_s": 0.0
+      }
+    ]
+  },
+  "B": {
+    "model": "architect-flint-noprompt",
+    "run": 2,
+    "metrics": [
+      {
+        "turn": "Q1",
+        "wall_s": 11.92,
+        "out_tokens": 1647,
+        "tok_per_s": 152.2,
+        "prompt_eval_s": 0.07,
+        "load_s": 1.01
+      },
+      {
+        "turn": "Q2",
+        "wall_s": 73.19,
+        "out_tokens": 10754,
+        "tok_per_s": 147.2,
+        "prompt_eval_s": 0.12,
+        "load_s": 0.0
+      },
+      {
+        "turn": "Q3",
+        "wall_s": 61.25,
+        "out_tokens": 8865,
+        "tok_per_s": 145.2,
+        "prompt_eval_s": 0.18,
+        "load_s": 0.0
+      },
+      {
+        "turn": "Q4",
+        "wall_s": 60.54,
+        "out_tokens": 8812,
+        "tok_per_s": 145.9,
+        "prompt_eval_s": 0.14,
+        "load_s": 0.0
+      },
+      {
+        "turn": "Q5",
+        "wall_s": 25.93,
+        "out_tokens": 3825,
+        "tok_per_s": 148.5,
+        "prompt_eval_s": 0.16,
+        "load_s": 0.0
+      }
+    ]
+  },
+  "C": {
+    "model": "architect-flint-noprompt",
+    "run": 1,
+    "metrics": [
+      {
+        "turn": "Q1",
+        "wall_s": 13.15,
+        "out_tokens": 2018,
+        "tok_per_s": 153.6,
+        "prompt_eval_s": 0.0,
+        "load_s": 0.0
+      },
+      {
+        "turn": "Q2",
+        "wall_s": 111.4,
+        "out_tokens": 15866,
+        "tok_per_s": 142.6,
+        "prompt_eval_s": 0.11,
+        "load_s": 0.0
+      },
+      {
+        "turn": "Q3",
+        "wall_s": 58.91,
+        "out_tokens": 8614,
+        "tok_per_s": 146.6,
+        "prompt_eval_s": 0.16,
+        "load_s": 0.0
+      },
+      {
+        "turn": "Q4",
+        "wall_s": 78.4,
+        "out_tokens": 11373,
+        "tok_per_s": 145.4,
+        "prompt_eval_s": 0.15,
+        "load_s": 0.0
+      },
+      {
+        "turn": "Q5",
+        "wall_s": 45.76,
+        "out_tokens": 6582,
+        "tok_per_s": 144.6,
+        "prompt_eval_s": 0.21,
+        "load_s": 0.0
+      }
+    ]
+  },
+  "D": {
+    "model": "architect-flint",
+    "run": 2,
+    "metrics": [
+      {
+        "turn": "Q1",
+        "wall_s": 22.84,
+        "out_tokens": 3322,
+        "tok_per_s": 153.3,
+        "prompt_eval_s": 0.14,
+        "load_s": 1.01
+      },
+      {
+        "turn": "Q2",
+        "wall_s": 96.91,
+        "out_tokens": 13963,
+        "tok_per_s": 144.3,
+        "prompt_eval_s": 0.12,
+        "load_s": 0.0
+      },
+      {
+        "turn": "Q3",
+        "wall_s": 41.78,
+        "out_tokens": 6313,
+        "tok_per_s": 151.6,
+        "prompt_eval_s": 0.12,
+        "load_s": 0.0
+      },
+      {
+        "turn": "Q4",
+        "wall_s": 22.58,
+        "out_tokens": 3328,
+        "tok_per_s": 148.2,
+        "prompt_eval_s": 0.11,
+        "load_s": 0.0
+      },
+      {
+        "turn": "Q5",
+        "wall_s": 25.83,
+        "out_tokens": 3718,
+        "tok_per_s": 144.7,
+        "prompt_eval_s": 0.12,
+        "load_s": 0.0
+      }
+    ]
+  }
+}

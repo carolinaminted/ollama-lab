@@ -1,0 +1,9 @@
+# Ollama weight store (~260 GB); re-pull on each machine
+models/
+
+# Holds private account and Notion identifiers
+docs/superpowers/plans/2026-11-01-local-ai-models-phase-0-1.md
+
+__pycache__/
+*.pyc
+.DS_Store

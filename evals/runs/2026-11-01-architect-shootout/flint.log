@@ -1,0 +1,25 @@
+[A] architect-flint run 1
+    Q1: 3388 tok, 153.4 tok/s, 24.35s
+    Q2: 16384 tok, 141.2 tok/s, 116.13s
+    Q3: 8343 tok, 148.0 tok/s, 56.43s
+    Q4: 2834 tok, 151.7 tok/s, 18.81s
+    Q5: 4037 tok, 150.1 tok/s, 27.13s
+[B] architect-flint-noprompt run 2
+    Q1: 1647 tok, 152.2 tok/s, 11.92s
+    Q2: 10754 tok, 147.2 tok/s, 73.19s
+    Q3: 8865 tok, 145.2 tok/s, 61.25s
+    Q4: 8812 tok, 145.9 tok/s, 60.54s
+    Q5: 3825 tok, 148.5 tok/s, 25.93s
+[C] architect-flint-noprompt run 1
+    Q1: 2018 tok, 153.6 tok/s, 13.15s
+    Q2: 15866 tok, 142.6 tok/s, 111.4s
+    Q3: 8614 tok, 146.6 tok/s, 58.91s
+    Q4: 11373 tok, 145.4 tok/s, 78.4s
+    Q5: 6582 tok, 144.6 tok/s, 45.76s
+[D] architect-flint run 2
+    Q1: 3322 tok, 153.3 tok/s, 22.84s
+    Q2: 13963 tok, 144.3 tok/s, 96.91s
+    Q3: 6313 tok, 151.6 tok/s, 41.78s
+    Q4: 3328 tok, 148.2 tok/s, 22.58s
+    Q5: 3718 tok, 144.7 tok/s, 25.83s
+wrote 4 transcripts to /private/tmp/claude-501/-Users-jhh-Codebase-jhh-ai-ollama/a5a55bec-8526-4757-9b93-2c434cdab578/scratchpad/architect-2026-11-01/flint/transcripts; mapping in evals/.mappings/architect-2026-11-01-flint.json

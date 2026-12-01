@@ -1,0 +1,49 @@
+[A] vision-fast run 4
+    Q1: 1698 tok, 140.5 tok/s, 14.84s
+    Q2: 1108 tok, 164.1 tok/s, 7.61s
+    Q3: 1207 tok, 121.1 tok/s, 10.81s
+    Q4: 2282 tok, 136.9 tok/s, 17.25s
+    Q5: 871 tok, 135.6 tok/s, 6.61s
+[B] vision-fast run 1
+    Q1: 2464 tok, 132.1 tok/s, 18.72s
+    Q2: 1383 tok, 153.7 tok/s, 10.02s
+    Q3: 1747 tok, 119.8 tok/s, 15.54s
+    Q4: 2057 tok, 136.4 tok/s, 15.73s
+    Q5: 1052 tok, 127.7 tok/s, 8.41s
+[C] vision-fast-v5 run 4
+    Q1: 2503 tok, 128.0 tok/s, 20.62s
+    Q2: 1683 tok, 155.5 tok/s, 11.87s
+    Q3: 1382 tok, 122.3 tok/s, 12.23s
+    Q4: 1768 tok, 136.6 tok/s, 13.52s
+    Q5: 519 tok, 141.8 tok/s, 3.83s
+[D] vision-fast-v5 run 1
+    Q1: 3115 tok, 134.5 tok/s, 23.25s
+    Q2: 1448 tok, 155.0 tok/s, 10.37s
+    Q3: 914 tok, 123.1 tok/s, 8.35s
+    Q4: 1898 tok, 134.7 tok/s, 14.66s
+    Q5: 637 tok, 137.5 tok/s, 4.8s
+[E] vision-fast-v5 run 2
+    Q1: 2576 tok, 129.5 tok/s, 19.97s
+    Q2: 1121 tok, 150.5 tok/s, 8.58s
+    Q3: 1317 tok, 123.9 tok/s, 11.53s
+    Q4: 1808 tok, 134.0 tok/s, 14.06s
+    Q5: 597 tok, 137.9 tok/s, 4.49s
+[F] vision-fast run 2
+    Q1: 2651 tok, 140.9 tok/s, 19.76s
+    Q2: 1010 tok, 166.1 tok/s, 7.0s
+    Q3: 1097 tok, 125.5 tok/s, 9.63s
+    Q4: 1632 tok, 144.9 tok/s, 11.82s
+    Q5: 663 tok, 144.4 tok/s, 4.76s
+[G] vision-fast run 3
+    Q1: 2650 tok, 137.6 tok/s, 19.33s
+    Q2: 1415 tok, 163.3 tok/s, 9.67s
+    Q3: 1375 tok, 123.5 tok/s, 11.96s
+    Q4: 2491 tok, 139.6 tok/s, 18.39s
+    Q5: 793 tok, 135.5 tok/s, 6.0s
+[H] vision-fast-v5 run 3
+    Q1: 2564 tok, 140.8 tok/s, 19.18s
+    Q2: 2189 tok, 157.3 tok/s, 14.82s
+    Q3: 926 tok, 128.7 tok/s, 8.06s
+    Q4: 1678 tok, 138.5 tok/s, 12.62s
+    Q5: 692 tok, 148.1 tok/s, 4.82s
+wrote 8 transcripts to evals/runs/2026-11-29-vision-fast-v5-ab/transcripts; mapping in evals/.mappings/vision-fast-v5-ab-2026-11-29.json

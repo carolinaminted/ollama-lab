@@ -1,0 +1,127 @@
+{
+  "sorted_by": "objective",
+  "order": [
+    "gemma4-vision-ui-qwen27b",
+    "gemma4-vision-ui",
+    "gemma4-vision-ui-qwen27b-noprompt",
+    "gemma4-vision-ui-nemotron",
+    "gemma4-vision-ui-noprompt",
+    "gemma4-vision-ui-nemotron-noprompt",
+    "gemma4-vision-ui-e4b",
+    "gemma4-vision-ui-e4b-noprompt"
+  ],
+  "rows": {
+    "gemma4-vision-ui-qwen27b-noprompt": {
+      "n": 2,
+      "rubric": 86.5,
+      "dims": {
+        "Adherence": 20,
+        "Fidelity": 22.25,
+        "Grounding": 22.0,
+        "Task": 22.25
+      },
+      "objective": 96.2,
+      "tok_s": 45.2,
+      "wall_s": 119.0
+    },
+    "gemma4-vision-ui-nemotron": {
+      "n": 2,
+      "rubric": 81.75,
+      "dims": {
+        "Adherence": 21.75,
+        "Fidelity": 21.5,
+        "Grounding": 19,
+        "Task": 19.5
+      },
+      "objective": 92.3,
+      "tok_s": 40.8,
+      "wall_s": 582.1,
+      "lift_rubric": 21.5,
+      "lift_objective": 7.7
+    },
+    "gemma4-vision-ui-qwen27b": {
+      "n": 2,
+      "rubric": 97.5,
+      "dims": {
+        "Adherence": 23,
+        "Fidelity": 25,
+        "Grounding": 25,
+        "Task": 24.5
+      },
+      "objective": 99.0,
+      "tok_s": 46.0,
+      "wall_s": 172.8,
+      "lift_rubric": 11.0,
+      "lift_objective": 2.8
+    },
+    "gemma4-vision-ui-e4b": {
+      "n": 2,
+      "rubric": 48.75,
+      "dims": {
+        "Adherence": 19.5,
+        "Fidelity": 8.25,
+        "Grounding": 10,
+        "Task": 11
+      },
+      "objective": 71.2,
+      "tok_s": 90.7,
+      "wall_s": 67.6,
+      "lift_rubric": -0.25,
+      "lift_objective": 2.0
+    },
+    "gemma4-vision-ui-nemotron-noprompt": {
+      "n": 2,
+      "rubric": 60.25,
+      "dims": {
+        "Adherence": 17.75,
+        "Fidelity": 15.75,
+        "Grounding": 10.5,
+        "Task": 16.25
+      },
+      "objective": 84.6,
+      "tok_s": 49.6,
+      "wall_s": 200.2
+    },
+    "gemma4-vision-ui-noprompt": {
+      "n": 2,
+      "rubric": 73.0,
+      "dims": {
+        "Adherence": 19.5,
+        "Fidelity": 19.0,
+        "Grounding": 16.0,
+        "Task": 18.5
+      },
+      "objective": 92.3,
+      "tok_s": 144.1,
+      "wall_s": 55.7
+    },
+    "gemma4-vision-ui": {
+      "n": 2,
+      "rubric": 86.75,
+      "dims": {
+        "Adherence": 23.5,
+        "Fidelity": 22.25,
+        "Grounding": 20.0,
+        "Task": 21.0
+      },
+      "objective": 97.1,
+      "tok_s": 138.9,
+      "wall_s": 61.0,
+      "lift_rubric": 13.75,
+      "lift_objective": 4.8
+    },
+    "gemma4-vision-ui-e4b-noprompt": {
+      "n": 2,
+      "rubric": 49.0,
+      "dims": {
+        "Adherence": 15.25,
+        "Fidelity": 12.75,
+        "Grounding": 8.5,
+        "Task": 12.5
+      },
+      "objective": 69.2,
+      "tok_s": 92.1,
+      "wall_s": 47.5
+    }
+  }
+}
