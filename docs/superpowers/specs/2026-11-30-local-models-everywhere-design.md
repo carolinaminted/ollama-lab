@@ -45,6 +45,7 @@ Checked on the Mac Studio (32 GB, Ollama 0.40.19, system Python 3.9.6):
 - Fixes to the benchmark, scoring, sandbox and eval runner. Those are the lab-repair piece.
 - Detecting that cloud usage has run out. The operator runs the fallback command.
 - Changing any promoted Modelfile, prompt or the `-studio` tag naming.
+- New builds, with one exception: an app-only tag at a larger context when no existing tag can drive an app on a machine (see App wiring).
 - New work on the three architect roles. They stay built and stay in the catalog as entries, with no job assigned.
 - Syncing the catalog to Notion. Notion keeps the run history. The catalog becomes the record of what runs where.
 - Retrieval or web search for "finding information". The quick-answer job works on text the caller supplies.
@@ -83,8 +84,10 @@ One JSON file, `catalog.json`, at the repo root. It holds:
 
 - **Machines.** Each has an id, how to recognise it (RAM in GiB), and its GPU budget in GB. Two entries: `macbook-pro` (128) and `mac-studio` (32).
 - **Roles.** Each has its Modelfile path, base tag, and promotion evidence link. Per machine it has the local tag, the tested context, whether it runs there at all, the expected build digest and the base weights digest.
-- **Jobs.** Each maps to a role: `review` → `coder`, `screenshot` with mode `fast` → `vision-fast` and mode `pro` → `vision-pro`, `quick` → `spark-fast`.
+- **Jobs.** Each maps to a role: `review` → `coder`, `screenshot` with mode `fast` → `vision-fast` and mode `pro` → `vision-pro`, `quick` → `spark-fast`. Each job also records its think setting: off for `coder` and the spark roles, model default for the vision roles, matching the promotion evidence.
 - **App offers.** Per machine, which roles are offered to apps and which one is the fallback default.
+
+The MacBook Pro context for each role comes from its promoted Modelfile. For `coder` that is 32,768, not the 65,536 CLAUDE.md states.
 
 Rules:
 
@@ -131,9 +134,24 @@ It backs up each file before the first edit, prints a diff, and writes nothing w
 
 Because `ollama launch` rewrites these files, `lab fallback` and `lab sync` are the supported way in: they call `ollama launch` and then correct the result. `lab doctor` catches a launch made outside the lab.
 
-**Which models an app may drive.** A model is offered to an app on a machine only if the app's own instructions and tool definitions leave at least half the context free. The builder measures each app's fixed overhead once per app and records it. If no model qualifies for an app on a machine, `lab fallback` says so and names what would be needed. This may mean the 26–27B models are tool-only on the Studio.
+**Which apps are covered.** `lab doctor` and `lab sync` cover every app Ollama has configured on the machine, which today is ChatGPT desktop (it shares Codex's settings files). `lab fallback` covers Claude Code and Codex. VS Code is covered through the Claude Code and Codex extensions. `ollama launch vscode` (Copilot) is out of scope.
 
-Inside an app the role name is only a label, because the app's instructions replace the role prompt. The catalog offers one tag per distinct base model.
+**Which models an app may drive.** A model is offered to an app on a machine only if the app's own instructions and tool definitions leave at least half the context free. The builder measures each app's fixed overhead once per app and records it. This may mean the 26–27B models are tool-only on the Studio.
+
+**If nothing qualifies.** When no existing tag can drive an app on a machine, the lab builds one app-only tag for it: a spark base (`gemma4:e4b` first, `gemma4:e2b` if that does not fit) at the largest context that loads fully on the GPU and meets the half-free rule. It has parameters only and no system prompt, since apps replace the prompt anyway. It is named `app-<base alias>` with the usual `-studio` suffix on the Studio, is listed in the catalog as app-only with no job and no promotion evidence, and is built by `lab build`. If even that cannot meet the rule, `lab fallback` says so and stops. The operator chose this over leaving the Studio without a fallback.
+
+**What the picker shows.** Inside an app the role name is only a label, because the app's instructions replace the role prompt. The catalog offers one tag per distinct base model:
+
+| Base | Offered tag | No longer offered |
+|---|---|---|
+| gemma4:e2b | `spark-fast` | none |
+| gemma4:e4b | `spark-chat` | none |
+| qwen3.8:27b | `coder` | `architect-high-slow`, `vision-pro` |
+| gemma4:26b | `vision-fast` | `architect-low-fast` |
+
+A tag that fails the half-free rule on a machine is left out of that machine's picker. Tags no longer offered stay installed and keep working as tools. `nemotron-3.5-super` is not offered to apps.
+
+**Fallback default.** `coder` on the MacBook Pro. On the Studio, the largest offered tag that meets the half-free rule, or the app-only tag.
 
 ### Agent instructions
 
@@ -151,13 +169,17 @@ Offline tests with the standard library's `unittest`, run from the repo root. Th
 
 A separate live smoke check runs on each Mac: `lab doctor`, `lab explain` for each job, and one `lab ask` per job.
 
+### Where the work happens
+
+The Studio is the first finish line. Every MacBook Pro value in the catalog stays `unknown` until the plan's last phase, which is run in a session on that Mac: record digests, measure app overhead, sync its apps, and run the smoke check.
+
 ## Acceptance
 
 - On the Studio, `lab doctor` reports today's mismatches, and reports none after `lab sync`.
 - `lab ask review` on a small diff, `lab ask screenshot` on a fixture image and `lab ask quick` each return an answer on stdout from the catalog's tag for this Mac.
 - An input larger than the context is refused before any model loads.
 - `lab explain` names the same tag on the Studio that `lab ask` uses, and the MacBook Pro tag when the tests select that machine.
-- `lab fallback codex` followed by `lab fallback codex --restore` leaves `config.toml` identical to where it started.
+- `lab fallback codex` followed by `lab fallback codex --restore` leaves `config.toml` identical to where it started. This holds on the Studio too, using an app-only tag if no existing tag qualifies.
 - A new session on the Studio starts with the hook's status line and no Python error.
 - The same checkout passes the offline tests on both Macs.
 
@@ -173,12 +195,14 @@ A separate live smoke check runs on each Mac: `lab doctor`, `lab explain` for ea
 
 ## Calls made by the designer
 
-These were not decided by the operator and are open to correction:
+The operator approved the picker, the app-only tag and `coder` as the MacBook Pro fallback default on 2026-11-30. The calls below were not decided by the operator and are open to correction:
 
 - The command is named `lab` and installed by a link in `~/.local/bin`.
 - `quick` uses `spark-fast`; `review` uses `coder`; `screenshot` defaults to `fast`.
-- Apps are offered one tag per base model, reusing existing role tags, with no new builds.
 - The "half the context free" rule for letting a model drive an app.
+- `lab fallback` covers Claude Code and Codex only; Copilot in VS Code is out.
+- The MacBook Pro work is the plan's last phase, run on that Mac.
+- The app-only tag's name and that it carries no system prompt.
 - `lab sync` and `lab install` show a diff and need `--yes`.
 - An `unknown` digest warns and a different digest fails.
 - The catalog replaces Notion as the record of what runs where. Notion is not updated by this work.
