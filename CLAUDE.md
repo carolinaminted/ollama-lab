@@ -33,7 +33,7 @@ Variant-only bases: `lfm3:1.7b-mxfp8` and `mimo-v2.6:9b-nvfp4` fit. `flint:40b-a
 
 Rules on the Mac Studio:
 
-- The Modelfiles set `num_ctx 65536` for the MacBook Pro. On the Mac Studio, override it with a smaller value at run time, or build a `-studio` tag from a copy. Never commit a lowered `num_ctx` over a promoted Modelfile.
+- The Modelfiles set `num_ctx 65536` for the MacBook Pro. On the Mac Studio, run `./build-studio.sh` to build `<role>-studio` tags from temporary copies with `num_ctx` lowered (32k for spark-fast and spark-chat, 16k for the 26–27B roles). Add `--check` to load each base once and report % GPU. Rerun it whenever a promoted Modelfile changes. Never commit a lowered `num_ctx` over a promoted Modelfile.
 - Keep one mid-size model loaded at a time. Run `ollama stop <tag>` before loading another.
 - Benchmarks and eval scores from the Mac Studio aren't comparable with MacBook Pro results. Don't record them as promotion evidence. If you record them at all, label them with the machine.
 
