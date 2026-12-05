@@ -25,9 +25,9 @@ sysctl -n hw.memsize | awk '{print $1/1073741824 " GB"}'   # 128 = MacBook Pro, 
 |---|---|---|
 | spark-fast | gemma4:e2b | ✅ |
 | spark-chat | gemma4:e4b | ✅ |
-| coder, architect-high-slow, vision-pro | qwen3.8:27b (17.7 GB) | ✅ with `num_ctx` ≤ 16k |
+| coder, vision-pro | qwen3.8:27b (17.7 GB) | ✅ with `num_ctx` ≤ 16k |
 | architect-low-fast | gemma4:26b (18.7 GB) | ✅ with `num_ctx` ≤ 16k |
-| architect-high-fast, vision-fast | qwen4:35b-a3b-nvfp4 (35 GB; promoted 2026-12-04) | ❌ MacBook Pro only |
+| architect-high-fast, architect-high-slow, vision-fast | qwen4:35b-a3b-nvfp4 (35 GB; promoted 2026-12-04) | ❌ MacBook Pro only |
 
 Variant-only bases: `lfm3:1.7b-mxfp8` and `mimo-v2.6:9b-nvfp4` fit. `flint:40b-a2b` (22.9 GB) is just over the working set. `frob/mistral-small-4:119b-a6b` and `qwen3.8-flash-next:125b-a6b-nvfp4` are MacBook Pro only.
 
@@ -44,7 +44,7 @@ Read `.claude/skills/scout-models/reference/hardware-envelope.md` before pulling
 ## Roles and naming
 
 - `modelfiles/<role>/Modelfile` is the promoted build, tag `<role>`.
-  - Promoted roles: `spark-fast` (gemma4:e2b), `spark-chat` (gemma4:e4b), `coder` (qwen3.8:27b; a judgment-call promotion, see `evals/runs/2026-11-01-coder-round2.md`), `architect-high-slow` (qwen3.8:27b), `architect-high-fast` (qwen4:35b-a3b-nvfp4; met its signal at n=4 in `evals/runs/2026-12-04-architect-high-fast-ab.md`, 116.25 vs nemotron-super 101.12; rollback tag `architect-high-fast-rollback-20261204`), `architect-low-fast` (gemma4:26b), `vision-fast` (qwen4:35b-a3b-nvfp4, v5 prompt; met its signal at n=4 in `evals/runs/2026-12-04-vision-fast-ab.md`, 97.62 vs gemma4:26b 84.38; rollback tag `vision-fast-rollback-20261204`), `vision-pro` (qwen3.8:27b, same v2 prompt; about 2.5× slower). vision-pro met its pass signal at n=4 (`evals/runs/2026-11-29-vision-pro-ab.md`: 97.9 vs 83.0). They replace the `gemma4-vision-ui` role. Its tag was the same build as `vision-fast` and was removed on 2026-11-29. Their evals and variants still live in `modelfiles/gemma4-vision-ui/`. architect-high-slow and architect-low-fast were judgment-call promotions from an n=2 screen; see `evals/runs/2026-11-01-architect-shootout.md`. Their shared prompt is `modelfiles/architect/SYSTEM.txt`.
+  - Promoted roles: `spark-fast` (gemma4:e2b), `spark-chat` (gemma4:e4b), `coder` (qwen3.8:27b; a judgment-call promotion, see `evals/runs/2026-11-01-coder-round2.md`), `architect-high-slow` (qwen4:35b-a3b-nvfp4 since 2026-12-04, the same build as `architect-high-fast`; met a non-inferiority signal at n=4 in `evals/runs/2026-12-04-architect-high-slow-ab.md`, 114.38 vs qwen3.8:27b 103.62 at 0.31× the wall time; rollback tag `architect-high-slow-rollback-20261204`), `architect-high-fast` (qwen4:35b-a3b-nvfp4; met its signal at n=4 in `evals/runs/2026-12-04-architect-high-fast-ab.md`, 116.25 vs nemotron-super 101.12; rollback tag `architect-high-fast-rollback-20261204`), `architect-low-fast` (gemma4:26b), `vision-fast` (qwen4:35b-a3b-nvfp4, v5 prompt; met its signal at n=4 in `evals/runs/2026-12-04-vision-fast-ab.md`, 97.62 vs gemma4:26b 84.38; rollback tag `vision-fast-rollback-20261204`), `vision-pro` (qwen3.8:27b, same v2 prompt; about 2.5× slower). vision-pro met its pass signal at n=4 (`evals/runs/2026-11-29-vision-pro-ab.md`: 97.9 vs 83.0). They replace the `gemma4-vision-ui` role. Its tag was the same build as `vision-fast` and was removed on 2026-11-29. Their evals and variants still live in `modelfiles/gemma4-vision-ui/`. architect-low-fast was a judgment-call promotion from an n=2 screen (as was architect-high-slow's original qwen3.8 build); see `evals/runs/2026-11-01-architect-shootout.md`. Their shared prompt is `modelfiles/architect/SYSTEM.txt`.
   - `spark-reasoning` and `architect-scout` tags were removed 2026-11-01; their Modelfiles remain.
 - `Modelfile.<alias>` builds as `<role>-<alias>`. A shootout builds each base twice: `<role>-<alias>` and `<role>-<alias>-noprompt`. The no-prompt twin measures prompt lift.
 - A role with a shared prompt keeps it in `modelfiles/<role>/SYSTEM.txt` (pattern: `coder/`).
