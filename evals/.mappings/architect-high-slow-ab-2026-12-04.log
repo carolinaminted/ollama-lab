@@ -1,0 +1,49 @@
+[A] architect-high-slow run 3
+    Q1: 2854 tok, 34.8 tok/s, 86.68s
+    Q2: 3827 tok, 38.1 tok/s, 104.2s
+    Q3: 3794 tok, 38.5 tok/s, 102.21s
+    Q4: 2100 tok, 35.2 tok/s, 64.28s
+    Q5: 3592 tok, 40.0 tok/s, 92.12s
+[B] architect-high-fast run 2
+    Q1: 2433 tok, 95.7 tok/s, 27.42s
+    Q2: 4347 tok, 99.2 tok/s, 44.34s
+    Q3: 3272 tok, 101.9 tok/s, 32.47s
+    Q4: 1848 tok, 103.7 tok/s, 18.34s
+    Q5: 4281 tok, 102.0 tok/s, 42.3s
+[C] architect-high-fast run 1
+    Q1: 1809 tok, 105.5 tok/s, 17.16s
+    Q2: 4235 tok, 102.3 tok/s, 41.67s
+    Q3: 3167 tok, 102.1 tok/s, 31.4s
+    Q4: 1628 tok, 101.1 tok/s, 16.47s
+    Q5: 2949 tok, 100.7 tok/s, 29.59s
+[D] architect-high-slow run 2
+    Q1: 3230 tok, 36.6 tok/s, 91.35s
+    Q2: 3834 tok, 38.0 tok/s, 104.66s
+    Q3: 3661 tok, 39.3 tok/s, 96.77s
+    Q4: 2152 tok, 38.1 tok/s, 61.85s
+    Q5: 4031 tok, 39.0 tok/s, 105.83s
+[E] architect-high-fast run 3
+    Q1: 2177 tok, 100.3 tok/s, 23.37s
+    Q2: 3213 tok, 96.4 tok/s, 33.62s
+    Q3: 2665 tok, 102.0 tok/s, 26.43s
+    Q4: 1559 tok, 103.3 tok/s, 15.51s
+    Q5: 3926 tok, 101.5 tok/s, 39.07s
+[F] architect-high-slow run 1
+    Q1: 2418 tok, 37.8 tok/s, 64.02s
+    Q2: 4953 tok, 39.1 tok/s, 130.0s
+    Q3: 3911 tok, 40.4 tok/s, 101.51s
+    Q4: 2003 tok, 35.3 tok/s, 63.03s
+    Q5: 3799 tok, 38.0 tok/s, 102.24s
+[G] architect-high-slow run 4
+    Q1: 2293 tok, 35.8 tok/s, 64.24s
+    Q2: 3898 tok, 35.9 tok/s, 111.66s
+    Q3: 4044 tok, 38.3 tok/s, 109.65s
+    Q4: 2332 tok, 36.9 tok/s, 69.27s
+    Q5: 2764 tok, 39.4 tok/s, 72.96s
+[H] architect-high-fast run 4
+    Q1: 1792 tok, 100.5 tok/s, 19.68s
+    Q2: 4311 tok, 101.8 tok/s, 42.62s
+    Q3: 3636 tok, 102.5 tok/s, 35.84s
+    Q4: 1402 tok, 99.3 tok/s, 14.59s
+    Q5: 3291 tok, 100.3 tok/s, 33.04s
+wrote 8 transcripts to evals/runs/2026-12-04-architect-high-slow-ab; mapping in evals/.mappings/architect-high-slow-ab-2026-12-04.json
