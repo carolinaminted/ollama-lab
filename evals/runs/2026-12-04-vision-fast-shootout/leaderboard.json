@@ -1,0 +1,67 @@
+{
+  "sorted_by": "objective",
+  "order": [
+    "vision-fast-qwen4",
+    "vision-fast-qwen4-noprompt",
+    "vision-fast-gemma26b",
+    "vision-fast-gemma26b-noprompt"
+  ],
+  "rows": {
+    "vision-fast-gemma26b-noprompt": {
+      "n": 2,
+      "rubric": 76.5,
+      "dims": {
+        "adherence": 21.5,
+        "fidelity": 19.5,
+        "grounding": 15,
+        "task": 20.5
+      },
+      "objective": 90.4,
+      "tok_s": 142.8,
+      "wall_s": 58.4
+    },
+    "vision-fast-gemma26b": {
+      "n": 2,
+      "rubric": 89.75,
+      "dims": {
+        "adherence": 24.75,
+        "fidelity": 22.5,
+        "grounding": 20.5,
+        "task": 22.0
+      },
+      "objective": 97.1,
+      "tok_s": 139.0,
+      "wall_s": 63.4,
+      "lift_rubric": 13.25,
+      "lift_objective": 6.7
+    },
+    "vision-fast-qwen4": {
+      "n": 2,
+      "rubric": 96.75,
+      "dims": {
+        "adherence": 22.25,
+        "fidelity": 25,
+        "grounding": 24.75,
+        "task": 24.75
+      },
+      "objective": 99.0,
+      "tok_s": 103.4,
+      "wall_s": 92.8,
+      "lift_rubric": 3.25,
+      "lift_objective": 0.9
+    },
+    "vision-fast-qwen4-noprompt": {
+      "n": 2,
+      "rubric": 93.5,
+      "dims": {
+        "adherence": 23.5,
+        "fidelity": 23,
+        "grounding": 23.5,
+        "task": 23.5
+      },
+      "objective": 98.1,
+      "tok_s": 108.2,
+      "wall_s": 80.5
+    }
+  }
+}

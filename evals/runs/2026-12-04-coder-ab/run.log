@@ -1,0 +1,49 @@
+[A] coder-qwen4 run 1
+    Q1: 224 tok, 102.3 tok/s, 6.0s
+    Q2: 509 tok, 98.0 tok/s, 5.6s
+    Q3: 89 tok, 88.8 tok/s, 1.48s
+    Q4: 135 tok, 93.1 tok/s, 1.56s
+    Q5: 285 tok, 115.1 tok/s, 2.57s
+[B] coder run 1
+    Q1: 208 tok, 71.0 tok/s, 11.25s
+    Q2: 430 tok, 55.9 tok/s, 8.12s
+    Q3: 106 tok, 53.6 tok/s, 2.43s
+    Q4: 94 tok, 48.1 tok/s, 2.23s
+    Q5: 269 tok, 73.3 tok/s, 3.96s
+[C] coder-qwen4 run 2
+    Q1: 186 tok, 100.1 tok/s, 1.89s
+    Q2: 311 tok, 93.0 tok/s, 3.45s
+    Q3: 121 tok, 104.4 tok/s, 1.29s
+    Q4: 108 tok, 91.6 tok/s, 1.24s
+    Q5: 252 tok, 117.0 tok/s, 2.21s
+[D] coder run 4
+    Q1: 147 tok, 59.1 tok/s, 2.58s
+    Q2: 331 tok, 47.6 tok/s, 7.49s
+    Q3: 213 tok, 50.7 tok/s, 4.82s
+    Q4: 60 tok, 30.9 tok/s, 2.45s
+    Q5: 208 tok, 66.2 tok/s, 3.45s
+[E] coder-qwen4 run 4
+    Q1: 268 tok, 98.7 tok/s, 2.72s
+    Q2: 252 tok, 102.0 tok/s, 2.58s
+    Q3: 68 tok, 96.6 tok/s, 0.83s
+    Q4: 108 tok, 92.4 tok/s, 1.23s
+    Q5: 329 tok, 113.2 tok/s, 2.97s
+[F] coder run 3
+    Q1: 147 tok, 54.5 tok/s, 2.79s
+    Q2: 326 tok, 46.6 tok/s, 7.59s
+    Q3: 137 tok, 46.9 tok/s, 3.52s
+    Q4: 119 tok, 41.7 tok/s, 3.22s
+    Q5: 208 tok, 61.8 tok/s, 3.72s
+[G] coder run 2
+    Q1: 145 tok, 47.9 tok/s, 3.13s
+    Q2: 314 tok, 44.7 tok/s, 7.63s
+    Q3: 113 tok, 45.8 tok/s, 3.06s
+    Q4: 121 tok, 43.7 tok/s, 3.15s
+    Q5: 206 tok, 65.1 tok/s, 3.5s
+[H] coder-qwen4 run 3
+    Q1: 1106 tok, 107.8 tok/s, 10.26s
+    Q2: 301 tok, 94.4 tok/s, 3.29s
+    Q3: 116 tok, 102.7 tok/s, 1.25s
+    Q4: 117 tok, 97.2 tok/s, 1.27s
+    Q5: 248 tok, 115.4 tok/s, 2.21s
+wrote 8 transcripts to evals/runs/2026-12-04-coder-ab/transcripts; mapping in evals/.mappings/coder-ab-2026-12-04.json

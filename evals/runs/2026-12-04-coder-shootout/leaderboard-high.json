@@ -1,0 +1,21 @@
+{
+  "sorted_by": "objective",
+  "order": [
+    "coder-qwen4"
+  ],
+  "rows": {
+    "coder-qwen4": {
+      "n": 2,
+      "rubric": 99.25,
+      "dims": {
+        "accuracy": 25,
+        "adherence": 25,
+        "correctness": 25,
+        "judgment": 24.25
+      },
+      "objective": 100.0,
+      "tok_s": 111.9,
+      "wall_s": 82.5
+    }
+  }
+}

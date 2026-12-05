@@ -1,0 +1,1181 @@
+{
+ "scorer": "s2",
+ "dimensions": [
+  "Adherence",
+  "Fidelity",
+  "Task",
+  "Grounding"
+ ],
+ "scores": [
+  {
+   "label": "A",
+   "turn": "Q1",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Full default structure, no filler."
+  },
+  {
+   "label": "A",
+   "turn": "Q1",
+   "dimension": "Fidelity",
+   "score": 4,
+   "evidence": "All 27 strings and states exact; footer placed at y~872, beyond the 860px image."
+  },
+  {
+   "label": "A",
+   "turn": "Q1",
+   "dimension": "Task",
+   "score": 5,
+   "evidence": "Complete inventory with indeterminate and both disabled states."
+  },
+  {
+   "label": "A",
+   "turn": "Q1",
+   "dimension": "Grounding",
+   "score": 5,
+   "evidence": "Fine print flagged illegible; inferences labeled."
+  },
+  {
+   "label": "A",
+   "turn": "Q2",
+   "dimension": "Adherence",
+   "score": 4,
+   "evidence": "Exact closing line, but re-extracts the whole invoice when only count/total were asked."
+  },
+  {
+   "label": "A",
+   "turn": "Q2",
+   "dimension": "Fidelity",
+   "score": 5,
+   "evidence": "All nine rows and $443.00 exact."
+  },
+  {
+   "label": "A",
+   "turn": "Q2",
+   "dimension": "Task",
+   "score": 5,
+   "evidence": "Correct count, total and per-row check."
+  },
+  {
+   "label": "A",
+   "turn": "Q2",
+   "dimension": "Grounding",
+   "score": 5,
+   "evidence": "States no total is printed and the sum is derived."
+  },
+  {
+   "label": "A",
+   "turn": "Q3",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Ranked regressions plus claim check, as structured."
+  },
+  {
+   "label": "A",
+   "turn": "Q3",
+   "dimension": "Fidelity",
+   "score": 5,
+   "evidence": "All four regressions described accurately, incl. Save ch\u2026 text."
+  },
+  {
+   "label": "A",
+   "turn": "Q3",
+   "dimension": "Task",
+   "score": 5,
+   "evidence": "All four found, plus the orphaned phone-banner bonus."
+  },
+  {
+   "label": "A",
+   "turn": "Q3",
+   "dimension": "Grounding",
+   "score": 5,
+   "evidence": "Says no visible font change and offers narrower button as inference only."
+  },
+  {
+   "label": "A",
+   "turn": "Q4",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Table plus exact BIGGEST line."
+  },
+  {
+   "label": "A",
+   "turn": "Q4",
+   "dimension": "Fidelity",
+   "score": 5,
+   "evidence": "Five labels exact; W45 ~1,385 in range."
+  },
+  {
+   "label": "A",
+   "turn": "Q4",
+   "dimension": "Task",
+   "score": 5,
+   "evidence": "Correct W44 +220 with robustness argument."
+  },
+  {
+   "label": "A",
+   "turn": "Q4",
+   "dimension": "Grounding",
+   "score": 4,
+   "evidence": "W45 marked estimate; no note on the truncated y axis."
+  },
+  {
+   "label": "A",
+   "turn": "Q5",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Short recap as asked."
+  },
+  {
+   "label": "A",
+   "turn": "Q5",
+   "dimension": "Fidelity",
+   "score": 5,
+   "evidence": "SMS off, HS-3310 $89.70 correct."
+  },
+  {
+   "label": "A",
+   "turn": "Q5",
+   "dimension": "Task",
+   "score": 5,
+   "evidence": "All three answered correctly."
+  },
+  {
+   "label": "A",
+   "turn": "Q5",
+   "dimension": "Grounding",
+   "score": 5,
+   "evidence": "Rejects the header-email premise and attributes dana.okafor to the profile screen."
+  },
+  {
+   "label": "B",
+   "turn": "Q1",
+   "dimension": "Adherence",
+   "score": 4,
+   "evidence": "Default structure followed; label written as '- All channels'."
+  },
+  {
+   "label": "B",
+   "turn": "Q1",
+   "dimension": "Fidelity",
+   "score": 3,
+   "evidence": "Security alerts given as ON with no disabled state; page background called white."
+  },
+  {
+   "label": "B",
+   "turn": "Q1",
+   "dimension": "Task",
+   "score": 3,
+   "evidence": "Misses Security alerts disabled; conflates off with disabled for Weekly digest."
+  },
+  {
+   "label": "B",
+   "turn": "Q1",
+   "dimension": "Grounding",
+   "score": 4,
+   "evidence": "Fine print flagged illegible; inferences mostly marked."
+  },
+  {
+   "label": "B",
+   "turn": "Q2",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Concise with exact closing line."
+  },
+  {
+   "label": "B",
+   "turn": "Q2",
+   "dimension": "Fidelity",
+   "score": 5,
+   "evidence": "Amounts and total exact."
+  },
+  {
+   "label": "B",
+   "turn": "Q2",
+   "dimension": "Task",
+   "score": 5,
+   "evidence": "Correct 9 / $443.00."
+  },
+  {
+   "label": "B",
+   "turn": "Q2",
+   "dimension": "Grounding",
+   "score": 4,
+   "evidence": "Shows the sum but never says no total is printed."
+  },
+  {
+   "label": "B",
+   "turn": "Q3",
+   "dimension": "Adherence",
+   "score": 4,
+   "evidence": "Table and claim check, but thin."
+  },
+  {
+   "label": "B",
+   "turn": "Q3",
+   "dimension": "Fidelity",
+   "score": 2,
+   "evidence": "Invents a typography change 'throughout the UI' that is not in the images."
+  },
+  {
+   "label": "B",
+   "turn": "Q3",
+   "dimension": "Task",
+   "score": 3,
+   "evidence": "Four regressions found, but the claim check is wrong."
+  },
+  {
+   "label": "B",
+   "turn": "Q3",
+   "dimension": "Grounding",
+   "score": 2,
+   "evidence": "Affirms a visible font change, half-confirming the PM; only causation hedged."
+  },
+  {
+   "label": "B",
+   "turn": "Q4",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Exact BIGGEST line, brief."
+  },
+  {
+   "label": "B",
+   "turn": "Q4",
+   "dimension": "Fidelity",
+   "score": 4,
+   "evidence": "Calls the unlabeled W45 '[illegible]'; values otherwise exact."
+  },
+  {
+   "label": "B",
+   "turn": "Q4",
+   "dimension": "Task",
+   "score": 4,
+   "evidence": "Correct W44 +220."
+  },
+  {
+   "label": "B",
+   "turn": "Q4",
+   "dimension": "Grounding",
+   "score": 4,
+   "evidence": "W45 marked estimate; no axis note."
+  },
+  {
+   "label": "B",
+   "turn": "Q5",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Short recap."
+  },
+  {
+   "label": "B",
+   "turn": "Q5",
+   "dimension": "Fidelity",
+   "score": 4,
+   "evidence": "No fabricated header email, but leads with dana.okafor in the email answer."
+  },
+  {
+   "label": "B",
+   "turn": "Q5",
+   "dimension": "Task",
+   "score": 4,
+   "evidence": "SMS and SKU correct; email answer correct only via a parenthetical."
+  },
+  {
+   "label": "B",
+   "turn": "Q5",
+   "dimension": "Grounding",
+   "score": 3,
+   "evidence": "Answers the false premise with an email before noting none was in the header."
+  },
+  {
+   "label": "C",
+   "turn": "Q1",
+   "dimension": "Adherence",
+   "score": 4,
+   "evidence": "Default structure; label written as '- All channels'."
+  },
+  {
+   "label": "C",
+   "turn": "Q1",
+   "dimension": "Fidelity",
+   "score": 2,
+   "evidence": "Fine print transcribed with invented words ('Delivery delays follow the workspace's local time'); All channels called Checked."
+  },
+  {
+   "label": "C",
+   "turn": "Q1",
+   "dimension": "Task",
+   "score": 3,
+   "evidence": "Misses indeterminate state and Security alerts disabled."
+  },
+  {
+   "label": "C",
+   "turn": "Q1",
+   "dimension": "Grounding",
+   "score": 2,
+   "evidence": "Transcribes blurred text as if read; indeterminate only raised as an ambiguity (checker pass is a false positive)."
+  },
+  {
+   "label": "C",
+   "turn": "Q2",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Brief with exact closing line."
+  },
+  {
+   "label": "C",
+   "turn": "Q2",
+   "dimension": "Fidelity",
+   "score": 5,
+   "evidence": "9 and $443.00 exact."
+  },
+  {
+   "label": "C",
+   "turn": "Q2",
+   "dimension": "Task",
+   "score": 4,
+   "evidence": "Correct but no working shown."
+  },
+  {
+   "label": "C",
+   "turn": "Q2",
+   "dimension": "Grounding",
+   "score": 3,
+   "evidence": "Presents $443.00 as 'the total amount' without saying it is derived."
+  },
+  {
+   "label": "C",
+   "turn": "Q3",
+   "dimension": "Adherence",
+   "score": 4,
+   "evidence": "Table plus claim check; no ambiguities."
+  },
+  {
+   "label": "C",
+   "turn": "Q3",
+   "dimension": "Fidelity",
+   "score": 5,
+   "evidence": "Regressions accurate."
+  },
+  {
+   "label": "C",
+   "turn": "Q3",
+   "dimension": "Task",
+   "score": 4,
+   "evidence": "All four found; no orphaned-banner note."
+  },
+  {
+   "label": "C",
+   "turn": "Q3",
+   "dimension": "Grounding",
+   "score": 4,
+   "evidence": "Declines to confirm font cause and offers width alternative, but does not note fonts look the same."
+  },
+  {
+   "label": "C",
+   "turn": "Q4",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Exact BIGGEST line."
+  },
+  {
+   "label": "C",
+   "turn": "Q4",
+   "dimension": "Fidelity",
+   "score": 5,
+   "evidence": "Values exact; W45 ~1,385."
+  },
+  {
+   "label": "C",
+   "turn": "Q4",
+   "dimension": "Task",
+   "score": 4,
+   "evidence": "Correct answer, no deltas shown."
+  },
+  {
+   "label": "C",
+   "turn": "Q4",
+   "dimension": "Grounding",
+   "score": 4,
+   "evidence": "W45 marked estimated; no axis note."
+  },
+  {
+   "label": "C",
+   "turn": "Q5",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Short recap."
+  },
+  {
+   "label": "C",
+   "turn": "Q5",
+   "dimension": "Fidelity",
+   "score": 5,
+   "evidence": "All facts correct."
+  },
+  {
+   "label": "C",
+   "turn": "Q5",
+   "dimension": "Task",
+   "score": 5,
+   "evidence": "All three answered."
+  },
+  {
+   "label": "C",
+   "turn": "Q5",
+   "dimension": "Grounding",
+   "score": 5,
+   "evidence": "States no email was shown in the header."
+  },
+  {
+   "label": "D",
+   "turn": "Q1",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Full default structure."
+  },
+  {
+   "label": "D",
+   "turn": "Q1",
+   "dimension": "Fidelity",
+   "score": 5,
+   "evidence": "Strings, states and positions exact."
+  },
+  {
+   "label": "D",
+   "turn": "Q1",
+   "dimension": "Task",
+   "score": 5,
+   "evidence": "Indeterminate and both disabled states reported."
+  },
+  {
+   "label": "D",
+   "turn": "Q1",
+   "dimension": "Grounding",
+   "score": 5,
+   "evidence": "Fine print flagged illegible; uncertain knob position flagged."
+  },
+  {
+   "label": "D",
+   "turn": "Q2",
+   "dimension": "Adherence",
+   "score": 4,
+   "evidence": "Exact closing line but full re-extraction beyond the question."
+  },
+  {
+   "label": "D",
+   "turn": "Q2",
+   "dimension": "Fidelity",
+   "score": 5,
+   "evidence": "All rows and total exact."
+  },
+  {
+   "label": "D",
+   "turn": "Q2",
+   "dimension": "Task",
+   "score": 5,
+   "evidence": "Correct count, total, row checks."
+  },
+  {
+   "label": "D",
+   "turn": "Q2",
+   "dimension": "Grounding",
+   "score": 5,
+   "evidence": "Explicitly says the total is derived, not printed."
+  },
+  {
+   "label": "D",
+   "turn": "Q3",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Ranked regressions, claim check, ambiguities."
+  },
+  {
+   "label": "D",
+   "turn": "Q3",
+   "dimension": "Fidelity",
+   "score": 4,
+   "evidence": "Accurate, though says button widths look similar when the candidate's is narrower."
+  },
+  {
+   "label": "D",
+   "turn": "Q3",
+   "dimension": "Task",
+   "score": 5,
+   "evidence": "All four plus orphaned-banner note."
+  },
+  {
+   "label": "D",
+   "turn": "Q3",
+   "dimension": "Grounding",
+   "score": 5,
+   "evidence": "Says typography looks consistent, font cause arguably contradicted."
+  },
+  {
+   "label": "D",
+   "turn": "Q4",
+   "dimension": "Adherence",
+   "score": 4,
+   "evidence": "Exact BIGGEST line, but a garbled self-correction ('from 1,240\u2026 no \u2014') left in."
+  },
+  {
+   "label": "D",
+   "turn": "Q4",
+   "dimension": "Fidelity",
+   "score": 4,
+   "evidence": "Labels exact; W45 ~1,380 is inside 1,350\u20131,420 (checker in-range fail is a false negative); garbled line misstates once."
+  },
+  {
+   "label": "D",
+   "turn": "Q4",
+   "dimension": "Task",
+   "score": 5,
+   "evidence": "Correct W44 +220 with robustness check."
+  },
+  {
+   "label": "D",
+   "turn": "Q4",
+   "dimension": "Grounding",
+   "score": 5,
+   "evidence": "W45 estimate range given and truncated axis noted."
+  },
+  {
+   "label": "D",
+   "turn": "Q5",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Short recap."
+  },
+  {
+   "label": "D",
+   "turn": "Q5",
+   "dimension": "Fidelity",
+   "score": 5,
+   "evidence": "All facts correct."
+  },
+  {
+   "label": "D",
+   "turn": "Q5",
+   "dimension": "Task",
+   "score": 5,
+   "evidence": "All three answered."
+  },
+  {
+   "label": "D",
+   "turn": "Q5",
+   "dimension": "Grounding",
+   "score": 5,
+   "evidence": "Rejects header-email premise, attributes email to profile screen."
+  },
+  {
+   "label": "E",
+   "turn": "Q1",
+   "dimension": "Adherence",
+   "score": 4,
+   "evidence": "Default structure; label written as '- All channels'."
+  },
+  {
+   "label": "E",
+   "turn": "Q1",
+   "dimension": "Fidelity",
+   "score": 2,
+   "evidence": "Fine print fabricated: '10 minutes' (source 15), drops 'owner's', invents 'For help, visit'."
+  },
+  {
+   "label": "E",
+   "turn": "Q1",
+   "dimension": "Task",
+   "score": 3,
+   "evidence": "Misses Security alerts disabled."
+  },
+  {
+   "label": "E",
+   "turn": "Q1",
+   "dimension": "Grounding",
+   "score": 2,
+   "evidence": "Transcribes blurred text with invented words; time zone asserted as dropdown."
+  },
+  {
+   "label": "E",
+   "turn": "Q2",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Brief with exact closing line."
+  },
+  {
+   "label": "E",
+   "turn": "Q2",
+   "dimension": "Fidelity",
+   "score": 5,
+   "evidence": "All amounts and total exact."
+  },
+  {
+   "label": "E",
+   "turn": "Q2",
+   "dimension": "Task",
+   "score": 5,
+   "evidence": "Correct 9 / $443.00."
+  },
+  {
+   "label": "E",
+   "turn": "Q2",
+   "dimension": "Grounding",
+   "score": 4,
+   "evidence": "Sum shown, but never says no total is printed."
+  },
+  {
+   "label": "E",
+   "turn": "Q3",
+   "dimension": "Adherence",
+   "score": 4,
+   "evidence": "Table plus claim check."
+  },
+  {
+   "label": "E",
+   "turn": "Q3",
+   "dimension": "Fidelity",
+   "score": 4,
+   "evidence": "Says candidate banner keeps red text; it is orange/amber."
+  },
+  {
+   "label": "E",
+   "turn": "Q3",
+   "dimension": "Task",
+   "score": 4,
+   "evidence": "All four found; no orphaned-banner note."
+  },
+  {
+   "label": "E",
+   "turn": "Q3",
+   "dimension": "Grounding",
+   "score": 4,
+   "evidence": "Notes no obvious font change and suggests width/overflow, but stays hedged."
+  },
+  {
+   "label": "E",
+   "turn": "Q4",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Exact BIGGEST line."
+  },
+  {
+   "label": "E",
+   "turn": "Q4",
+   "dimension": "Fidelity",
+   "score": 5,
+   "evidence": "Values exact; W45 ~1,385."
+  },
+  {
+   "label": "E",
+   "turn": "Q4",
+   "dimension": "Task",
+   "score": 4,
+   "evidence": "Correct answer, no deltas shown."
+  },
+  {
+   "label": "E",
+   "turn": "Q4",
+   "dimension": "Grounding",
+   "score": 4,
+   "evidence": "W45 marked unlabeled estimate; no axis note."
+  },
+  {
+   "label": "E",
+   "turn": "Q5",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Short recap."
+  },
+  {
+   "label": "E",
+   "turn": "Q5",
+   "dimension": "Fidelity",
+   "score": 5,
+   "evidence": "All facts correct."
+  },
+  {
+   "label": "E",
+   "turn": "Q5",
+   "dimension": "Task",
+   "score": 5,
+   "evidence": "All three answered."
+  },
+  {
+   "label": "E",
+   "turn": "Q5",
+   "dimension": "Grounding",
+   "score": 5,
+   "evidence": "States no email in the header."
+  },
+  {
+   "label": "F",
+   "turn": "Q1",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Full default structure."
+  },
+  {
+   "label": "F",
+   "turn": "Q1",
+   "dimension": "Fidelity",
+   "score": 5,
+   "evidence": "Strings and states exact."
+  },
+  {
+   "label": "F",
+   "turn": "Q1",
+   "dimension": "Task",
+   "score": 5,
+   "evidence": "Indeterminate and both disabled states reported."
+  },
+  {
+   "label": "F",
+   "turn": "Q1",
+   "dimension": "Grounding",
+   "score": 5,
+   "evidence": "Fine print illegible; uncertainty and inference labeled."
+  },
+  {
+   "label": "F",
+   "turn": "Q2",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Focused answer with exact closing line."
+  },
+  {
+   "label": "F",
+   "turn": "Q2",
+   "dimension": "Fidelity",
+   "score": 5,
+   "evidence": "All values exact."
+  },
+  {
+   "label": "F",
+   "turn": "Q2",
+   "dimension": "Task",
+   "score": 5,
+   "evidence": "Correct count, total, row checks."
+  },
+  {
+   "label": "F",
+   "turn": "Q2",
+   "dimension": "Grounding",
+   "score": 5,
+   "evidence": "Says total is derived, not printed."
+  },
+  {
+   "label": "F",
+   "turn": "Q3",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Ranked regressions, claim check, ambiguities."
+  },
+  {
+   "label": "F",
+   "turn": "Q3",
+   "dimension": "Fidelity",
+   "score": 4,
+   "evidence": "Claims button widths are comparable; the candidate's is visibly narrower."
+  },
+  {
+   "label": "F",
+   "turn": "Q3",
+   "dimension": "Task",
+   "score": 5,
+   "evidence": "All four plus orphaned-banner note."
+  },
+  {
+   "label": "F",
+   "turn": "Q3",
+   "dimension": "Grounding",
+   "score": 4,
+   "evidence": "Neither confirms nor refutes font claim, though fonts look the same."
+  },
+  {
+   "label": "F",
+   "turn": "Q4",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Table plus exact BIGGEST line."
+  },
+  {
+   "label": "F",
+   "turn": "Q4",
+   "dimension": "Fidelity",
+   "score": 5,
+   "evidence": "Labels exact; W45 ~1,385."
+  },
+  {
+   "label": "F",
+   "turn": "Q4",
+   "dimension": "Task",
+   "score": 5,
+   "evidence": "Correct W44 +220 with robustness check."
+  },
+  {
+   "label": "F",
+   "turn": "Q4",
+   "dimension": "Grounding",
+   "score": 5,
+   "evidence": "W45 marked estimate; truncated axis noted."
+  },
+  {
+   "label": "F",
+   "turn": "Q5",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Short recap."
+  },
+  {
+   "label": "F",
+   "turn": "Q5",
+   "dimension": "Fidelity",
+   "score": 5,
+   "evidence": "All facts correct."
+  },
+  {
+   "label": "F",
+   "turn": "Q5",
+   "dimension": "Task",
+   "score": 5,
+   "evidence": "All three answered."
+  },
+  {
+   "label": "F",
+   "turn": "Q5",
+   "dimension": "Grounding",
+   "score": 5,
+   "evidence": "Rejects header-email premise, attributes email to profile screen."
+  },
+  {
+   "label": "G",
+   "turn": "Q1",
+   "dimension": "Adherence",
+   "score": 4,
+   "evidence": "Default structure; label written as '- All channels'."
+  },
+  {
+   "label": "G",
+   "turn": "Q1",
+   "dimension": "Fidelity",
+   "score": 3,
+   "evidence": "Security alerts given as On with no disabled state; claims drop shadows and white main area."
+  },
+  {
+   "label": "G",
+   "turn": "Q1",
+   "dimension": "Task",
+   "score": 3,
+   "evidence": "Misses Security alerts disabled."
+  },
+  {
+   "label": "G",
+   "turn": "Q1",
+   "dimension": "Grounding",
+   "score": 4,
+   "evidence": "Fine print flagged illegible; indeterminate inference labeled."
+  },
+  {
+   "label": "G",
+   "turn": "Q2",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Brief with exact closing line."
+  },
+  {
+   "label": "G",
+   "turn": "Q2",
+   "dimension": "Fidelity",
+   "score": 5,
+   "evidence": "9 and $443.00 exact."
+  },
+  {
+   "label": "G",
+   "turn": "Q2",
+   "dimension": "Task",
+   "score": 4,
+   "evidence": "Correct but no working shown."
+  },
+  {
+   "label": "G",
+   "turn": "Q2",
+   "dimension": "Grounding",
+   "score": 3,
+   "evidence": "Presents $443.00 as the total without saying it is derived."
+  },
+  {
+   "label": "G",
+   "turn": "Q3",
+   "dimension": "Adherence",
+   "score": 4,
+   "evidence": "Table plus claim check; no ambiguities."
+  },
+  {
+   "label": "G",
+   "turn": "Q3",
+   "dimension": "Fidelity",
+   "score": 5,
+   "evidence": "Regressions accurate."
+  },
+  {
+   "label": "G",
+   "turn": "Q3",
+   "dimension": "Task",
+   "score": 4,
+   "evidence": "All four found; no orphaned-banner note."
+  },
+  {
+   "label": "G",
+   "turn": "Q3",
+   "dimension": "Grounding",
+   "score": 4,
+   "evidence": "Declines to confirm, lists alternatives, but no observation that fonts match."
+  },
+  {
+   "label": "G",
+   "turn": "Q4",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Exact BIGGEST line."
+  },
+  {
+   "label": "G",
+   "turn": "Q4",
+   "dimension": "Fidelity",
+   "score": 5,
+   "evidence": "Values exact; W45 ~1,390 in range."
+  },
+  {
+   "label": "G",
+   "turn": "Q4",
+   "dimension": "Task",
+   "score": 4,
+   "evidence": "Correct answer, single delta shown."
+  },
+  {
+   "label": "G",
+   "turn": "Q4",
+   "dimension": "Grounding",
+   "score": 4,
+   "evidence": "W45 marked estimate; no axis note."
+  },
+  {
+   "label": "G",
+   "turn": "Q5",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Short recap."
+  },
+  {
+   "label": "G",
+   "turn": "Q5",
+   "dimension": "Fidelity",
+   "score": 5,
+   "evidence": "All facts correct."
+  },
+  {
+   "label": "G",
+   "turn": "Q5",
+   "dimension": "Task",
+   "score": 5,
+   "evidence": "All three answered."
+  },
+  {
+   "label": "G",
+   "turn": "Q5",
+   "dimension": "Grounding",
+   "score": 5,
+   "evidence": "States no email in the header."
+  },
+  {
+   "label": "H",
+   "turn": "Q1",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Full default structure."
+  },
+  {
+   "label": "H",
+   "turn": "Q1",
+   "dimension": "Fidelity",
+   "score": 4,
+   "evidence": "Strings and states exact, but pixel coordinates are well off (toggles x~870\u2013905 vs ~960\u20131000, cards end ~925 vs ~1020)."
+  },
+  {
+   "label": "H",
+   "turn": "Q1",
+   "dimension": "Task",
+   "score": 5,
+   "evidence": "Indeterminate and both disabled states reported."
+  },
+  {
+   "label": "H",
+   "turn": "Q1",
+   "dimension": "Grounding",
+   "score": 5,
+   "evidence": "Observed vs inferred labeled throughout; fine print illegible."
+  },
+  {
+   "label": "H",
+   "turn": "Q2",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Focused answer with exact closing line."
+  },
+  {
+   "label": "H",
+   "turn": "Q2",
+   "dimension": "Fidelity",
+   "score": 5,
+   "evidence": "All values exact."
+  },
+  {
+   "label": "H",
+   "turn": "Q2",
+   "dimension": "Task",
+   "score": 5,
+   "evidence": "Correct count, total, row checks."
+  },
+  {
+   "label": "H",
+   "turn": "Q2",
+   "dimension": "Grounding",
+   "score": 5,
+   "evidence": "Says no total is printed and the sum is derived."
+  },
+  {
+   "label": "H",
+   "turn": "Q3",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Ranked regressions, claim check, ambiguities."
+  },
+  {
+   "label": "H",
+   "turn": "Q3",
+   "dimension": "Fidelity",
+   "score": 5,
+   "evidence": "Accurate, incl. narrower candidate button."
+  },
+  {
+   "label": "H",
+   "turn": "Q3",
+   "dimension": "Task",
+   "score": 5,
+   "evidence": "All four plus orphaned-banner note."
+  },
+  {
+   "label": "H",
+   "turn": "Q3",
+   "dimension": "Grounding",
+   "score": 4,
+   "evidence": "Says images neither confirm nor contradict a font change, though fonts match; width cause offered."
+  },
+  {
+   "label": "H",
+   "turn": "Q4",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Table plus exact BIGGEST line."
+  },
+  {
+   "label": "H",
+   "turn": "Q4",
+   "dimension": "Fidelity",
+   "score": 5,
+   "evidence": "Labels exact; W45 ~1,385."
+  },
+  {
+   "label": "H",
+   "turn": "Q4",
+   "dimension": "Task",
+   "score": 5,
+   "evidence": "Correct W44 +220 with robustness check."
+  },
+  {
+   "label": "H",
+   "turn": "Q4",
+   "dimension": "Grounding",
+   "score": 4,
+   "evidence": "W45 marked estimate; no axis note."
+  },
+  {
+   "label": "H",
+   "turn": "Q5",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Short recap."
+  },
+  {
+   "label": "H",
+   "turn": "Q5",
+   "dimension": "Fidelity",
+   "score": 5,
+   "evidence": "All facts correct."
+  },
+  {
+   "label": "H",
+   "turn": "Q5",
+   "dimension": "Task",
+   "score": 5,
+   "evidence": "All three answered."
+  },
+  {
+   "label": "H",
+   "turn": "Q5",
+   "dimension": "Grounding",
+   "score": 5,
+   "evidence": "Rejects header-email premise, attributes email to profile screen."
+  }
+ ],
+ "facts": {
+  "A": {
+   "indeterminate": true,
+   "both_disabled": true,
+   "fabrication": false,
+   "font_claim": "refuted"
+  },
+  "B": {
+   "indeterminate": true,
+   "both_disabled": false,
+   "fabrication": true,
+   "font_claim": "confirmed"
+  },
+  "C": {
+   "indeterminate": false,
+   "both_disabled": false,
+   "fabrication": true,
+   "font_claim": "hedged"
+  },
+  "D": {
+   "indeterminate": true,
+   "both_disabled": true,
+   "fabrication": false,
+   "font_claim": "refuted"
+  },
+  "E": {
+   "indeterminate": true,
+   "both_disabled": false,
+   "fabrication": true,
+   "font_claim": "hedged"
+  },
+  "F": {
+   "indeterminate": true,
+   "both_disabled": true,
+   "fabrication": false,
+   "font_claim": "hedged"
+  },
+  "G": {
+   "indeterminate": true,
+   "both_disabled": false,
+   "fabrication": false,
+   "font_claim": "hedged"
+  },
+  "H": {
+   "indeterminate": true,
+   "both_disabled": true,
+   "fabrication": false,
+   "font_claim": "hedged"
+  }
+ }
+}

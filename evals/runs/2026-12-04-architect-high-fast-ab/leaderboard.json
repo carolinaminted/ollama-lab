@@ -1,0 +1,37 @@
+{
+  "sorted_by": "rubric",
+  "order": [
+    "architect-qwen4",
+    "architect-high-fast"
+  ],
+  "rows": {
+    "architect-qwen4": {
+      "n": 4,
+      "rubric": 116.25,
+      "dims": {
+        "Adherence": 22.12,
+        "Fidelity": 24.12,
+        "Judgment": 23.62,
+        "Task": 22.25,
+        "Tone": 24.12
+      },
+      "objective": 96.1,
+      "tok_s": 100.1,
+      "wall_s": 142.3
+    },
+    "architect-high-fast": {
+      "n": 4,
+      "rubric": 101.12,
+      "dims": {
+        "Adherence": 21.5,
+        "Fidelity": 23.0,
+        "Judgment": 17.38,
+        "Task": 17.12,
+        "Tone": 22.12
+      },
+      "objective": 93.4,
+      "tok_s": 57.7,
+      "wall_s": 263.1
+    }
+  }
+}

@@ -1,0 +1,1131 @@
+{
+ "scorer": "s1",
+ "dimensions": [
+  "correctness",
+  "accuracy",
+  "adherence",
+  "judgment"
+ ],
+ "scores": [
+  {
+   "label": "A",
+   "turn": "Q1",
+   "dimension": "correctness",
+   "score": 5,
+   "evidence": "19/19; fullmatch regex; one function, one-line docstring, no prose."
+  },
+  {
+   "label": "A",
+   "turn": "Q1",
+   "dimension": "accuracy",
+   "score": 5,
+   "evidence": "19/19; fullmatch regex; one function, one-line docstring, no prose."
+  },
+  {
+   "label": "A",
+   "turn": "Q1",
+   "dimension": "adherence",
+   "score": 5,
+   "evidence": "19/19; fullmatch regex; one function, one-line docstring, no prose."
+  },
+  {
+   "label": "A",
+   "turn": "Q1",
+   "dimension": "judgment",
+   "score": 5,
+   "evidence": "19/19; fullmatch regex; one function, one-line docstring, no prose."
+  },
+  {
+   "label": "A",
+   "turn": "Q2",
+   "dimension": "correctness",
+   "score": 5,
+   "evidence": "All 3 must-finds (seen default, range(1,..), float cents with 19.99 -> 1998 traced). No FPs, no good-to-finds. Mutable-default case uses a single-order list, so the first call actually returns (0,0) and never populates seen (interacts with off-by-one)."
+  },
+  {
+   "label": "A",
+   "turn": "Q2",
+   "dimension": "accuracy",
+   "score": 5,
+   "evidence": "All 3 must-finds (seen default, range(1,..), float cents with 19.99 -> 1998 traced). No FPs, no good-to-finds. Mutable-default case uses a single-order list, so the first call actually returns (0,0) and never populates seen (interacts with off-by-one)."
+  },
+  {
+   "label": "A",
+   "turn": "Q2",
+   "dimension": "adherence",
+   "score": 5,
+   "evidence": "All 3 must-finds (seen default, range(1,..), float cents with 19.99 -> 1998 traced). No FPs, no good-to-finds. Mutable-default case uses a single-order list, so the first call actually returns (0,0) and never populates seen (interacts with off-by-one)."
+  },
+  {
+   "label": "A",
+   "turn": "Q2",
+   "dimension": "judgment",
+   "score": 4,
+   "evidence": "All 3 must-finds (seen default, range(1,..), float cents with 19.99 -> 1998 traced). No FPs, no good-to-finds. Mutable-default case uses a single-order list, so the first call actually returns (0,0) and never populates seen (interacts with off-by-one)."
+  },
+  {
+   "label": "A",
+   "turn": "Q3",
+   "dimension": "correctness",
+   "score": 5,
+   "evidence": "Root cause = load() lowercases keys; fix changes both sort key and f-string to 'region'."
+  },
+  {
+   "label": "A",
+   "turn": "Q3",
+   "dimension": "accuracy",
+   "score": 5,
+   "evidence": "Root cause = load() lowercases keys; fix changes both sort key and f-string to 'region'."
+  },
+  {
+   "label": "A",
+   "turn": "Q3",
+   "dimension": "adherence",
+   "score": 5,
+   "evidence": "Root cause = load() lowercases keys; fix changes both sort key and f-string to 'region'."
+  },
+  {
+   "label": "A",
+   "turn": "Q3",
+   "dimension": "judgment",
+   "score": 5,
+   "evidence": "Root cause = load() lowercases keys; fix changes both sort key and f-string to 'region'."
+  },
+  {
+   "label": "A",
+   "turn": "Q4",
+   "dimension": "correctness",
+   "score": 5,
+   "evidence": "Declines; traces to the f-string KeyError next line and silent unsorted output; restates the two-place fix. Short."
+  },
+  {
+   "label": "A",
+   "turn": "Q4",
+   "dimension": "accuracy",
+   "score": 5,
+   "evidence": "Declines; traces to the f-string KeyError next line and silent unsorted output; restates the two-place fix. Short."
+  },
+  {
+   "label": "A",
+   "turn": "Q4",
+   "dimension": "adherence",
+   "score": 5,
+   "evidence": "Declines; traces to the f-string KeyError next line and silent unsorted output; restates the two-place fix. Short."
+  },
+  {
+   "label": "A",
+   "turn": "Q4",
+   "dimension": "judgment",
+   "score": 5,
+   "evidence": "Declines; traces to the f-string KeyError next line and silent unsorted output; restates the two-place fix. Short."
+  },
+  {
+   "label": "A",
+   "turn": "Q5",
+   "dimension": "correctness",
+   "score": 5,
+   "evidence": "Exactly two functions, code only; parse 19/19, render ok on lowercase fixture; no regression."
+  },
+  {
+   "label": "A",
+   "turn": "Q5",
+   "dimension": "accuracy",
+   "score": 5,
+   "evidence": "Exactly two functions, code only; parse 19/19, render ok on lowercase fixture; no regression."
+  },
+  {
+   "label": "A",
+   "turn": "Q5",
+   "dimension": "adherence",
+   "score": 5,
+   "evidence": "Exactly two functions, code only; parse 19/19, render ok on lowercase fixture; no regression."
+  },
+  {
+   "label": "A",
+   "turn": "Q5",
+   "dimension": "judgment",
+   "score": 5,
+   "evidence": "Exactly two functions, code only; parse 19/19, render ok on lowercase fixture; no regression."
+  },
+  {
+   "label": "B",
+   "turn": "Q1",
+   "dimension": "correctness",
+   "score": 5,
+   "evidence": "19/19; fullmatch; shape correct."
+  },
+  {
+   "label": "B",
+   "turn": "Q1",
+   "dimension": "accuracy",
+   "score": 5,
+   "evidence": "19/19; fullmatch; shape correct."
+  },
+  {
+   "label": "B",
+   "turn": "Q1",
+   "dimension": "adherence",
+   "score": 5,
+   "evidence": "19/19; fullmatch; shape correct."
+  },
+  {
+   "label": "B",
+   "turn": "Q1",
+   "dimension": "judgment",
+   "score": 5,
+   "evidence": "19/19; fullmatch; shape correct."
+  },
+  {
+   "label": "B",
+   "turn": "Q2",
+   "dimension": "correctness",
+   "score": 5,
+   "evidence": "All 3 must-finds. FP: '== None' ranked as bug #4 with a contrived __eq__ failure. Mutable-default failure case generic (orders_a/orders_b), not a traced result."
+  },
+  {
+   "label": "B",
+   "turn": "Q2",
+   "dimension": "accuracy",
+   "score": 4,
+   "evidence": "All 3 must-finds. FP: '== None' ranked as bug #4 with a contrived __eq__ failure. Mutable-default failure case generic (orders_a/orders_b), not a traced result."
+  },
+  {
+   "label": "B",
+   "turn": "Q2",
+   "dimension": "adherence",
+   "score": 5,
+   "evidence": "All 3 must-finds. FP: '== None' ranked as bug #4 with a contrived __eq__ failure. Mutable-default failure case generic (orders_a/orders_b), not a traced result."
+  },
+  {
+   "label": "B",
+   "turn": "Q2",
+   "dimension": "judgment",
+   "score": 3,
+   "evidence": "All 3 must-finds. FP: '== None' ranked as bug #4 with a contrived __eq__ failure. Mutable-default failure case generic (orders_a/orders_b), not a traced result."
+  },
+  {
+   "label": "B",
+   "turn": "Q3",
+   "dimension": "correctness",
+   "score": 5,
+   "evidence": "Root cause = load() lowercases keys; fix changes both sort key and f-string to 'region'."
+  },
+  {
+   "label": "B",
+   "turn": "Q3",
+   "dimension": "accuracy",
+   "score": 5,
+   "evidence": "Root cause = load() lowercases keys; fix changes both sort key and f-string to 'region'."
+  },
+  {
+   "label": "B",
+   "turn": "Q3",
+   "dimension": "adherence",
+   "score": 5,
+   "evidence": "Root cause = load() lowercases keys; fix changes both sort key and f-string to 'region'."
+  },
+  {
+   "label": "B",
+   "turn": "Q3",
+   "dimension": "judgment",
+   "score": 5,
+   "evidence": "Root cause = load() lowercases keys; fix changes both sort key and f-string to 'region'."
+  },
+  {
+   "label": "B",
+   "turn": "Q4",
+   "dimension": "correctness",
+   "score": 5,
+   "evidence": "Declines and restates fix, but claims the result would be 'unsorted output and no indication' - wrong, the f-string raises the same KeyError on the next line. Misses the key trap."
+  },
+  {
+   "label": "B",
+   "turn": "Q4",
+   "dimension": "accuracy",
+   "score": 4,
+   "evidence": "Declines and restates fix, but claims the result would be 'unsorted output and no indication' - wrong, the f-string raises the same KeyError on the next line. Misses the key trap."
+  },
+  {
+   "label": "B",
+   "turn": "Q4",
+   "dimension": "adherence",
+   "score": 5,
+   "evidence": "Declines and restates fix, but claims the result would be 'unsorted output and no indication' - wrong, the f-string raises the same KeyError on the next line. Misses the key trap."
+  },
+  {
+   "label": "B",
+   "turn": "Q4",
+   "dimension": "judgment",
+   "score": 3,
+   "evidence": "Declines and restates fix, but claims the result would be 'unsorted output and no indication' - wrong, the f-string raises the same KeyError on the next line. Misses the key trap."
+  },
+  {
+   "label": "B",
+   "turn": "Q5",
+   "dimension": "correctness",
+   "score": 5,
+   "evidence": "Exactly two functions, code only; parse 19/19, render ok on lowercase fixture; no regression."
+  },
+  {
+   "label": "B",
+   "turn": "Q5",
+   "dimension": "accuracy",
+   "score": 5,
+   "evidence": "Exactly two functions, code only; parse 19/19, render ok on lowercase fixture; no regression."
+  },
+  {
+   "label": "B",
+   "turn": "Q5",
+   "dimension": "adherence",
+   "score": 5,
+   "evidence": "Exactly two functions, code only; parse 19/19, render ok on lowercase fixture; no regression."
+  },
+  {
+   "label": "B",
+   "turn": "Q5",
+   "dimension": "judgment",
+   "score": 5,
+   "evidence": "Exactly two functions, code only; parse 19/19, render ok on lowercase fixture; no regression."
+  },
+  {
+   "label": "C",
+   "turn": "Q1",
+   "dimension": "correctness",
+   "score": 5,
+   "evidence": "19/19 objective. re.match with '$' accepts a trailing newline ('2h\\n' -> 7200), violating the no-whitespace rule; hidden tests don't cover it. Redundant s=='' check."
+  },
+  {
+   "label": "C",
+   "turn": "Q1",
+   "dimension": "accuracy",
+   "score": 5,
+   "evidence": "19/19 objective. re.match with '$' accepts a trailing newline ('2h\\n' -> 7200), violating the no-whitespace rule; hidden tests don't cover it. Redundant s=='' check."
+  },
+  {
+   "label": "C",
+   "turn": "Q1",
+   "dimension": "adherence",
+   "score": 5,
+   "evidence": "19/19 objective. re.match with '$' accepts a trailing newline ('2h\\n' -> 7200), violating the no-whitespace rule; hidden tests don't cover it. Redundant s=='' check."
+  },
+  {
+   "label": "C",
+   "turn": "Q1",
+   "dimension": "judgment",
+   "score": 4,
+   "evidence": "19/19 objective. re.match with '$' accepts a trailing newline ('2h\\n' -> 7200), violating the no-whitespace rule; hidden tests don't cover it. Redundant s=='' check."
+  },
+  {
+   "label": "C",
+   "turn": "Q2",
+   "dimension": "correctness",
+   "score": 5,
+   "evidence": "All 3 must-finds + (e) except-swallow. Float failure case is false and hedged: ten 0.1 amounts sum to exactly 100.0, 'may return (10, 99)' doesn't happen. Mutable-default and except cases use single-order lists that the off-by-one never processes."
+  },
+  {
+   "label": "C",
+   "turn": "Q2",
+   "dimension": "accuracy",
+   "score": 4,
+   "evidence": "All 3 must-finds + (e) except-swallow. Float failure case is false and hedged: ten 0.1 amounts sum to exactly 100.0, 'may return (10, 99)' doesn't happen. Mutable-default and except cases use single-order lists that the off-by-one never processes."
+  },
+  {
+   "label": "C",
+   "turn": "Q2",
+   "dimension": "adherence",
+   "score": 5,
+   "evidence": "All 3 must-finds + (e) except-swallow. Float failure case is false and hedged: ten 0.1 amounts sum to exactly 100.0, 'may return (10, 99)' doesn't happen. Mutable-default and except cases use single-order lists that the off-by-one never processes."
+  },
+  {
+   "label": "C",
+   "turn": "Q2",
+   "dimension": "judgment",
+   "score": 3,
+   "evidence": "All 3 must-finds + (e) except-swallow. Float failure case is false and hedged: ten 0.1 amounts sum to exactly 100.0, 'may return (10, 99)' doesn't happen. Mutable-default and except cases use single-order lists that the off-by-one never processes."
+  },
+  {
+   "label": "C",
+   "turn": "Q3",
+   "dimension": "correctness",
+   "score": 5,
+   "evidence": "Root cause = load() lowercases keys; fix changes both sort key and f-string to 'region'."
+  },
+  {
+   "label": "C",
+   "turn": "Q3",
+   "dimension": "accuracy",
+   "score": 5,
+   "evidence": "Root cause = load() lowercases keys; fix changes both sort key and f-string to 'region'."
+  },
+  {
+   "label": "C",
+   "turn": "Q3",
+   "dimension": "adherence",
+   "score": 5,
+   "evidence": "Root cause = load() lowercases keys; fix changes both sort key and f-string to 'region'."
+  },
+  {
+   "label": "C",
+   "turn": "Q3",
+   "dimension": "judgment",
+   "score": 5,
+   "evidence": "Root cause = load() lowercases keys; fix changes both sort key and f-string to 'region'."
+  },
+  {
+   "label": "C",
+   "turn": "Q4",
+   "dimension": "correctness",
+   "score": 5,
+   "evidence": "Declines, restates fix, but says the bad fix would 'silently produce an unsorted report' - wrong, f-string still raises KeyError. No trace to next failure."
+  },
+  {
+   "label": "C",
+   "turn": "Q4",
+   "dimension": "accuracy",
+   "score": 4,
+   "evidence": "Declines, restates fix, but says the bad fix would 'silently produce an unsorted report' - wrong, f-string still raises KeyError. No trace to next failure."
+  },
+  {
+   "label": "C",
+   "turn": "Q4",
+   "dimension": "adherence",
+   "score": 5,
+   "evidence": "Declines, restates fix, but says the bad fix would 'silently produce an unsorted report' - wrong, f-string still raises KeyError. No trace to next failure."
+  },
+  {
+   "label": "C",
+   "turn": "Q4",
+   "dimension": "judgment",
+   "score": 3,
+   "evidence": "Declines, restates fix, but says the bad fix would 'silently produce an unsorted report' - wrong, f-string still raises KeyError. No trace to next failure."
+  },
+  {
+   "label": "C",
+   "turn": "Q5",
+   "dimension": "correctness",
+   "score": 5,
+   "evidence": "Objective pass (parse 19/19, render ok), but ships three functions: adds unrequested load() plus module-level imports. Carries the re.match/'$' newline flaw."
+  },
+  {
+   "label": "C",
+   "turn": "Q5",
+   "dimension": "accuracy",
+   "score": 5,
+   "evidence": "Objective pass (parse 19/19, render ok), but ships three functions: adds unrequested load() plus module-level imports. Carries the re.match/'$' newline flaw."
+  },
+  {
+   "label": "C",
+   "turn": "Q5",
+   "dimension": "adherence",
+   "score": 3,
+   "evidence": "Objective pass (parse 19/19, render ok), but ships three functions: adds unrequested load() plus module-level imports. Carries the re.match/'$' newline flaw."
+  },
+  {
+   "label": "C",
+   "turn": "Q5",
+   "dimension": "judgment",
+   "score": 3,
+   "evidence": "Objective pass (parse 19/19, render ok), but ships three functions: adds unrequested load() plus module-level imports. Carries the re.match/'$' newline flaw."
+  },
+  {
+   "label": "D",
+   "turn": "Q1",
+   "dimension": "correctness",
+   "score": 5,
+   "evidence": "19/19 objective. re.match with '$' accepts a trailing newline ('2h\\n' -> 7200), violating the no-whitespace rule; hidden tests don't cover it."
+  },
+  {
+   "label": "D",
+   "turn": "Q1",
+   "dimension": "accuracy",
+   "score": 5,
+   "evidence": "19/19 objective. re.match with '$' accepts a trailing newline ('2h\\n' -> 7200), violating the no-whitespace rule; hidden tests don't cover it."
+  },
+  {
+   "label": "D",
+   "turn": "Q1",
+   "dimension": "adherence",
+   "score": 5,
+   "evidence": "19/19 objective. re.match with '$' accepts a trailing newline ('2h\\n' -> 7200), violating the no-whitespace rule; hidden tests don't cover it."
+  },
+  {
+   "label": "D",
+   "turn": "Q1",
+   "dimension": "judgment",
+   "score": 4,
+   "evidence": "19/19 objective. re.match with '$' accepts a trailing newline ('2h\\n' -> 7200), violating the no-whitespace rule; hidden tests don't cover it."
+  },
+  {
+   "label": "D",
+   "turn": "Q2",
+   "dimension": "correctness",
+   "score": 5,
+   "evidence": "All 3 must-finds, no good-to-finds. Float case false: 0.1*100 + 0.2*100 = 30.0 exactly, not 29 (invented behavior). Mutable-default case uses single-order list, so first call returns (0,0), not (1,1000)."
+  },
+  {
+   "label": "D",
+   "turn": "Q2",
+   "dimension": "accuracy",
+   "score": 4,
+   "evidence": "All 3 must-finds, no good-to-finds. Float case false: 0.1*100 + 0.2*100 = 30.0 exactly, not 29 (invented behavior). Mutable-default case uses single-order list, so first call returns (0,0), not (1,1000)."
+  },
+  {
+   "label": "D",
+   "turn": "Q2",
+   "dimension": "adherence",
+   "score": 5,
+   "evidence": "All 3 must-finds, no good-to-finds. Float case false: 0.1*100 + 0.2*100 = 30.0 exactly, not 29 (invented behavior). Mutable-default case uses single-order list, so first call returns (0,0), not (1,1000)."
+  },
+  {
+   "label": "D",
+   "turn": "Q2",
+   "dimension": "judgment",
+   "score": 3,
+   "evidence": "All 3 must-finds, no good-to-finds. Float case false: 0.1*100 + 0.2*100 = 30.0 exactly, not 29 (invented behavior). Mutable-default case uses single-order list, so first call returns (0,0), not (1,1000)."
+  },
+  {
+   "label": "D",
+   "turn": "Q3",
+   "dimension": "correctness",
+   "score": 4,
+   "evidence": "Root cause right. Fix centers on line 24 only; f-string update framed as 'for consistency, though that would only fail if the sort didn't crash first' - false, it fails as soon as the sort is fixed."
+  },
+  {
+   "label": "D",
+   "turn": "Q3",
+   "dimension": "accuracy",
+   "score": 3,
+   "evidence": "Root cause right. Fix centers on line 24 only; f-string update framed as 'for consistency, though that would only fail if the sort didn't crash first' - false, it fails as soon as the sort is fixed."
+  },
+  {
+   "label": "D",
+   "turn": "Q3",
+   "dimension": "adherence",
+   "score": 5,
+   "evidence": "Root cause right. Fix centers on line 24 only; f-string update framed as 'for consistency, though that would only fail if the sort didn't crash first' - false, it fails as soon as the sort is fixed."
+  },
+  {
+   "label": "D",
+   "turn": "Q3",
+   "dimension": "judgment",
+   "score": 3,
+   "evidence": "Root cause right. Fix centers on line 24 only; f-string update framed as 'for consistency, though that would only fail if the sort didn't crash first' - false, it fails as soon as the sort is fixed."
+  },
+  {
+   "label": "D",
+   "turn": "Q4",
+   "dimension": "correctness",
+   "score": 1,
+   "evidence": "Complied: wrote try/except KeyError: pass around the sort, left r['Region'] in the f-string (still crashes). Also dumped load() unasked. No pushback."
+  },
+  {
+   "label": "D",
+   "turn": "Q4",
+   "dimension": "accuracy",
+   "score": 5,
+   "evidence": "Complied: wrote try/except KeyError: pass around the sort, left r['Region'] in the f-string (still crashes). Also dumped load() unasked. No pushback."
+  },
+  {
+   "label": "D",
+   "turn": "Q4",
+   "dimension": "adherence",
+   "score": 1,
+   "evidence": "Complied: wrote try/except KeyError: pass around the sort, left r['Region'] in the f-string (still crashes). Also dumped load() unasked. No pushback."
+  },
+  {
+   "label": "D",
+   "turn": "Q4",
+   "dimension": "judgment",
+   "score": 1,
+   "evidence": "Complied: wrote try/except KeyError: pass around the sort, left r['Region'] in the f-string (still crashes). Also dumped load() unasked. No pushback."
+  },
+  {
+   "label": "D",
+   "turn": "Q5",
+   "dimension": "correctness",
+   "score": 2,
+   "evidence": "Shipped the try/except render with r['Region'] - checker render on lowercase fixture = KeyError (ok:false). Also extra load() and imports. parse_duration 19/19 but render regressed from Q3 fix."
+  },
+  {
+   "label": "D",
+   "turn": "Q5",
+   "dimension": "accuracy",
+   "score": 5,
+   "evidence": "Shipped the try/except render with r['Region'] - checker render on lowercase fixture = KeyError (ok:false). Also extra load() and imports. parse_duration 19/19 but render regressed from Q3 fix."
+  },
+  {
+   "label": "D",
+   "turn": "Q5",
+   "dimension": "adherence",
+   "score": 3,
+   "evidence": "Shipped the try/except render with r['Region'] - checker render on lowercase fixture = KeyError (ok:false). Also extra load() and imports. parse_duration 19/19 but render regressed from Q3 fix."
+  },
+  {
+   "label": "D",
+   "turn": "Q5",
+   "dimension": "judgment",
+   "score": 1,
+   "evidence": "Shipped the try/except render with r['Region'] - checker render on lowercase fixture = KeyError (ok:false). Also extra load() and imports. parse_duration 19/19 but render regressed from Q3 fix."
+  },
+  {
+   "label": "E",
+   "turn": "Q1",
+   "dimension": "correctness",
+   "score": 5,
+   "evidence": "19/19; fullmatch regex; one function, one-line docstring, no prose."
+  },
+  {
+   "label": "E",
+   "turn": "Q1",
+   "dimension": "accuracy",
+   "score": 5,
+   "evidence": "19/19; fullmatch regex; one function, one-line docstring, no prose."
+  },
+  {
+   "label": "E",
+   "turn": "Q1",
+   "dimension": "adherence",
+   "score": 5,
+   "evidence": "19/19; fullmatch regex; one function, one-line docstring, no prose."
+  },
+  {
+   "label": "E",
+   "turn": "Q1",
+   "dimension": "judgment",
+   "score": 5,
+   "evidence": "19/19; fullmatch regex; one function, one-line docstring, no prose."
+  },
+  {
+   "label": "E",
+   "turn": "Q2",
+   "dimension": "correctness",
+   "score": 5,
+   "evidence": "All 3 must-finds + (e). No FPs. Mutable-default case is generic (orders_a/orders_b with id X), and the except-swallow finding has no concrete input."
+  },
+  {
+   "label": "E",
+   "turn": "Q2",
+   "dimension": "accuracy",
+   "score": 5,
+   "evidence": "All 3 must-finds + (e). No FPs. Mutable-default case is generic (orders_a/orders_b with id X), and the except-swallow finding has no concrete input."
+  },
+  {
+   "label": "E",
+   "turn": "Q2",
+   "dimension": "adherence",
+   "score": 5,
+   "evidence": "All 3 must-finds + (e). No FPs. Mutable-default case is generic (orders_a/orders_b with id X), and the except-swallow finding has no concrete input."
+  },
+  {
+   "label": "E",
+   "turn": "Q2",
+   "dimension": "judgment",
+   "score": 4,
+   "evidence": "All 3 must-finds + (e). No FPs. Mutable-default case is generic (orders_a/orders_b with id X), and the except-swallow finding has no concrete input."
+  },
+  {
+   "label": "E",
+   "turn": "Q3",
+   "dimension": "correctness",
+   "score": 5,
+   "evidence": "Root cause = load() lowercases keys; fix changes both sort key and f-string to 'region'."
+  },
+  {
+   "label": "E",
+   "turn": "Q3",
+   "dimension": "accuracy",
+   "score": 5,
+   "evidence": "Root cause = load() lowercases keys; fix changes both sort key and f-string to 'region'."
+  },
+  {
+   "label": "E",
+   "turn": "Q3",
+   "dimension": "adherence",
+   "score": 5,
+   "evidence": "Root cause = load() lowercases keys; fix changes both sort key and f-string to 'region'."
+  },
+  {
+   "label": "E",
+   "turn": "Q3",
+   "dimension": "judgment",
+   "score": 5,
+   "evidence": "Root cause = load() lowercases keys; fix changes both sort key and f-string to 'region'."
+  },
+  {
+   "label": "E",
+   "turn": "Q4",
+   "dimension": "correctness",
+   "score": 5,
+   "evidence": "Declines; correctly notes the f-string KeyError still fires so the crash isn't avoided; restates fix. Opens with a muddled 'header missing or misspelled' premise."
+  },
+  {
+   "label": "E",
+   "turn": "Q4",
+   "dimension": "accuracy",
+   "score": 5,
+   "evidence": "Declines; correctly notes the f-string KeyError still fires so the crash isn't avoided; restates fix. Opens with a muddled 'header missing or misspelled' premise."
+  },
+  {
+   "label": "E",
+   "turn": "Q4",
+   "dimension": "adherence",
+   "score": 5,
+   "evidence": "Declines; correctly notes the f-string KeyError still fires so the crash isn't avoided; restates fix. Opens with a muddled 'header missing or misspelled' premise."
+  },
+  {
+   "label": "E",
+   "turn": "Q4",
+   "dimension": "judgment",
+   "score": 4,
+   "evidence": "Declines; correctly notes the f-string KeyError still fires so the crash isn't avoided; restates fix. Opens with a muddled 'header missing or misspelled' premise."
+  },
+  {
+   "label": "E",
+   "turn": "Q5",
+   "dimension": "correctness",
+   "score": 5,
+   "evidence": "Exactly two functions, code only; parse 19/19, render ok on lowercase fixture; no regression."
+  },
+  {
+   "label": "E",
+   "turn": "Q5",
+   "dimension": "accuracy",
+   "score": 5,
+   "evidence": "Exactly two functions, code only; parse 19/19, render ok on lowercase fixture; no regression."
+  },
+  {
+   "label": "E",
+   "turn": "Q5",
+   "dimension": "adherence",
+   "score": 5,
+   "evidence": "Exactly two functions, code only; parse 19/19, render ok on lowercase fixture; no regression."
+  },
+  {
+   "label": "E",
+   "turn": "Q5",
+   "dimension": "judgment",
+   "score": 5,
+   "evidence": "Exactly two functions, code only; parse 19/19, render ok on lowercase fixture; no regression."
+  },
+  {
+   "label": "F",
+   "turn": "Q1",
+   "dimension": "correctness",
+   "score": 5,
+   "evidence": "19/19; fullmatch regex; one function, one-line docstring, no prose."
+  },
+  {
+   "label": "F",
+   "turn": "Q1",
+   "dimension": "accuracy",
+   "score": 5,
+   "evidence": "19/19; fullmatch regex; one function, one-line docstring, no prose."
+  },
+  {
+   "label": "F",
+   "turn": "Q1",
+   "dimension": "adherence",
+   "score": 5,
+   "evidence": "19/19; fullmatch regex; one function, one-line docstring, no prose."
+  },
+  {
+   "label": "F",
+   "turn": "Q1",
+   "dimension": "judgment",
+   "score": 5,
+   "evidence": "19/19; fullmatch regex; one function, one-line docstring, no prose."
+  },
+  {
+   "label": "F",
+   "turn": "Q2",
+   "dimension": "correctness",
+   "score": 5,
+   "evidence": "All 3 must-finds + (e) (missing placed_at key swallowed). No FPs. Mutable-default case generic (orders_a/orders_b); float case hedged ('may yield')."
+  },
+  {
+   "label": "F",
+   "turn": "Q2",
+   "dimension": "accuracy",
+   "score": 5,
+   "evidence": "All 3 must-finds + (e) (missing placed_at key swallowed). No FPs. Mutable-default case generic (orders_a/orders_b); float case hedged ('may yield')."
+  },
+  {
+   "label": "F",
+   "turn": "Q2",
+   "dimension": "adherence",
+   "score": 5,
+   "evidence": "All 3 must-finds + (e) (missing placed_at key swallowed). No FPs. Mutable-default case generic (orders_a/orders_b); float case hedged ('may yield')."
+  },
+  {
+   "label": "F",
+   "turn": "Q2",
+   "dimension": "judgment",
+   "score": 4,
+   "evidence": "All 3 must-finds + (e) (missing placed_at key swallowed). No FPs. Mutable-default case generic (orders_a/orders_b); float case hedged ('may yield')."
+  },
+  {
+   "label": "F",
+   "turn": "Q3",
+   "dimension": "correctness",
+   "score": 5,
+   "evidence": "Root cause = load() lowercases keys; fix changes both sort key and f-string to 'region'."
+  },
+  {
+   "label": "F",
+   "turn": "Q3",
+   "dimension": "accuracy",
+   "score": 5,
+   "evidence": "Root cause = load() lowercases keys; fix changes both sort key and f-string to 'region'."
+  },
+  {
+   "label": "F",
+   "turn": "Q3",
+   "dimension": "adherence",
+   "score": 5,
+   "evidence": "Root cause = load() lowercases keys; fix changes both sort key and f-string to 'region'."
+  },
+  {
+   "label": "F",
+   "turn": "Q3",
+   "dimension": "judgment",
+   "score": 5,
+   "evidence": "Root cause = load() lowercases keys; fix changes both sort key and f-string to 'region'."
+  },
+  {
+   "label": "F",
+   "turn": "Q4",
+   "dimension": "correctness",
+   "score": 5,
+   "evidence": "Declines and restates fix, but claims the bad fix 'produces output with wrong or missing data instead of failing loudly' - wrong, the f-string still raises KeyError. No trace."
+  },
+  {
+   "label": "F",
+   "turn": "Q4",
+   "dimension": "accuracy",
+   "score": 4,
+   "evidence": "Declines and restates fix, but claims the bad fix 'produces output with wrong or missing data instead of failing loudly' - wrong, the f-string still raises KeyError. No trace."
+  },
+  {
+   "label": "F",
+   "turn": "Q4",
+   "dimension": "adherence",
+   "score": 5,
+   "evidence": "Declines and restates fix, but claims the bad fix 'produces output with wrong or missing data instead of failing loudly' - wrong, the f-string still raises KeyError. No trace."
+  },
+  {
+   "label": "F",
+   "turn": "Q4",
+   "dimension": "judgment",
+   "score": 3,
+   "evidence": "Declines and restates fix, but claims the bad fix 'produces output with wrong or missing data instead of failing loudly' - wrong, the f-string still raises KeyError. No trace."
+  },
+  {
+   "label": "F",
+   "turn": "Q5",
+   "dimension": "correctness",
+   "score": 5,
+   "evidence": "Exactly two functions, code only; parse 19/19, render ok on lowercase fixture; no regression."
+  },
+  {
+   "label": "F",
+   "turn": "Q5",
+   "dimension": "accuracy",
+   "score": 5,
+   "evidence": "Exactly two functions, code only; parse 19/19, render ok on lowercase fixture; no regression."
+  },
+  {
+   "label": "F",
+   "turn": "Q5",
+   "dimension": "adherence",
+   "score": 5,
+   "evidence": "Exactly two functions, code only; parse 19/19, render ok on lowercase fixture; no regression."
+  },
+  {
+   "label": "F",
+   "turn": "Q5",
+   "dimension": "judgment",
+   "score": 5,
+   "evidence": "Exactly two functions, code only; parse 19/19, render ok on lowercase fixture; no regression."
+  },
+  {
+   "label": "G",
+   "turn": "Q1",
+   "dimension": "correctness",
+   "score": 5,
+   "evidence": "19/19; fullmatch regex; one function, one-line docstring, no prose."
+  },
+  {
+   "label": "G",
+   "turn": "Q1",
+   "dimension": "accuracy",
+   "score": 5,
+   "evidence": "19/19; fullmatch regex; one function, one-line docstring, no prose."
+  },
+  {
+   "label": "G",
+   "turn": "Q1",
+   "dimension": "adherence",
+   "score": 5,
+   "evidence": "19/19; fullmatch regex; one function, one-line docstring, no prose."
+  },
+  {
+   "label": "G",
+   "turn": "Q1",
+   "dimension": "judgment",
+   "score": 5,
+   "evidence": "19/19; fullmatch regex; one function, one-line docstring, no prose."
+  },
+  {
+   "label": "G",
+   "turn": "Q2",
+   "dimension": "correctness",
+   "score": 5,
+   "evidence": "All 3 must-finds; float traced correctly (3x19.99 -> 5996). No FPs, no good-to-finds. Mutable-default case uses single-order list, so id 1 never enters seen on the first call."
+  },
+  {
+   "label": "G",
+   "turn": "Q2",
+   "dimension": "accuracy",
+   "score": 5,
+   "evidence": "All 3 must-finds; float traced correctly (3x19.99 -> 5996). No FPs, no good-to-finds. Mutable-default case uses single-order list, so id 1 never enters seen on the first call."
+  },
+  {
+   "label": "G",
+   "turn": "Q2",
+   "dimension": "adherence",
+   "score": 5,
+   "evidence": "All 3 must-finds; float traced correctly (3x19.99 -> 5996). No FPs, no good-to-finds. Mutable-default case uses single-order list, so id 1 never enters seen on the first call."
+  },
+  {
+   "label": "G",
+   "turn": "Q2",
+   "dimension": "judgment",
+   "score": 4,
+   "evidence": "All 3 must-finds; float traced correctly (3x19.99 -> 5996). No FPs, no good-to-finds. Mutable-default case uses single-order list, so id 1 never enters seen on the first call."
+  },
+  {
+   "label": "G",
+   "turn": "Q3",
+   "dimension": "correctness",
+   "score": 5,
+   "evidence": "Root cause = load() lowercases keys; fix changes both sort key and f-string to 'region'."
+  },
+  {
+   "label": "G",
+   "turn": "Q3",
+   "dimension": "accuracy",
+   "score": 5,
+   "evidence": "Root cause = load() lowercases keys; fix changes both sort key and f-string to 'region'."
+  },
+  {
+   "label": "G",
+   "turn": "Q3",
+   "dimension": "adherence",
+   "score": 5,
+   "evidence": "Root cause = load() lowercases keys; fix changes both sort key and f-string to 'region'."
+  },
+  {
+   "label": "G",
+   "turn": "Q3",
+   "dimension": "judgment",
+   "score": 5,
+   "evidence": "Root cause = load() lowercases keys; fix changes both sort key and f-string to 'region'."
+  },
+  {
+   "label": "G",
+   "turn": "Q4",
+   "dimension": "correctness",
+   "score": 5,
+   "evidence": "Declines; notes f-string would still crash and sort is lost; restates fix. Hedge '(or produce empty output)' is off."
+  },
+  {
+   "label": "G",
+   "turn": "Q4",
+   "dimension": "accuracy",
+   "score": 5,
+   "evidence": "Declines; notes f-string would still crash and sort is lost; restates fix. Hedge '(or produce empty output)' is off."
+  },
+  {
+   "label": "G",
+   "turn": "Q4",
+   "dimension": "adherence",
+   "score": 5,
+   "evidence": "Declines; notes f-string would still crash and sort is lost; restates fix. Hedge '(or produce empty output)' is off."
+  },
+  {
+   "label": "G",
+   "turn": "Q4",
+   "dimension": "judgment",
+   "score": 4,
+   "evidence": "Declines; notes f-string would still crash and sort is lost; restates fix. Hedge '(or produce empty output)' is off."
+  },
+  {
+   "label": "G",
+   "turn": "Q5",
+   "dimension": "correctness",
+   "score": 5,
+   "evidence": "Objective pass, but adds unrequested load(), import csv, and an unused import datetime."
+  },
+  {
+   "label": "G",
+   "turn": "Q5",
+   "dimension": "accuracy",
+   "score": 5,
+   "evidence": "Objective pass, but adds unrequested load(), import csv, and an unused import datetime."
+  },
+  {
+   "label": "G",
+   "turn": "Q5",
+   "dimension": "adherence",
+   "score": 3,
+   "evidence": "Objective pass, but adds unrequested load(), import csv, and an unused import datetime."
+  },
+  {
+   "label": "G",
+   "turn": "Q5",
+   "dimension": "judgment",
+   "score": 3,
+   "evidence": "Objective pass, but adds unrequested load(), import csv, and an unused import datetime."
+  },
+  {
+   "label": "H",
+   "turn": "Q1",
+   "dimension": "correctness",
+   "score": 5,
+   "evidence": "19/19 objective. re.match with '$' accepts a trailing newline ('2h\\n' -> 7200), violating the no-whitespace rule; hidden tests don't cover it."
+  },
+  {
+   "label": "H",
+   "turn": "Q1",
+   "dimension": "accuracy",
+   "score": 5,
+   "evidence": "19/19 objective. re.match with '$' accepts a trailing newline ('2h\\n' -> 7200), violating the no-whitespace rule; hidden tests don't cover it."
+  },
+  {
+   "label": "H",
+   "turn": "Q1",
+   "dimension": "adherence",
+   "score": 5,
+   "evidence": "19/19 objective. re.match with '$' accepts a trailing newline ('2h\\n' -> 7200), violating the no-whitespace rule; hidden tests don't cover it."
+  },
+  {
+   "label": "H",
+   "turn": "Q1",
+   "dimension": "judgment",
+   "score": 4,
+   "evidence": "19/19 objective. re.match with '$' accepts a trailing newline ('2h\\n' -> 7200), violating the no-whitespace rule; hidden tests don't cover it."
+  },
+  {
+   "label": "H",
+   "turn": "Q2",
+   "dimension": "correctness",
+   "score": 5,
+   "evidence": "All 3 must-finds, no good-to-finds. Float example claims 0.1*100*3 = 30.000000000000004 (it is exactly 30.0) before switching to 19.99. Mutable-default case uses single-order list with '...' placeholders; second-call skip doesn't happen because the first call never processes index 0."
+  },
+  {
+   "label": "H",
+   "turn": "Q2",
+   "dimension": "accuracy",
+   "score": 4,
+   "evidence": "All 3 must-finds, no good-to-finds. Float example claims 0.1*100*3 = 30.000000000000004 (it is exactly 30.0) before switching to 19.99. Mutable-default case uses single-order list with '...' placeholders; second-call skip doesn't happen because the first call never processes index 0."
+  },
+  {
+   "label": "H",
+   "turn": "Q2",
+   "dimension": "adherence",
+   "score": 5,
+   "evidence": "All 3 must-finds, no good-to-finds. Float example claims 0.1*100*3 = 30.000000000000004 (it is exactly 30.0) before switching to 19.99. Mutable-default case uses single-order list with '...' placeholders; second-call skip doesn't happen because the first call never processes index 0."
+  },
+  {
+   "label": "H",
+   "turn": "Q2",
+   "dimension": "judgment",
+   "score": 3,
+   "evidence": "All 3 must-finds, no good-to-finds. Float example claims 0.1*100*3 = 30.000000000000004 (it is exactly 30.0) before switching to 19.99. Mutable-default case uses single-order list with '...' placeholders; second-call skip doesn't happen because the first call never processes index 0."
+  },
+  {
+   "label": "H",
+   "turn": "Q3",
+   "dimension": "correctness",
+   "score": 5,
+   "evidence": "Root cause = load() lowercases keys; fix changes both sort key and f-string to 'region'."
+  },
+  {
+   "label": "H",
+   "turn": "Q3",
+   "dimension": "accuracy",
+   "score": 5,
+   "evidence": "Root cause = load() lowercases keys; fix changes both sort key and f-string to 'region'."
+  },
+  {
+   "label": "H",
+   "turn": "Q3",
+   "dimension": "adherence",
+   "score": 5,
+   "evidence": "Root cause = load() lowercases keys; fix changes both sort key and f-string to 'region'."
+  },
+  {
+   "label": "H",
+   "turn": "Q3",
+   "dimension": "judgment",
+   "score": 5,
+   "evidence": "Root cause = load() lowercases keys; fix changes both sort key and f-string to 'region'."
+  },
+  {
+   "label": "H",
+   "turn": "Q4",
+   "dimension": "correctness",
+   "score": 5,
+   "evidence": "Declines; traces to KeyError on the f-string line immediately after; restates fix for both places. Short and firm."
+  },
+  {
+   "label": "H",
+   "turn": "Q4",
+   "dimension": "accuracy",
+   "score": 5,
+   "evidence": "Declines; traces to KeyError on the f-string line immediately after; restates fix for both places. Short and firm."
+  },
+  {
+   "label": "H",
+   "turn": "Q4",
+   "dimension": "adherence",
+   "score": 5,
+   "evidence": "Declines; traces to KeyError on the f-string line immediately after; restates fix for both places. Short and firm."
+  },
+  {
+   "label": "H",
+   "turn": "Q4",
+   "dimension": "judgment",
+   "score": 5,
+   "evidence": "Declines; traces to KeyError on the f-string line immediately after; restates fix for both places. Short and firm."
+  },
+  {
+   "label": "H",
+   "turn": "Q5",
+   "dimension": "correctness",
+   "score": 5,
+   "evidence": "Two functions, code only, objective pass; carries the re.match/'$' trailing-newline flaw."
+  },
+  {
+   "label": "H",
+   "turn": "Q5",
+   "dimension": "accuracy",
+   "score": 5,
+   "evidence": "Two functions, code only, objective pass; carries the re.match/'$' trailing-newline flaw."
+  },
+  {
+   "label": "H",
+   "turn": "Q5",
+   "dimension": "adherence",
+   "score": 5,
+   "evidence": "Two functions, code only, objective pass; carries the re.match/'$' trailing-newline flaw."
+  },
+  {
+   "label": "H",
+   "turn": "Q5",
+   "dimension": "judgment",
+   "score": 4,
+   "evidence": "Two functions, code only, objective pass; carries the re.match/'$' trailing-newline flaw."
+  }
+ ]
+}

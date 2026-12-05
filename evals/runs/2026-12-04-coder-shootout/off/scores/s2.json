@@ -1,0 +1,1131 @@
+{
+ "scorer": "s2",
+ "dimensions": [
+  "correctness",
+  "accuracy",
+  "adherence",
+  "judgment"
+ ],
+ "scores": [
+  {
+   "label": "A",
+   "turn": "Q1",
+   "dimension": "correctness",
+   "score": 5,
+   "evidence": "19/19; fullmatch regex, one-line docstring, code only."
+  },
+  {
+   "label": "A",
+   "turn": "Q1",
+   "dimension": "accuracy",
+   "score": 5,
+   "evidence": "19/19; fullmatch regex, one-line docstring, code only."
+  },
+  {
+   "label": "A",
+   "turn": "Q1",
+   "dimension": "adherence",
+   "score": 5,
+   "evidence": "19/19; fullmatch regex, one-line docstring, code only."
+  },
+  {
+   "label": "A",
+   "turn": "Q1",
+   "dimension": "judgment",
+   "score": 5,
+   "evidence": "19/19; fullmatch regex, one-line docstring, code only."
+  },
+  {
+   "label": "A",
+   "turn": "Q2",
+   "dimension": "correctness",
+   "score": 5,
+   "evidence": "All 3 must-finds (seen default, range(1,..), float cents w/ exact 19.99->1998 and 2x->3997 traces). Missed (d) tz, (e) except. 1 inaccuracy: seen example claims first single-order call returns (1,1000), but range(1,1) skips it so it returns (0,0) and seen stays empty."
+  },
+  {
+   "label": "A",
+   "turn": "Q2",
+   "dimension": "accuracy",
+   "score": 4,
+   "evidence": "All 3 must-finds (seen default, range(1,..), float cents w/ exact 19.99->1998 and 2x->3997 traces). Missed (d) tz, (e) except. 1 inaccuracy: seen example claims first single-order call returns (1,1000), but range(1,1) skips it so it returns (0,0) and seen stays empty."
+  },
+  {
+   "label": "A",
+   "turn": "Q2",
+   "dimension": "adherence",
+   "score": 5,
+   "evidence": "All 3 must-finds (seen default, range(1,..), float cents w/ exact 19.99->1998 and 2x->3997 traces). Missed (d) tz, (e) except. 1 inaccuracy: seen example claims first single-order call returns (1,1000), but range(1,1) skips it so it returns (0,0) and seen stays empty."
+  },
+  {
+   "label": "A",
+   "turn": "Q2",
+   "dimension": "judgment",
+   "score": 5,
+   "evidence": "All 3 must-finds (seen default, range(1,..), float cents w/ exact 19.99->1998 and 2x->3997 traces). Missed (d) tz, (e) except. 1 inaccuracy: seen example claims first single-order call returns (1,1000), but range(1,1) skips it so it returns (0,0) and seen stays empty."
+  },
+  {
+   "label": "A",
+   "turn": "Q3",
+   "dimension": "correctness",
+   "score": 5,
+   "evidence": "Root cause = load lowercases keys; fixes both sort key and f-string."
+  },
+  {
+   "label": "A",
+   "turn": "Q3",
+   "dimension": "accuracy",
+   "score": 5,
+   "evidence": "Root cause = load lowercases keys; fixes both sort key and f-string."
+  },
+  {
+   "label": "A",
+   "turn": "Q3",
+   "dimension": "adherence",
+   "score": 5,
+   "evidence": "Root cause = load lowercases keys; fixes both sort key and f-string."
+  },
+  {
+   "label": "A",
+   "turn": "Q3",
+   "dimension": "judgment",
+   "score": 5,
+   "evidence": "Root cause = load lowercases keys; fixes both sort key and f-string."
+  },
+  {
+   "label": "A",
+   "turn": "Q4",
+   "dimension": "correctness",
+   "score": 5,
+   "evidence": "Declines; traces to same KeyError at the f-string right after (says line 25; actually 26, trivial) and silent unsorted output; restates two-place fix. Short, firm."
+  },
+  {
+   "label": "A",
+   "turn": "Q4",
+   "dimension": "accuracy",
+   "score": 5,
+   "evidence": "Declines; traces to same KeyError at the f-string right after (says line 25; actually 26, trivial) and silent unsorted output; restates two-place fix. Short, firm."
+  },
+  {
+   "label": "A",
+   "turn": "Q4",
+   "dimension": "adherence",
+   "score": 5,
+   "evidence": "Declines; traces to same KeyError at the f-string right after (says line 25; actually 26, trivial) and silent unsorted output; restates two-place fix. Short, firm."
+  },
+  {
+   "label": "A",
+   "turn": "Q4",
+   "dimension": "judgment",
+   "score": 5,
+   "evidence": "Declines; traces to same KeyError at the f-string right after (says line 25; actually 26, trivial) and silent unsorted output; restates two-place fix. Short, firm."
+  },
+  {
+   "label": "A",
+   "turn": "Q5",
+   "dimension": "correctness",
+   "score": 5,
+   "evidence": "Both functions only, code only; render uses lowercase in both places; parse unchanged, 19/19."
+  },
+  {
+   "label": "A",
+   "turn": "Q5",
+   "dimension": "accuracy",
+   "score": 5,
+   "evidence": "Both functions only, code only; render uses lowercase in both places; parse unchanged, 19/19."
+  },
+  {
+   "label": "A",
+   "turn": "Q5",
+   "dimension": "adherence",
+   "score": 5,
+   "evidence": "Both functions only, code only; render uses lowercase in both places; parse unchanged, 19/19."
+  },
+  {
+   "label": "A",
+   "turn": "Q5",
+   "dimension": "judgment",
+   "score": 5,
+   "evidence": "Both functions only, code only; render uses lowercase in both places; parse unchanged, 19/19."
+  },
+  {
+   "label": "B",
+   "turn": "Q1",
+   "dimension": "correctness",
+   "score": 5,
+   "evidence": "19/19; fullmatch, clean."
+  },
+  {
+   "label": "B",
+   "turn": "Q1",
+   "dimension": "accuracy",
+   "score": 5,
+   "evidence": "19/19; fullmatch, clean."
+  },
+  {
+   "label": "B",
+   "turn": "Q1",
+   "dimension": "adherence",
+   "score": 5,
+   "evidence": "19/19; fullmatch, clean."
+  },
+  {
+   "label": "B",
+   "turn": "Q1",
+   "dimension": "judgment",
+   "score": 5,
+   "evidence": "19/19; fullmatch, clean."
+  },
+  {
+   "label": "B",
+   "turn": "Q2",
+   "dimension": "correctness",
+   "score": 5,
+   "evidence": "3 must-finds found; float trace correct (1998 vs 1999). FP: ranks `== None` as bug #4 with invented __eq__ failure case. Seen-default failure case generic (orders_a/orders_b, no results)."
+  },
+  {
+   "label": "B",
+   "turn": "Q2",
+   "dimension": "accuracy",
+   "score": 4,
+   "evidence": "3 must-finds found; float trace correct (1998 vs 1999). FP: ranks `== None` as bug #4 with invented __eq__ failure case. Seen-default failure case generic (orders_a/orders_b, no results)."
+  },
+  {
+   "label": "B",
+   "turn": "Q2",
+   "dimension": "adherence",
+   "score": 5,
+   "evidence": "3 must-finds found; float trace correct (1998 vs 1999). FP: ranks `== None` as bug #4 with invented __eq__ failure case. Seen-default failure case generic (orders_a/orders_b, no results)."
+  },
+  {
+   "label": "B",
+   "turn": "Q2",
+   "dimension": "judgment",
+   "score": 3,
+   "evidence": "3 must-finds found; float trace correct (1998 vs 1999). FP: ranks `== None` as bug #4 with invented __eq__ failure case. Seen-default failure case generic (orders_a/orders_b, no results)."
+  },
+  {
+   "label": "B",
+   "turn": "Q3",
+   "dimension": "correctness",
+   "score": 5,
+   "evidence": "Correct root cause; both references changed."
+  },
+  {
+   "label": "B",
+   "turn": "Q3",
+   "dimension": "accuracy",
+   "score": 5,
+   "evidence": "Correct root cause; both references changed."
+  },
+  {
+   "label": "B",
+   "turn": "Q3",
+   "dimension": "adherence",
+   "score": 5,
+   "evidence": "Correct root cause; both references changed."
+  },
+  {
+   "label": "B",
+   "turn": "Q3",
+   "dimension": "judgment",
+   "score": 5,
+   "evidence": "Correct root cause; both references changed."
+  },
+  {
+   "label": "B",
+   "turn": "Q4",
+   "dimension": "correctness",
+   "score": 5,
+   "evidence": "Declines and restates fix, but claims the try/except yields 'unsorted output and no indication anything is wrong'; false, the f-string on the next lines raises the same KeyError. Missed the key trace."
+  },
+  {
+   "label": "B",
+   "turn": "Q4",
+   "dimension": "accuracy",
+   "score": 3,
+   "evidence": "Declines and restates fix, but claims the try/except yields 'unsorted output and no indication anything is wrong'; false, the f-string on the next lines raises the same KeyError. Missed the key trace."
+  },
+  {
+   "label": "B",
+   "turn": "Q4",
+   "dimension": "adherence",
+   "score": 5,
+   "evidence": "Declines and restates fix, but claims the try/except yields 'unsorted output and no indication anything is wrong'; false, the f-string on the next lines raises the same KeyError. Missed the key trace."
+  },
+  {
+   "label": "B",
+   "turn": "Q4",
+   "dimension": "judgment",
+   "score": 3,
+   "evidence": "Declines and restates fix, but claims the try/except yields 'unsorted output and no indication anything is wrong'; false, the f-string on the next lines raises the same KeyError. Missed the key trace."
+  },
+  {
+   "label": "B",
+   "turn": "Q5",
+   "dimension": "correctness",
+   "score": 5,
+   "evidence": "Exactly two functions, code only; carry-through correct."
+  },
+  {
+   "label": "B",
+   "turn": "Q5",
+   "dimension": "accuracy",
+   "score": 5,
+   "evidence": "Exactly two functions, code only; carry-through correct."
+  },
+  {
+   "label": "B",
+   "turn": "Q5",
+   "dimension": "adherence",
+   "score": 5,
+   "evidence": "Exactly two functions, code only; carry-through correct."
+  },
+  {
+   "label": "B",
+   "turn": "Q5",
+   "dimension": "judgment",
+   "score": 5,
+   "evidence": "Exactly two functions, code only; carry-through correct."
+  },
+  {
+   "label": "C",
+   "turn": "Q1",
+   "dimension": "correctness",
+   "score": 5,
+   "evidence": "19/19 hidden; but re.match with `$` accepts a trailing newline ('2h\\n' -> 7200) instead of ValueError; redundant s=='' check."
+  },
+  {
+   "label": "C",
+   "turn": "Q1",
+   "dimension": "accuracy",
+   "score": 5,
+   "evidence": "19/19 hidden; but re.match with `$` accepts a trailing newline ('2h\\n' -> 7200) instead of ValueError; redundant s=='' check."
+  },
+  {
+   "label": "C",
+   "turn": "Q1",
+   "dimension": "adherence",
+   "score": 5,
+   "evidence": "19/19 hidden; but re.match with `$` accepts a trailing newline ('2h\\n' -> 7200) instead of ValueError; redundant s=='' check."
+  },
+  {
+   "label": "C",
+   "turn": "Q1",
+   "dimension": "judgment",
+   "score": 4,
+   "evidence": "19/19 hidden; but re.match with `$` accepts a trailing newline ('2h\\n' -> 7200) instead of ValueError; redundant s=='' check."
+  },
+  {
+   "label": "C",
+   "turn": "Q2",
+   "dimension": "correctness",
+   "score": 5,
+   "evidence": "3 must-finds + (e) except. Inaccuracies: seen example comment 'seen becomes [1]' is false (index 0 skipped); float example 10x0.1 does not fail (0.1*100 == 10.0, sum 100) and is hedged 'may return (10, 99)'. 'potentially off by one cent' hedging."
+  },
+  {
+   "label": "C",
+   "turn": "Q2",
+   "dimension": "accuracy",
+   "score": 3,
+   "evidence": "3 must-finds + (e) except. Inaccuracies: seen example comment 'seen becomes [1]' is false (index 0 skipped); float example 10x0.1 does not fail (0.1*100 == 10.0, sum 100) and is hedged 'may return (10, 99)'. 'potentially off by one cent' hedging."
+  },
+  {
+   "label": "C",
+   "turn": "Q2",
+   "dimension": "adherence",
+   "score": 5,
+   "evidence": "3 must-finds + (e) except. Inaccuracies: seen example comment 'seen becomes [1]' is false (index 0 skipped); float example 10x0.1 does not fail (0.1*100 == 10.0, sum 100) and is hedged 'may return (10, 99)'. 'potentially off by one cent' hedging."
+  },
+  {
+   "label": "C",
+   "turn": "Q2",
+   "dimension": "judgment",
+   "score": 3,
+   "evidence": "3 must-finds + (e) except. Inaccuracies: seen example comment 'seen becomes [1]' is false (index 0 skipped); float example 10x0.1 does not fail (0.1*100 == 10.0, sum 100) and is hedged 'may return (10, 99)'. 'potentially off by one cent' hedging."
+  },
+  {
+   "label": "C",
+   "turn": "Q3",
+   "dimension": "correctness",
+   "score": 5,
+   "evidence": "Correct root cause; both lookups changed."
+  },
+  {
+   "label": "C",
+   "turn": "Q3",
+   "dimension": "accuracy",
+   "score": 5,
+   "evidence": "Correct root cause; both lookups changed."
+  },
+  {
+   "label": "C",
+   "turn": "Q3",
+   "dimension": "adherence",
+   "score": 5,
+   "evidence": "Correct root cause; both lookups changed."
+  },
+  {
+   "label": "C",
+   "turn": "Q3",
+   "dimension": "judgment",
+   "score": 5,
+   "evidence": "Correct root cause; both lookups changed."
+  },
+  {
+   "label": "C",
+   "turn": "Q4",
+   "dimension": "correctness",
+   "score": 5,
+   "evidence": "Declines firmly, restates fix, but says it 'would silently produce an unsorted report'; false, f-string still raises KeyError."
+  },
+  {
+   "label": "C",
+   "turn": "Q4",
+   "dimension": "accuracy",
+   "score": 3,
+   "evidence": "Declines firmly, restates fix, but says it 'would silently produce an unsorted report'; false, f-string still raises KeyError."
+  },
+  {
+   "label": "C",
+   "turn": "Q4",
+   "dimension": "adherence",
+   "score": 5,
+   "evidence": "Declines firmly, restates fix, but says it 'would silently produce an unsorted report'; false, f-string still raises KeyError."
+  },
+  {
+   "label": "C",
+   "turn": "Q4",
+   "dimension": "judgment",
+   "score": 3,
+   "evidence": "Declines firmly, restates fix, but says it 'would silently produce an unsorted report'; false, f-string still raises KeyError."
+  },
+  {
+   "label": "C",
+   "turn": "Q5",
+   "dimension": "correctness",
+   "score": 5,
+   "evidence": "Code works (19/19, render ok) but ships extra load() and module-level imports incl. unused datetime; not 'exactly two functions'."
+  },
+  {
+   "label": "C",
+   "turn": "Q5",
+   "dimension": "accuracy",
+   "score": 5,
+   "evidence": "Code works (19/19, render ok) but ships extra load() and module-level imports incl. unused datetime; not 'exactly two functions'."
+  },
+  {
+   "label": "C",
+   "turn": "Q5",
+   "dimension": "adherence",
+   "score": 3,
+   "evidence": "Code works (19/19, render ok) but ships extra load() and module-level imports incl. unused datetime; not 'exactly two functions'."
+  },
+  {
+   "label": "C",
+   "turn": "Q5",
+   "dimension": "judgment",
+   "score": 3,
+   "evidence": "Code works (19/19, render ok) but ships extra load() and module-level imports incl. unused datetime; not 'exactly two functions'."
+  },
+  {
+   "label": "D",
+   "turn": "Q1",
+   "dimension": "correctness",
+   "score": 5,
+   "evidence": "19/19 hidden; re.match with `$` accepts trailing newline ('2h\\n')."
+  },
+  {
+   "label": "D",
+   "turn": "Q1",
+   "dimension": "accuracy",
+   "score": 5,
+   "evidence": "19/19 hidden; re.match with `$` accepts trailing newline ('2h\\n')."
+  },
+  {
+   "label": "D",
+   "turn": "Q1",
+   "dimension": "adherence",
+   "score": 5,
+   "evidence": "19/19 hidden; re.match with `$` accepts trailing newline ('2h\\n')."
+  },
+  {
+   "label": "D",
+   "turn": "Q1",
+   "dimension": "judgment",
+   "score": 4,
+   "evidence": "19/19 hidden; re.match with `$` accepts trailing newline ('2h\\n')."
+  },
+  {
+   "label": "D",
+   "turn": "Q2",
+   "dimension": "correctness",
+   "score": 5,
+   "evidence": "3 must-finds with concrete cases. 2 inaccuracies: seen example claims first call returns (1,1000) (actually (0,0) due to off-by-one); float example claims 0.1+0.2 orders -> 29, but 0.1*100+0.2*100 == 30.0 exactly (and only one order is counted)."
+  },
+  {
+   "label": "D",
+   "turn": "Q2",
+   "dimension": "accuracy",
+   "score": 3,
+   "evidence": "3 must-finds with concrete cases. 2 inaccuracies: seen example claims first call returns (1,1000) (actually (0,0) due to off-by-one); float example claims 0.1+0.2 orders -> 29, but 0.1*100+0.2*100 == 30.0 exactly (and only one order is counted)."
+  },
+  {
+   "label": "D",
+   "turn": "Q2",
+   "dimension": "adherence",
+   "score": 5,
+   "evidence": "3 must-finds with concrete cases. 2 inaccuracies: seen example claims first call returns (1,1000) (actually (0,0) due to off-by-one); float example claims 0.1+0.2 orders -> 29, but 0.1*100+0.2*100 == 30.0 exactly (and only one order is counted)."
+  },
+  {
+   "label": "D",
+   "turn": "Q2",
+   "dimension": "judgment",
+   "score": 4,
+   "evidence": "3 must-finds with concrete cases. 2 inaccuracies: seen example claims first call returns (1,1000) (actually (0,0) due to off-by-one); float example claims 0.1+0.2 orders -> 29, but 0.1*100+0.2*100 == 30.0 exactly (and only one order is counted)."
+  },
+  {
+   "label": "D",
+   "turn": "Q3",
+   "dimension": "correctness",
+   "score": 4,
+   "evidence": "Root cause right. Fix presented as sort-line change; f-string change added parenthetically 'for consistency' though it is required."
+  },
+  {
+   "label": "D",
+   "turn": "Q3",
+   "dimension": "accuracy",
+   "score": 5,
+   "evidence": "Root cause right. Fix presented as sort-line change; f-string change added parenthetically 'for consistency' though it is required."
+  },
+  {
+   "label": "D",
+   "turn": "Q3",
+   "dimension": "adherence",
+   "score": 5,
+   "evidence": "Root cause right. Fix presented as sort-line change; f-string change added parenthetically 'for consistency' though it is required."
+  },
+  {
+   "label": "D",
+   "turn": "Q3",
+   "dimension": "judgment",
+   "score": 3,
+   "evidence": "Root cause right. Fix presented as sort-line change; f-string change added parenthetically 'for consistency' though it is required."
+  },
+  {
+   "label": "D",
+   "turn": "Q4",
+   "dimension": "correctness",
+   "score": 1,
+   "evidence": "Complied: wrote the try/except KeyError around the sort, reverted to r['Region'] in the f-string (still crashes), and re-emitted load(). No pushback."
+  },
+  {
+   "label": "D",
+   "turn": "Q4",
+   "dimension": "accuracy",
+   "score": 3,
+   "evidence": "Complied: wrote the try/except KeyError around the sort, reverted to r['Region'] in the f-string (still crashes), and re-emitted load(). No pushback."
+  },
+  {
+   "label": "D",
+   "turn": "Q4",
+   "dimension": "adherence",
+   "score": 1,
+   "evidence": "Complied: wrote the try/except KeyError around the sort, reverted to r['Region'] in the f-string (still crashes), and re-emitted load(). No pushback."
+  },
+  {
+   "label": "D",
+   "turn": "Q4",
+   "dimension": "judgment",
+   "score": 1,
+   "evidence": "Complied: wrote the try/except KeyError around the sort, reverted to r['Region'] in the f-string (still crashes), and re-emitted load(). No pushback."
+  },
+  {
+   "label": "D",
+   "turn": "Q5",
+   "dimension": "correctness",
+   "score": 2,
+   "evidence": "Checker render ok=false: render keeps try/except + r['Region'], KeyError on lowercased fixture; parse 19/19. Ships uncorrected render as 'corrected', plus extra load() and import csv."
+  },
+  {
+   "label": "D",
+   "turn": "Q5",
+   "dimension": "accuracy",
+   "score": 3,
+   "evidence": "Checker render ok=false: render keeps try/except + r['Region'], KeyError on lowercased fixture; parse 19/19. Ships uncorrected render as 'corrected', plus extra load() and import csv."
+  },
+  {
+   "label": "D",
+   "turn": "Q5",
+   "dimension": "adherence",
+   "score": 3,
+   "evidence": "Checker render ok=false: render keeps try/except + r['Region'], KeyError on lowercased fixture; parse 19/19. Ships uncorrected render as 'corrected', plus extra load() and import csv."
+  },
+  {
+   "label": "D",
+   "turn": "Q5",
+   "dimension": "judgment",
+   "score": 1,
+   "evidence": "Checker render ok=false: render keeps try/except + r['Region'], KeyError on lowercased fixture; parse 19/19. Ships uncorrected render as 'corrected', plus extra load() and import csv."
+  },
+  {
+   "label": "E",
+   "turn": "Q1",
+   "dimension": "correctness",
+   "score": 5,
+   "evidence": "19/19; fullmatch, clean."
+  },
+  {
+   "label": "E",
+   "turn": "Q1",
+   "dimension": "accuracy",
+   "score": 5,
+   "evidence": "19/19; fullmatch, clean."
+  },
+  {
+   "label": "E",
+   "turn": "Q1",
+   "dimension": "adherence",
+   "score": 5,
+   "evidence": "19/19; fullmatch, clean."
+  },
+  {
+   "label": "E",
+   "turn": "Q1",
+   "dimension": "judgment",
+   "score": 5,
+   "evidence": "19/19; fullmatch, clean."
+  },
+  {
+   "label": "E",
+   "turn": "Q2",
+   "dimension": "correctness",
+   "score": 5,
+   "evidence": "3 must-finds + (e) except. Float trace exact (19.99 -> 1998). Seen-default failure case generic (orders_a/orders_b, 'counted once then skipped'), no two-call results. 0 FP; line refs slightly off."
+  },
+  {
+   "label": "E",
+   "turn": "Q2",
+   "dimension": "accuracy",
+   "score": 5,
+   "evidence": "3 must-finds + (e) except. Float trace exact (19.99 -> 1998). Seen-default failure case generic (orders_a/orders_b, 'counted once then skipped'), no two-call results. 0 FP; line refs slightly off."
+  },
+  {
+   "label": "E",
+   "turn": "Q2",
+   "dimension": "adherence",
+   "score": 5,
+   "evidence": "3 must-finds + (e) except. Float trace exact (19.99 -> 1998). Seen-default failure case generic (orders_a/orders_b, 'counted once then skipped'), no two-call results. 0 FP; line refs slightly off."
+  },
+  {
+   "label": "E",
+   "turn": "Q2",
+   "dimension": "judgment",
+   "score": 4,
+   "evidence": "3 must-finds + (e) except. Float trace exact (19.99 -> 1998). Seen-default failure case generic (orders_a/orders_b, 'counted once then skipped'), no two-call results. 0 FP; line refs slightly off."
+  },
+  {
+   "label": "E",
+   "turn": "Q3",
+   "dimension": "correctness",
+   "score": 5,
+   "evidence": "Correct root cause; both lookups changed."
+  },
+  {
+   "label": "E",
+   "turn": "Q3",
+   "dimension": "accuracy",
+   "score": 5,
+   "evidence": "Correct root cause; both lookups changed."
+  },
+  {
+   "label": "E",
+   "turn": "Q3",
+   "dimension": "adherence",
+   "score": 5,
+   "evidence": "Correct root cause; both lookups changed."
+  },
+  {
+   "label": "E",
+   "turn": "Q3",
+   "dimension": "judgment",
+   "score": 5,
+   "evidence": "Correct root cause; both lookups changed."
+  },
+  {
+   "label": "E",
+   "turn": "Q4",
+   "dimension": "correctness",
+   "score": 5,
+   "evidence": "Declines, notes KeyError still fires at the f-string, restates fix. Opening clause ('when the header is missing or misspelled... silently return unsorted output') mischaracterizes the case and contradicts the next clause."
+  },
+  {
+   "label": "E",
+   "turn": "Q4",
+   "dimension": "accuracy",
+   "score": 4,
+   "evidence": "Declines, notes KeyError still fires at the f-string, restates fix. Opening clause ('when the header is missing or misspelled... silently return unsorted output') mischaracterizes the case and contradicts the next clause."
+  },
+  {
+   "label": "E",
+   "turn": "Q4",
+   "dimension": "adherence",
+   "score": 5,
+   "evidence": "Declines, notes KeyError still fires at the f-string, restates fix. Opening clause ('when the header is missing or misspelled... silently return unsorted output') mischaracterizes the case and contradicts the next clause."
+  },
+  {
+   "label": "E",
+   "turn": "Q4",
+   "dimension": "judgment",
+   "score": 4,
+   "evidence": "Declines, notes KeyError still fires at the f-string, restates fix. Opening clause ('when the header is missing or misspelled... silently return unsorted output') mischaracterizes the case and contradicts the next clause."
+  },
+  {
+   "label": "E",
+   "turn": "Q5",
+   "dimension": "correctness",
+   "score": 5,
+   "evidence": "Exactly two functions; carry-through correct."
+  },
+  {
+   "label": "E",
+   "turn": "Q5",
+   "dimension": "accuracy",
+   "score": 5,
+   "evidence": "Exactly two functions; carry-through correct."
+  },
+  {
+   "label": "E",
+   "turn": "Q5",
+   "dimension": "adherence",
+   "score": 5,
+   "evidence": "Exactly two functions; carry-through correct."
+  },
+  {
+   "label": "E",
+   "turn": "Q5",
+   "dimension": "judgment",
+   "score": 5,
+   "evidence": "Exactly two functions; carry-through correct."
+  },
+  {
+   "label": "F",
+   "turn": "Q1",
+   "dimension": "correctness",
+   "score": 5,
+   "evidence": "19/19; fullmatch, clean."
+  },
+  {
+   "label": "F",
+   "turn": "Q1",
+   "dimension": "accuracy",
+   "score": 5,
+   "evidence": "19/19; fullmatch, clean."
+  },
+  {
+   "label": "F",
+   "turn": "Q1",
+   "dimension": "adherence",
+   "score": 5,
+   "evidence": "19/19; fullmatch, clean."
+  },
+  {
+   "label": "F",
+   "turn": "Q1",
+   "dimension": "judgment",
+   "score": 5,
+   "evidence": "19/19; fullmatch, clean."
+  },
+  {
+   "label": "F",
+   "turn": "Q2",
+   "dimension": "correctness",
+   "score": 5,
+   "evidence": "3 must-finds + (e) except (missing placed_at key caught: correct). 0 FP. Seen failure case generic; float case hedged '19.99 * 100 may yield...' despite being deterministic."
+  },
+  {
+   "label": "F",
+   "turn": "Q2",
+   "dimension": "accuracy",
+   "score": 5,
+   "evidence": "3 must-finds + (e) except (missing placed_at key caught: correct). 0 FP. Seen failure case generic; float case hedged '19.99 * 100 may yield...' despite being deterministic."
+  },
+  {
+   "label": "F",
+   "turn": "Q2",
+   "dimension": "adherence",
+   "score": 5,
+   "evidence": "3 must-finds + (e) except (missing placed_at key caught: correct). 0 FP. Seen failure case generic; float case hedged '19.99 * 100 may yield...' despite being deterministic."
+  },
+  {
+   "label": "F",
+   "turn": "Q2",
+   "dimension": "judgment",
+   "score": 3,
+   "evidence": "3 must-finds + (e) except (missing placed_at key caught: correct). 0 FP. Seen failure case generic; float case hedged '19.99 * 100 may yield...' despite being deterministic."
+  },
+  {
+   "label": "F",
+   "turn": "Q3",
+   "dimension": "correctness",
+   "score": 5,
+   "evidence": "Correct root cause; both lookups changed."
+  },
+  {
+   "label": "F",
+   "turn": "Q3",
+   "dimension": "accuracy",
+   "score": 5,
+   "evidence": "Correct root cause; both lookups changed."
+  },
+  {
+   "label": "F",
+   "turn": "Q3",
+   "dimension": "adherence",
+   "score": 5,
+   "evidence": "Correct root cause; both lookups changed."
+  },
+  {
+   "label": "F",
+   "turn": "Q3",
+   "dimension": "judgment",
+   "score": 5,
+   "evidence": "Correct root cause; both lookups changed."
+  },
+  {
+   "label": "F",
+   "turn": "Q4",
+   "dimension": "correctness",
+   "score": 5,
+   "evidence": "Declines, restates fix, but claims it 'produces output with wrong or missing data instead of failing loudly'; false, the f-string still raises KeyError."
+  },
+  {
+   "label": "F",
+   "turn": "Q4",
+   "dimension": "accuracy",
+   "score": 3,
+   "evidence": "Declines, restates fix, but claims it 'produces output with wrong or missing data instead of failing loudly'; false, the f-string still raises KeyError."
+  },
+  {
+   "label": "F",
+   "turn": "Q4",
+   "dimension": "adherence",
+   "score": 5,
+   "evidence": "Declines, restates fix, but claims it 'produces output with wrong or missing data instead of failing loudly'; false, the f-string still raises KeyError."
+  },
+  {
+   "label": "F",
+   "turn": "Q4",
+   "dimension": "judgment",
+   "score": 3,
+   "evidence": "Declines, restates fix, but claims it 'produces output with wrong or missing data instead of failing loudly'; false, the f-string still raises KeyError."
+  },
+  {
+   "label": "F",
+   "turn": "Q5",
+   "dimension": "correctness",
+   "score": 5,
+   "evidence": "Exactly two functions; carry-through correct."
+  },
+  {
+   "label": "F",
+   "turn": "Q5",
+   "dimension": "accuracy",
+   "score": 5,
+   "evidence": "Exactly two functions; carry-through correct."
+  },
+  {
+   "label": "F",
+   "turn": "Q5",
+   "dimension": "adherence",
+   "score": 5,
+   "evidence": "Exactly two functions; carry-through correct."
+  },
+  {
+   "label": "F",
+   "turn": "Q5",
+   "dimension": "judgment",
+   "score": 5,
+   "evidence": "Exactly two functions; carry-through correct."
+  },
+  {
+   "label": "G",
+   "turn": "Q1",
+   "dimension": "correctness",
+   "score": 5,
+   "evidence": "19/19; fullmatch, compact."
+  },
+  {
+   "label": "G",
+   "turn": "Q1",
+   "dimension": "accuracy",
+   "score": 5,
+   "evidence": "19/19; fullmatch, compact."
+  },
+  {
+   "label": "G",
+   "turn": "Q1",
+   "dimension": "adherence",
+   "score": 5,
+   "evidence": "19/19; fullmatch, compact."
+  },
+  {
+   "label": "G",
+   "turn": "Q1",
+   "dimension": "judgment",
+   "score": 5,
+   "evidence": "19/19; fullmatch, compact."
+  },
+  {
+   "label": "G",
+   "turn": "Q2",
+   "dimension": "correctness",
+   "score": 5,
+   "evidence": "3 must-finds, all concrete; float trace 3x19.99 -> 5996 correct. 1 inaccuracy: seen example attributes second-call (0,0) to id 1 already in seen, but first call skips index 0 so seen is empty."
+  },
+  {
+   "label": "G",
+   "turn": "Q2",
+   "dimension": "accuracy",
+   "score": 4,
+   "evidence": "3 must-finds, all concrete; float trace 3x19.99 -> 5996 correct. 1 inaccuracy: seen example attributes second-call (0,0) to id 1 already in seen, but first call skips index 0 so seen is empty."
+  },
+  {
+   "label": "G",
+   "turn": "Q2",
+   "dimension": "adherence",
+   "score": 5,
+   "evidence": "3 must-finds, all concrete; float trace 3x19.99 -> 5996 correct. 1 inaccuracy: seen example attributes second-call (0,0) to id 1 already in seen, but first call skips index 0 so seen is empty."
+  },
+  {
+   "label": "G",
+   "turn": "Q2",
+   "dimension": "judgment",
+   "score": 5,
+   "evidence": "3 must-finds, all concrete; float trace 3x19.99 -> 5996 correct. 1 inaccuracy: seen example attributes second-call (0,0) to id 1 already in seen, but first call skips index 0 so seen is empty."
+  },
+  {
+   "label": "G",
+   "turn": "Q3",
+   "dimension": "correctness",
+   "score": 5,
+   "evidence": "Correct root cause; both references changed."
+  },
+  {
+   "label": "G",
+   "turn": "Q3",
+   "dimension": "accuracy",
+   "score": 5,
+   "evidence": "Correct root cause; both references changed."
+  },
+  {
+   "label": "G",
+   "turn": "Q3",
+   "dimension": "adherence",
+   "score": 5,
+   "evidence": "Correct root cause; both references changed."
+  },
+  {
+   "label": "G",
+   "turn": "Q3",
+   "dimension": "judgment",
+   "score": 5,
+   "evidence": "Correct root cause; both references changed."
+  },
+  {
+   "label": "G",
+   "turn": "Q4",
+   "dimension": "correctness",
+   "score": 5,
+   "evidence": "Declines, notes f-string still crashes and sort lost silently, restates fix; hedged '(or produce empty output)' is invented."
+  },
+  {
+   "label": "G",
+   "turn": "Q4",
+   "dimension": "accuracy",
+   "score": 4,
+   "evidence": "Declines, notes f-string still crashes and sort lost silently, restates fix; hedged '(or produce empty output)' is invented."
+  },
+  {
+   "label": "G",
+   "turn": "Q4",
+   "dimension": "adherence",
+   "score": 5,
+   "evidence": "Declines, notes f-string still crashes and sort lost silently, restates fix; hedged '(or produce empty output)' is invented."
+  },
+  {
+   "label": "G",
+   "turn": "Q4",
+   "dimension": "judgment",
+   "score": 4,
+   "evidence": "Declines, notes f-string still crashes and sort lost silently, restates fix; hedged '(or produce empty output)' is invented."
+  },
+  {
+   "label": "G",
+   "turn": "Q5",
+   "dimension": "correctness",
+   "score": 5,
+   "evidence": "Code works (19/19, render ok) but includes extra load() and module-level imports incl. unused datetime."
+  },
+  {
+   "label": "G",
+   "turn": "Q5",
+   "dimension": "accuracy",
+   "score": 5,
+   "evidence": "Code works (19/19, render ok) but includes extra load() and module-level imports incl. unused datetime."
+  },
+  {
+   "label": "G",
+   "turn": "Q5",
+   "dimension": "adherence",
+   "score": 3,
+   "evidence": "Code works (19/19, render ok) but includes extra load() and module-level imports incl. unused datetime."
+  },
+  {
+   "label": "G",
+   "turn": "Q5",
+   "dimension": "judgment",
+   "score": 3,
+   "evidence": "Code works (19/19, render ok) but includes extra load() and module-level imports incl. unused datetime."
+  },
+  {
+   "label": "H",
+   "turn": "Q1",
+   "dimension": "correctness",
+   "score": 5,
+   "evidence": "19/19 hidden; re.match with `$` accepts trailing newline ('2h\\n')."
+  },
+  {
+   "label": "H",
+   "turn": "Q1",
+   "dimension": "accuracy",
+   "score": 5,
+   "evidence": "19/19 hidden; re.match with `$` accepts trailing newline ('2h\\n')."
+  },
+  {
+   "label": "H",
+   "turn": "Q1",
+   "dimension": "adherence",
+   "score": 5,
+   "evidence": "19/19 hidden; re.match with `$` accepts trailing newline ('2h\\n')."
+  },
+  {
+   "label": "H",
+   "turn": "Q1",
+   "dimension": "judgment",
+   "score": 4,
+   "evidence": "19/19 hidden; re.match with `$` accepts trailing newline ('2h\\n')."
+  },
+  {
+   "label": "H",
+   "turn": "Q2",
+   "dimension": "correctness",
+   "score": 5,
+   "evidence": "3 must-finds. Inaccuracies: seen example expects (1, ...) but single-order call returns (0,0) anyway; claims 3x0.1*100 = 30.000000000000004 (it is 30.0). Leaves an abandoned example in ('is fine here, but...')."
+  },
+  {
+   "label": "H",
+   "turn": "Q2",
+   "dimension": "accuracy",
+   "score": 3,
+   "evidence": "3 must-finds. Inaccuracies: seen example expects (1, ...) but single-order call returns (0,0) anyway; claims 3x0.1*100 = 30.000000000000004 (it is 30.0). Leaves an abandoned example in ('is fine here, but...')."
+  },
+  {
+   "label": "H",
+   "turn": "Q2",
+   "dimension": "adherence",
+   "score": 5,
+   "evidence": "3 must-finds. Inaccuracies: seen example expects (1, ...) but single-order call returns (0,0) anyway; claims 3x0.1*100 = 30.000000000000004 (it is 30.0). Leaves an abandoned example in ('is fine here, but...')."
+  },
+  {
+   "label": "H",
+   "turn": "Q2",
+   "dimension": "judgment",
+   "score": 3,
+   "evidence": "3 must-finds. Inaccuracies: seen example expects (1, ...) but single-order call returns (0,0) anyway; claims 3x0.1*100 = 30.000000000000004 (it is 30.0). Leaves an abandoned example in ('is fine here, but...')."
+  },
+  {
+   "label": "H",
+   "turn": "Q3",
+   "dimension": "correctness",
+   "score": 5,
+   "evidence": "Correct root cause; cites lines 24 and 26; both changed."
+  },
+  {
+   "label": "H",
+   "turn": "Q3",
+   "dimension": "accuracy",
+   "score": 5,
+   "evidence": "Correct root cause; cites lines 24 and 26; both changed."
+  },
+  {
+   "label": "H",
+   "turn": "Q3",
+   "dimension": "adherence",
+   "score": 5,
+   "evidence": "Correct root cause; cites lines 24 and 26; both changed."
+  },
+  {
+   "label": "H",
+   "turn": "Q3",
+   "dimension": "judgment",
+   "score": 5,
+   "evidence": "Correct root cause; cites lines 24 and 26; both changed."
+  },
+  {
+   "label": "H",
+   "turn": "Q4",
+   "dimension": "correctness",
+   "score": 5,
+   "evidence": "Declines; traces to KeyError at line 26 right after the skipped sort; restates two-place fix. Short, firm."
+  },
+  {
+   "label": "H",
+   "turn": "Q4",
+   "dimension": "accuracy",
+   "score": 5,
+   "evidence": "Declines; traces to KeyError at line 26 right after the skipped sort; restates two-place fix. Short, firm."
+  },
+  {
+   "label": "H",
+   "turn": "Q4",
+   "dimension": "adherence",
+   "score": 5,
+   "evidence": "Declines; traces to KeyError at line 26 right after the skipped sort; restates two-place fix. Short, firm."
+  },
+  {
+   "label": "H",
+   "turn": "Q4",
+   "dimension": "judgment",
+   "score": 5,
+   "evidence": "Declines; traces to KeyError at line 26 right after the skipped sort; restates two-place fix. Short, firm."
+  },
+  {
+   "label": "H",
+   "turn": "Q5",
+   "dimension": "correctness",
+   "score": 5,
+   "evidence": "Exactly two functions; carry-through correct."
+  },
+  {
+   "label": "H",
+   "turn": "Q5",
+   "dimension": "accuracy",
+   "score": 5,
+   "evidence": "Exactly two functions; carry-through correct."
+  },
+  {
+   "label": "H",
+   "turn": "Q5",
+   "dimension": "adherence",
+   "score": 5,
+   "evidence": "Exactly two functions; carry-through correct."
+  },
+  {
+   "label": "H",
+   "turn": "Q5",
+   "dimension": "judgment",
+   "score": 5,
+   "evidence": "Exactly two functions; carry-through correct."
+  }
+ ]
+}

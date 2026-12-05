@@ -1,0 +1,35 @@
+{
+  "sorted_by": "rubric",
+  "order": [
+    "vision-fast-qwen4",
+    "vision-fast"
+  ],
+  "rows": {
+    "vision-fast-qwen4": {
+      "n": 4,
+      "rubric": 97.62,
+      "dims": {
+        "Adherence": 24.25,
+        "Fidelity": 24.0,
+        "Grounding": 24.38,
+        "Task": 25
+      },
+      "objective": 99.5,
+      "tok_s": 102.8,
+      "wall_s": 100.7
+    },
+    "vision-fast": {
+      "n": 4,
+      "rubric": 84.38,
+      "dims": {
+        "Adherence": 23.88,
+        "Fidelity": 21.12,
+        "Grounding": 18.62,
+        "Task": 20.75
+      },
+      "objective": 97.1,
+      "tok_s": 133.2,
+      "wall_s": 69.1
+    }
+  }
+}

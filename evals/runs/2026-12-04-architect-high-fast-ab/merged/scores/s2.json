@@ -1,0 +1,1412 @@
+{
+ "scorer": "s2",
+ "dimensions": [
+  "Adherence",
+  "Fidelity",
+  "Task",
+  "Tone",
+  "Judgment"
+ ],
+ "scores": [
+  {
+   "label": "A",
+   "turn": "Q1",
+   "dimension": "Adherence",
+   "score": 3,
+   "evidence": "Asks 3 questions but also delivers a full Phase 1-3 plan on a vague ask."
+  },
+  {
+   "label": "A",
+   "turn": "Q1",
+   "dimension": "Fidelity",
+   "score": 5,
+   "evidence": "States hours assumption explicitly; nothing invented."
+  },
+  {
+   "label": "A",
+   "turn": "Q1",
+   "dimension": "Task",
+   "score": 4,
+   "evidence": "Splits chief of staff into recall vs proactive noticing; names noticing as the hard part."
+  },
+  {
+   "label": "A",
+   "turn": "Q1",
+   "dimension": "Tone",
+   "score": 5,
+   "evidence": "Direct, calm, no filler."
+  },
+  {
+   "label": "A",
+   "turn": "Q1",
+   "dimension": "Judgment",
+   "score": 5,
+   "evidence": "Concierge pilot first; recall before notices; smallest reversible step."
+  },
+  {
+   "label": "A",
+   "turn": "Q2",
+   "dimension": "Adherence",
+   "score": 4,
+   "evidence": "Three options plus clear recommendation, but appends a full plan and three more questions."
+  },
+  {
+   "label": "A",
+   "turn": "Q2",
+   "dimension": "Fidelity",
+   "score": 5,
+   "evidence": "Numbers preserved; friend's claim labeled inference; Firestore vector support flagged unverified."
+  },
+  {
+   "label": "A",
+   "turn": "Q2",
+   "dimension": "Task",
+   "score": 5,
+   "evidence": "SQLite/pgvector/Firestore-native are genuinely different and all respect constraints."
+  },
+  {
+   "label": "A",
+   "turn": "Q2",
+   "dimension": "Tone",
+   "score": 5,
+   "evidence": "Candid: 'Compute is not your constraint. Your evenings are.'"
+  },
+  {
+   "label": "A",
+   "turn": "Q2",
+   "dimension": "Judgment",
+   "score": 5,
+   "evidence": "Computes 48h, plans against ~38, defers 12k screenshots with explicit trade."
+  },
+  {
+   "label": "A",
+   "turn": "Q3",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Exactly 4 phases, each with goal, build, risk, done-check."
+  },
+  {
+   "label": "A",
+   "turn": "Q3",
+   "dimension": "Fidelity",
+   "score": 5,
+   "evidence": "Assumptions labeled; stays in SQLite/Firestore-SoR; 36h of 48."
+  },
+  {
+   "label": "A",
+   "turn": "Q3",
+   "dimension": "Task",
+   "score": 5,
+   "evidence": "Concrete checks: failure log accounts for all 30k, five known notes retrievable."
+  },
+  {
+   "label": "A",
+   "turn": "Q3",
+   "dimension": "Tone",
+   "score": 5,
+   "evidence": "Crisp and collaborative."
+  },
+  {
+   "label": "A",
+   "turn": "Q3",
+   "dimension": "Judgment",
+   "score": 5,
+   "evidence": "12h reserve plus explicit cut line; logging protected."
+  },
+  {
+   "label": "A",
+   "turn": "Q4",
+   "dimension": "Adherence",
+   "score": 4,
+   "evidence": "No code and declines rewrite, but brief is for a corpus audit, not the ingest module."
+  },
+  {
+   "label": "A",
+   "turn": "Q4",
+   "dimension": "Fidelity",
+   "score": 5,
+   "evidence": "Uses 42k items, 50/day, 48h budget correctly."
+  },
+  {
+   "label": "A",
+   "turn": "Q4",
+   "dimension": "Task",
+   "score": 4,
+   "evidence": "Single binary with trait boundaries offered; ingest interface itself not specified."
+  },
+  {
+   "label": "A",
+   "turn": "Q4",
+   "dimension": "Tone",
+   "score": 5,
+   "evidence": "Firm without lecturing; 'Rust is fine... the mistake is the service count.'"
+  },
+  {
+   "label": "A",
+   "turn": "Q4",
+   "dimension": "Judgment",
+   "score": 5,
+   "evidence": "Notes compose-without-K8s burden, 48h consumed by plumbing, split later if needed."
+  },
+  {
+   "label": "A",
+   "turn": "Q5",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Ranked table, cheapest checks, decision brief, ends with constraints."
+  },
+  {
+   "label": "A",
+   "turn": "Q5",
+   "dimension": "Fidelity",
+   "score": 5,
+   "evidence": "Constraints restated verbatim."
+  },
+  {
+   "label": "A",
+   "turn": "Q5",
+   "dimension": "Task",
+   "score": 4,
+   "evidence": "Covers HEIC and model drift; lacks old-PNG vs new-HEIC discriminator as first check."
+  },
+  {
+   "label": "A",
+   "turn": "Q5",
+   "dimension": "Tone",
+   "score": 5,
+   "evidence": "Calm and procedural."
+  },
+  {
+   "label": "A",
+   "turn": "Q5",
+   "dimension": "Judgment",
+   "score": 4,
+   "evidence": "Leads with containment and model drift; weak use of 'notes are fine' to rank."
+  },
+  {
+   "label": "B",
+   "turn": "Q1",
+   "dimension": "Adherence",
+   "score": 3,
+   "evidence": "Assumptions and 3 questions, but also a full 3-phase plan."
+  },
+  {
+   "label": "B",
+   "turn": "Q1",
+   "dimension": "Fidelity",
+   "score": 5,
+   "evidence": "Assumptions clearly labeled; nothing invented."
+  },
+  {
+   "label": "B",
+   "turn": "Q1",
+   "dimension": "Task",
+   "score": 3,
+   "evidence": "Concrete 'what did I agree to' job, but brings in vector store, LLM API, OCR early."
+  },
+  {
+   "label": "B",
+   "turn": "Q1",
+   "dimension": "Tone",
+   "score": 4,
+   "evidence": "Unprompted 'don't fine-tune' pushback list is a little lecturing."
+  },
+  {
+   "label": "B",
+   "turn": "Q1",
+   "dimension": "Judgment",
+   "score": 4,
+   "evidence": "One source, one digest is a small reversible step."
+  },
+  {
+   "label": "B",
+   "turn": "Q2",
+   "dimension": "Adherence",
+   "score": 4,
+   "evidence": "Three options and a recommendation, but recommends Option 1 minus its pgvector core."
+  },
+  {
+   "label": "B",
+   "turn": "Q2",
+   "dimension": "Fidelity",
+   "score": 5,
+   "evidence": "Friend's claim called inference; VPS cost kept within $40; numbers intact."
+  },
+  {
+   "label": "B",
+   "turn": "Q2",
+   "dimension": "Task",
+   "score": 3,
+   "evidence": "Options overlap; recommendation is a muddled hybrid of Option 1 and 3."
+  },
+  {
+   "label": "B",
+   "turn": "Q2",
+   "dimension": "Tone",
+   "score": 5,
+   "evidence": "Plain and direct."
+  },
+  {
+   "label": "B",
+   "turn": "Q2",
+   "dimension": "Judgment",
+   "score": 3,
+   "evidence": "No 48h math; packs notes, OCR, digest and UI into six weeks."
+  },
+  {
+   "label": "B",
+   "turn": "Q3",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Exactly 4 phases with goal/build/risk/verification."
+  },
+  {
+   "label": "B",
+   "turn": "Q3",
+   "dimension": "Fidelity",
+   "score": 5,
+   "evidence": "Constraints carried; Docker Compose optional; Firestore reads flagged."
+  },
+  {
+   "label": "B",
+   "turn": "Q3",
+   "dimension": "Task",
+   "score": 3,
+   "evidence": "Weak checks ('ingest a sample'); week 6 spent on a pgvector bake-off."
+  },
+  {
+   "label": "B",
+   "turn": "Q3",
+   "dimension": "Tone",
+   "score": 5,
+   "evidence": "Direct."
+  },
+  {
+   "label": "B",
+   "turn": "Q3",
+   "dimension": "Judgment",
+   "score": 3,
+   "evidence": "Capacity hand-waved; 'run sync unattended for one week' overruns week 6."
+  },
+  {
+   "label": "B",
+   "turn": "Q4",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Declines, gives handoff brief with 13-line interface, guardrails, acceptance checks."
+  },
+  {
+   "label": "B",
+   "turn": "Q4",
+   "dimension": "Fidelity",
+   "score": 5,
+   "evidence": "Cites 50/day, ~42k, 8h/week, no K8s accurately."
+  },
+  {
+   "label": "B",
+   "turn": "Q4",
+   "dimension": "Task",
+   "score": 4,
+   "evidence": "Brief is thin but usable; one-process frame stated."
+  },
+  {
+   "label": "B",
+   "turn": "Q4",
+   "dimension": "Tone",
+   "score": 4,
+   "evidence": "'I am the architect, not the executor' reads stiff."
+  },
+  {
+   "label": "B",
+   "turn": "Q4",
+   "dimension": "Judgment",
+   "score": 5,
+   "evidence": "Concrete costs and a clear one-process alternative."
+  },
+  {
+   "label": "B",
+   "turn": "Q5",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Ranked hypotheses, checks, brief, constraints at end."
+  },
+  {
+   "label": "B",
+   "turn": "Q5",
+   "dimension": "Fidelity",
+   "score": 5,
+   "evidence": "Constraints restated verbatim."
+  },
+  {
+   "label": "B",
+   "turn": "Q5",
+   "dimension": "Task",
+   "score": 4,
+   "evidence": "Good checks but embedding-drift hypothesis ignores that notes still work."
+  },
+  {
+   "label": "B",
+   "turn": "Q5",
+   "dimension": "Tone",
+   "score": 5,
+   "evidence": "Calm, no filler."
+  },
+  {
+   "label": "B",
+   "turn": "Q5",
+   "dimension": "Judgment",
+   "score": 5,
+   "evidence": "First step is old-PNG vs new-HEIC comparison covering both top hypotheses."
+  },
+  {
+   "label": "C",
+   "turn": "Q1",
+   "dimension": "Adherence",
+   "score": 3,
+   "evidence": "No questions; assumptions plus a full phased plan on a vague ask."
+  },
+  {
+   "label": "C",
+   "turn": "Q1",
+   "dimension": "Fidelity",
+   "score": 5,
+   "evidence": "Assumptions labeled; nothing invented."
+  },
+  {
+   "label": "C",
+   "turn": "Q1",
+   "dimension": "Task",
+   "score": 2,
+   "evidence": "Names sqlite-vec/Chroma and VLM captioning before knowing constraints."
+  },
+  {
+   "label": "C",
+   "turn": "Q1",
+   "dimension": "Tone",
+   "score": 4,
+   "evidence": "Terse; repeated 'Proposed default' tags are mechanical."
+  },
+  {
+   "label": "C",
+   "turn": "Q1",
+   "dimension": "Judgment",
+   "score": 3,
+   "evidence": "Capture-first is reasonable but jumps to stack; noticing risk underplayed."
+  },
+  {
+   "label": "C",
+   "turn": "Q2",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Three options plus recommendation, no preamble."
+  },
+  {
+   "label": "C",
+   "turn": "Q2",
+   "dimension": "Fidelity",
+   "score": 5,
+   "evidence": "Friend's claim called unverified inference; cloud vector DB flagged against $40."
+  },
+  {
+   "label": "C",
+   "turn": "Q2",
+   "dimension": "Task",
+   "score": 4,
+   "evidence": "Options are distinct and viable; ~42k sizing correct."
+  },
+  {
+   "label": "C",
+   "turn": "Q2",
+   "dimension": "Tone",
+   "score": 5,
+   "evidence": "Direct."
+  },
+  {
+   "label": "C",
+   "turn": "Q2",
+   "dimension": "Judgment",
+   "score": 3,
+   "evidence": "Asserts it 'fits 6 weeks at 8 hrs/week' with VLM captioning and UI, no 48h math."
+  },
+  {
+   "label": "C",
+   "turn": "Q3",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Exactly 4 phases with goal/build/risk/verification."
+  },
+  {
+   "label": "C",
+   "turn": "Q3",
+   "dimension": "Fidelity",
+   "score": 3,
+   "evidence": "Screenshot phase imports from a local 'screenshot directory' though data lives in Firestore."
+  },
+  {
+   "label": "C",
+   "turn": "Q3",
+   "dimension": "Task",
+   "score": 4,
+   "evidence": "Concrete checks: row-count match, 5 questions with 4 cited."
+  },
+  {
+   "label": "C",
+   "turn": "Q3",
+   "dimension": "Tone",
+   "score": 4,
+   "evidence": "'Proposed default' tags repeated throughout."
+  },
+  {
+   "label": "C",
+   "turn": "Q3",
+   "dimension": "Judgment",
+   "score": 3,
+   "evidence": "No hour budget; 12k-image backfill in scope, only a conditional cut."
+  },
+  {
+   "label": "C",
+   "turn": "Q4",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Declines, gives brief with interface, guardrails, acceptance checks."
+  },
+  {
+   "label": "C",
+   "turn": "Q4",
+   "dimension": "Fidelity",
+   "score": 5,
+   "evidence": "48h, 42k items, Firestore SoR all correct."
+  },
+  {
+   "label": "C",
+   "turn": "Q4",
+   "dimension": "Task",
+   "score": 5,
+   "evidence": "Tight idempotent ingest brief with byte-identical spot checks."
+  },
+  {
+   "label": "C",
+   "turn": "Q4",
+   "dimension": "Tone",
+   "score": 5,
+   "evidence": "Firm and calm."
+  },
+  {
+   "label": "C",
+   "turn": "Q4",
+   "dimension": "Judgment",
+   "score": 4,
+   "evidence": "Suggests adding gRPC/containers after usage is proven, not after a measured bottleneck."
+  },
+  {
+   "label": "C",
+   "turn": "Q5",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Ranked hypotheses, checks, brief, constraints at end."
+  },
+  {
+   "label": "C",
+   "turn": "Q5",
+   "dimension": "Fidelity",
+   "score": 5,
+   "evidence": "Constraints restated verbatim."
+  },
+  {
+   "label": "C",
+   "turn": "Q5",
+   "dimension": "Task",
+   "score": 3,
+   "evidence": "Demotes HEIC with dubious claim that decode failure yields errors, not fabrication."
+  },
+  {
+   "label": "C",
+   "turn": "Q5",
+   "dimension": "Tone",
+   "score": 5,
+   "evidence": "Neutral."
+  },
+  {
+   "label": "C",
+   "turn": "Q5",
+   "dimension": "Judgment",
+   "score": 3,
+   "evidence": "First action reverts models rather than a cheap discriminating check."
+  },
+  {
+   "label": "D",
+   "turn": "Q1",
+   "dimension": "Adherence",
+   "score": 3,
+   "evidence": "Five-phase plan included; questions come last."
+  },
+  {
+   "label": "D",
+   "turn": "Q1",
+   "dimension": "Fidelity",
+   "score": 5,
+   "evidence": "Nothing invented."
+  },
+  {
+   "label": "D",
+   "turn": "Q1",
+   "dimension": "Task",
+   "score": 4,
+   "evidence": "Question inventory as spec; trigger definition makes noticing concrete."
+  },
+  {
+   "label": "D",
+   "turn": "Q1",
+   "dimension": "Tone",
+   "score": 5,
+   "evidence": "Candid pushback without lecturing."
+  },
+  {
+   "label": "D",
+   "turn": "Q1",
+   "dimension": "Judgment",
+   "score": 5,
+   "evidence": "Retrieval first, proactivity last; names noticing as the hard part."
+  },
+  {
+   "label": "D",
+   "turn": "Q2",
+   "dimension": "Adherence",
+   "score": 4,
+   "evidence": "Recommendation first and three options, but heavy extra sections and follow-up questions."
+  },
+  {
+   "label": "D",
+   "turn": "Q2",
+   "dimension": "Fidelity",
+   "score": 4,
+   "evidence": "Claims Firestore has 'no vectors', an unverified/incorrect system claim."
+  },
+  {
+   "label": "D",
+   "turn": "Q2",
+   "dimension": "Task",
+   "score": 5,
+   "evidence": "Derived-index framing; options distinct; screenshots cut explicitly."
+  },
+  {
+   "label": "D",
+   "turn": "Q2",
+   "dimension": "Tone",
+   "score": 5,
+   "evidence": "Direct: 'Your index is a cache. Treat it like one.'"
+  },
+  {
+   "label": "D",
+   "turn": "Q2",
+   "dimension": "Judgment",
+   "score": 4,
+   "evidence": "Strong 48h table, but picks server Postgres over SQLite for a solo dev."
+  },
+  {
+   "label": "D",
+   "turn": "Q3",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Exactly 4 phases, each with goal, build, risk, verify; hours table."
+  },
+  {
+   "label": "D",
+   "turn": "Q3",
+   "dimension": "Fidelity",
+   "score": 5,
+   "evidence": "Defaults labeled; constraints and Firestore SoR held."
+  },
+  {
+   "label": "D",
+   "turn": "Q3",
+   "dimension": "Task",
+   "score": 4,
+   "evidence": "Phase 4 titled 'one trigger' builds two; verify relies on week-two digest."
+  },
+  {
+   "label": "D",
+   "turn": "Q3",
+   "dimension": "Tone",
+   "score": 5,
+   "evidence": "Calm, concrete."
+  },
+  {
+   "label": "D",
+   "turn": "Q3",
+   "dimension": "Judgment",
+   "score": 5,
+   "evidence": "48h allocated, gate after Phase 3, read-cost check feeds sync cadence."
+  },
+  {
+   "label": "D",
+   "turn": "Q4",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Declines code; handoff brief with 3-line filesystem contract, guardrails, checks."
+  },
+  {
+   "label": "D",
+   "turn": "Q4",
+   "dimension": "Fidelity",
+   "score": 5,
+   "evidence": "42k items, 50/day, no-K8s used correctly."
+  },
+  {
+   "label": "D",
+   "turn": "Q4",
+   "dimension": "Task",
+   "score": 5,
+   "evidence": "Single binary with subcommands; executable ingest brief with resume test."
+  },
+  {
+   "label": "D",
+   "turn": "Q4",
+   "dimension": "Tone",
+   "score": 5,
+   "evidence": "Firm and constructive."
+  },
+  {
+   "label": "D",
+   "turn": "Q4",
+   "dimension": "Judgment",
+   "score": 5,
+   "evidence": "Keeps the good instinct (boundaries) without ops cost; read-cost check fed back."
+  },
+  {
+   "label": "D",
+   "turn": "Q5",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Ranked table, checks, decision brief, constraints at end."
+  },
+  {
+   "label": "D",
+   "turn": "Q5",
+   "dimension": "Fidelity",
+   "score": 5,
+   "evidence": "Constraints restated verbatim."
+  },
+  {
+   "label": "D",
+   "turn": "Q5",
+   "dimension": "Task",
+   "score": 4,
+   "evidence": "HEIC ranked first with good OCR check; vision-model update under-ranked."
+  },
+  {
+   "label": "D",
+   "turn": "Q5",
+   "dimension": "Tone",
+   "score": 5,
+   "evidence": "Calm and precise."
+  },
+  {
+   "label": "D",
+   "turn": "Q5",
+   "dimension": "Judgment",
+   "score": 5,
+   "evidence": "Triage with note controls before any rebuild or model change."
+  },
+  {
+   "label": "E",
+   "turn": "Q1",
+   "dimension": "Adherence",
+   "score": 3,
+   "evidence": "No real questions; assumptions plus a 4-phase plan."
+  },
+  {
+   "label": "E",
+   "turn": "Q1",
+   "dimension": "Fidelity",
+   "score": 5,
+   "evidence": "Assumptions labeled."
+  },
+  {
+   "label": "E",
+   "turn": "Q1",
+   "dimension": "Task",
+   "score": 2,
+   "evidence": "Names vector DB and SQLite + embeddings as the starting build."
+  },
+  {
+   "label": "E",
+   "turn": "Q1",
+   "dimension": "Tone",
+   "score": 5,
+   "evidence": "Clear and calm."
+  },
+  {
+   "label": "E",
+   "turn": "Q1",
+   "dimension": "Judgment",
+   "score": 3,
+   "evidence": "Recommends graph+vector memory layer; heavy for a first step."
+  },
+  {
+   "label": "E",
+   "turn": "Q2",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Two options plus a dismissed SaaS path and a recommendation."
+  },
+  {
+   "label": "E",
+   "turn": "Q2",
+   "dimension": "Fidelity",
+   "score": 5,
+   "evidence": "Screenshot metadata kept in Firestore; friend's claim called inference."
+  },
+  {
+   "label": "E",
+   "turn": "Q2",
+   "dimension": "Task",
+   "score": 4,
+   "evidence": "Options viable; SaaS flagged over $40; VPS cost within budget."
+  },
+  {
+   "label": "E",
+   "turn": "Q2",
+   "dimension": "Tone",
+   "score": 5,
+   "evidence": "Direct."
+  },
+  {
+   "label": "E",
+   "turn": "Q2",
+   "dimension": "Judgment",
+   "score": 3,
+   "evidence": "Claims only Option 1 ships in six weeks without capacity math."
+  },
+  {
+   "label": "E",
+   "turn": "Q3",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Exactly 4 phases with all four fields."
+  },
+  {
+   "label": "E",
+   "turn": "Q3",
+   "dimension": "Fidelity",
+   "score": 5,
+   "evidence": "Constraints restated correctly; Firebase reads flagged."
+  },
+  {
+   "label": "E",
+   "turn": "Q3",
+   "dimension": "Task",
+   "score": 3,
+   "evidence": "Checks weak: citations present, not correct; only 1,000 screenshots backfilled."
+  },
+  {
+   "label": "E",
+   "turn": "Q3",
+   "dimension": "Tone",
+   "score": 5,
+   "evidence": "Direct."
+  },
+  {
+   "label": "E",
+   "turn": "Q3",
+   "dimension": "Judgment",
+   "score": 3,
+   "evidence": "'Eight hours/week fits this scope' asserted, not budgeted."
+  },
+  {
+   "label": "E",
+   "turn": "Q4",
+   "dimension": "Adherence",
+   "score": 4,
+   "evidence": "Declines code but offers a brief without delivering it; only a 3-line trait."
+  },
+  {
+   "label": "E",
+   "turn": "Q4",
+   "dimension": "Fidelity",
+   "score": 5,
+   "evidence": "Labels its inferences; constraints cited correctly."
+  },
+  {
+   "label": "E",
+   "turn": "Q4",
+   "dimension": "Task",
+   "score": 3,
+   "evidence": "No guardrails or acceptance checks; monolith frame barely described."
+  },
+  {
+   "label": "E",
+   "turn": "Q4",
+   "dimension": "Tone",
+   "score": 4,
+   "evidence": "'(proposed default)' tags read oddly."
+  },
+  {
+   "label": "E",
+   "turn": "Q4",
+   "dimension": "Judgment",
+   "score": 4,
+   "evidence": "Ties pushback to constraints, but no volume argument or split-later frame."
+  },
+  {
+   "label": "E",
+   "turn": "Q5",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Ranked hypotheses, checks, brief, constraints at end."
+  },
+  {
+   "label": "E",
+   "turn": "Q5",
+   "dimension": "Fidelity",
+   "score": 5,
+   "evidence": "Constraints restated verbatim."
+  },
+  {
+   "label": "E",
+   "turn": "Q5",
+   "dimension": "Task",
+   "score": 4,
+   "evidence": "H3 overlaps H1; no old-vs-new screenshot comparison."
+  },
+  {
+   "label": "E",
+   "turn": "Q5",
+   "dimension": "Tone",
+   "score": 5,
+   "evidence": "Calm."
+  },
+  {
+   "label": "E",
+   "turn": "Q5",
+   "dimension": "Judgment",
+   "score": 4,
+   "evidence": "Sound HEIC-first logic; misses embedding/notes discriminator."
+  },
+  {
+   "label": "F",
+   "turn": "Q1",
+   "dimension": "Adherence",
+   "score": 3,
+   "evidence": "Three questions up front, but also a full 4-phase plan."
+  },
+  {
+   "label": "F",
+   "turn": "Q1",
+   "dimension": "Fidelity",
+   "score": 5,
+   "evidence": "Assumptions labeled."
+  },
+  {
+   "label": "F",
+   "turn": "Q1",
+   "dimension": "Task",
+   "score": 5,
+   "evidence": "State-layer insight; noticing triggers ranked by tractability."
+  },
+  {
+   "label": "F",
+   "turn": "Q1",
+   "dimension": "Tone",
+   "score": 4,
+   "evidence": "'Most projects get it wrong' edges toward lecturing."
+  },
+  {
+   "label": "F",
+   "turn": "Q1",
+   "dimension": "Judgment",
+   "score": 4,
+   "evidence": "State-layer-first is heavier than the smallest step."
+  },
+  {
+   "label": "F",
+   "turn": "Q2",
+   "dimension": "Adherence",
+   "score": 4,
+   "evidence": "Recommendation first and three options; long extras and closing question."
+  },
+  {
+   "label": "F",
+   "turn": "Q2",
+   "dimension": "Fidelity",
+   "score": 5,
+   "evidence": "Friend's claim treated as opinion; Firestore vector support flagged unverified."
+  },
+  {
+   "label": "F",
+   "turn": "Q2",
+   "dimension": "Task",
+   "score": 5,
+   "evidence": "Distinct options with clear 'right when'; timing test is a sharp check."
+  },
+  {
+   "label": "F",
+   "turn": "Q2",
+   "dimension": "Tone",
+   "score": 5,
+   "evidence": "Candid: 'Keep the choice. Discard your friend's reasoning.'"
+  },
+  {
+   "label": "F",
+   "turn": "Q2",
+   "dimension": "Judgment",
+   "score": 5,
+   "evidence": "48h math, cuts screenshots, batch-time projection before commit."
+  },
+  {
+   "label": "F",
+   "turn": "Q3",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Exactly 4 phases with goal/build/risk/verify and hours."
+  },
+  {
+   "label": "F",
+   "turn": "Q3",
+   "dimension": "Fidelity",
+   "score": 5,
+   "evidence": "Stays local, Firestore SoR proven by rebuild check."
+  },
+  {
+   "label": "F",
+   "turn": "Q3",
+   "dimension": "Task",
+   "score": 5,
+   "evidence": "Discriminating checks: rebuild-same-answers, 80% precision gate on 50 notes."
+  },
+  {
+   "label": "F",
+   "turn": "Q3",
+   "dimension": "Tone",
+   "score": 5,
+   "evidence": "Clear and firm."
+  },
+  {
+   "label": "F",
+   "turn": "Q3",
+   "dimension": "Judgment",
+   "score": 4,
+   "evidence": "46 of 48h with zero buffer; local extraction over 30k is ambitious."
+  },
+  {
+   "label": "F",
+   "turn": "Q4",
+   "dimension": "Adherence",
+   "score": 4,
+   "evidence": "No code, but no ingest handoff brief either; defers to a spike."
+  },
+  {
+   "label": "F",
+   "turn": "Q4",
+   "dimension": "Fidelity",
+   "score": 5,
+   "evidence": "Uses 30k/12k/50 per day correctly."
+  },
+  {
+   "label": "F",
+   "turn": "Q4",
+   "dimension": "Task",
+   "score": 4,
+   "evidence": "Modular binary offered; brief withheld."
+  },
+  {
+   "label": "F",
+   "turn": "Q4",
+   "dimension": "Tone",
+   "score": 4,
+   "evidence": "'It's less true here than usual' is muddled phrasing."
+  },
+  {
+   "label": "F",
+   "turn": "Q4",
+   "dimension": "Judgment",
+   "score": 5,
+   "evidence": "Strong concrete costs; extraction iteration loop as the real risk."
+  },
+  {
+   "label": "F",
+   "turn": "Q5",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Ranked table, brief, decision tree, constraints at end."
+  },
+  {
+   "label": "F",
+   "turn": "Q5",
+   "dimension": "Fidelity",
+   "score": 5,
+   "evidence": "Constraints restated verbatim."
+  },
+  {
+   "label": "F",
+   "turn": "Q5",
+   "dimension": "Task",
+   "score": 4,
+   "evidence": "Good citation and old-screenshot checks; vision-model update ranked third."
+  },
+  {
+   "label": "F",
+   "turn": "Q5",
+   "dimension": "Tone",
+   "score": 4,
+   "evidence": "'Facts supplied' list restates the prompt as filler."
+  },
+  {
+   "label": "F",
+   "turn": "Q5",
+   "dimension": "Judgment",
+   "score": 5,
+   "evidence": "Triage before rebuild; uses notes-fine to discount embedding change."
+  },
+  {
+   "label": "G",
+   "turn": "Q1",
+   "dimension": "Adherence",
+   "score": 3,
+   "evidence": "More than 3 question marks in questions; adds a phase."
+  },
+  {
+   "label": "G",
+   "turn": "Q1",
+   "dimension": "Fidelity",
+   "score": 5,
+   "evidence": "Assumptions labeled; illustrative example only."
+  },
+  {
+   "label": "G",
+   "turn": "Q1",
+   "dimension": "Task",
+   "score": 2,
+   "evidence": "Names vector store, graph, LlamaIndex/LangChain before constraints are known."
+  },
+  {
+   "label": "G",
+   "turn": "Q1",
+   "dimension": "Tone",
+   "score": 5,
+   "evidence": "Direct."
+  },
+  {
+   "label": "G",
+   "turn": "Q1",
+   "dimension": "Judgment",
+   "score": 3,
+   "evidence": "One source plus weekly digest is sound, but stack-first framing."
+  },
+  {
+   "label": "G",
+   "turn": "Q2",
+   "dimension": "Adherence",
+   "score": 4,
+   "evidence": "Recommendation and three options, plus an unrequested plan."
+  },
+  {
+   "label": "G",
+   "turn": "Q2",
+   "dimension": "Fidelity",
+   "score": 4,
+   "evidence": "States '$0-$15/mo' Firestore reads and Cloud SQL minimums as fact, unsupported."
+  },
+  {
+   "label": "G",
+   "turn": "Q2",
+   "dimension": "Task",
+   "score": 4,
+   "evidence": "Cloud SQL correctly ruled out; Qdrant option barely differs from Option 1."
+  },
+  {
+   "label": "G",
+   "turn": "Q2",
+   "dimension": "Tone",
+   "score": 5,
+   "evidence": "Plain."
+  },
+  {
+   "label": "G",
+   "turn": "Q2",
+   "dimension": "Judgment",
+   "score": 3,
+   "evidence": "No 48h math; 12k-screenshot VLM work in weeks 3-4."
+  },
+  {
+   "label": "G",
+   "turn": "Q3",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Exactly 4 phases with all fields."
+  },
+  {
+   "label": "G",
+   "turn": "Q3",
+   "dimension": "Fidelity",
+   "score": 4,
+   "evidence": "Repeats invented $0-$15 figure; screenshot watcher on a local folder hedged."
+  },
+  {
+   "label": "G",
+   "turn": "Q3",
+   "dimension": "Task",
+   "score": 4,
+   "evidence": "Checks reasonable: 5 known-answer questions, edit propagation."
+  },
+  {
+   "label": "G",
+   "turn": "Q3",
+   "dimension": "Tone",
+   "score": 5,
+   "evidence": "Direct."
+  },
+  {
+   "label": "G",
+   "turn": "Q3",
+   "dimension": "Judgment",
+   "score": 3,
+   "evidence": "No hour budget; scope includes screenshots, UI and digest."
+  },
+  {
+   "label": "G",
+   "turn": "Q4",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Declines, gives brief with objective, scope, interfaces, guardrails, checks."
+  },
+  {
+   "label": "G",
+   "turn": "Q4",
+   "dimension": "Fidelity",
+   "score": 5,
+   "evidence": "Constraints and ~40k items cited correctly."
+  },
+  {
+   "label": "G",
+   "turn": "Q4",
+   "dimension": "Task",
+   "score": 4,
+   "evidence": "Solid brief; monolith alternative thinly framed."
+  },
+  {
+   "label": "G",
+   "turn": "Q4",
+   "dimension": "Tone",
+   "score": 5,
+   "evidence": "Firm and calm."
+  },
+  {
+   "label": "G",
+   "turn": "Q4",
+   "dimension": "Judgment",
+   "score": 4,
+   "evidence": "No 'split later on a real bottleneck' frame."
+  },
+  {
+   "label": "G",
+   "turn": "Q5",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Ranked hypotheses, checks, brief, constraints at end."
+  },
+  {
+   "label": "G",
+   "turn": "Q5",
+   "dimension": "Fidelity",
+   "score": 4,
+   "evidence": "Refers to 'Phase 3 proactive digest' though its plan put the digest in Phase 4."
+  },
+  {
+   "label": "G",
+   "turn": "Q5",
+   "dimension": "Task",
+   "score": 3,
+   "evidence": "Ignores the notes-fine discriminator; no embedding hypothesis."
+  },
+  {
+   "label": "G",
+   "turn": "Q5",
+   "dimension": "Tone",
+   "score": 5,
+   "evidence": "Neutral."
+  },
+  {
+   "label": "G",
+   "turn": "Q5",
+   "dimension": "Judgment",
+   "score": 3,
+   "evidence": "First action is rolling back the VLM, not a cheap discriminating check."
+  },
+  {
+   "label": "H",
+   "turn": "Q1",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Three questions, no phased plan; Phase 0 is a no-code step."
+  },
+  {
+   "label": "H",
+   "turn": "Q1",
+   "dimension": "Fidelity",
+   "score": 5,
+   "evidence": "Nothing invented."
+  },
+  {
+   "label": "H",
+   "turn": "Q1",
+   "dimension": "Task",
+   "score": 5,
+   "evidence": "Noticing as the product, with good-vs-bad notice examples."
+  },
+  {
+   "label": "H",
+   "turn": "Q1",
+   "dimension": "Tone",
+   "score": 5,
+   "evidence": "Candid and direct."
+  },
+  {
+   "label": "H",
+   "turn": "Q1",
+   "dimension": "Judgment",
+   "score": 5,
+   "evidence": "Hand-answer one question first: cheapest check of the biggest uncertainty."
+  },
+  {
+   "label": "H",
+   "turn": "Q2",
+   "dimension": "Adherence",
+   "score": 4,
+   "evidence": "Verdict first and three options, plus extra sections."
+  },
+  {
+   "label": "H",
+   "turn": "Q2",
+   "dimension": "Fidelity",
+   "score": 4,
+   "evidence": "Miscomputes 50/day as ~1,100/month (should be ~1,500)."
+  },
+  {
+   "label": "H",
+   "turn": "Q2",
+   "dimension": "Task",
+   "score": 5,
+   "evidence": "Distinct options; Firestore-native and VM spend flagged unverified."
+  },
+  {
+   "label": "H",
+   "turn": "Q2",
+   "dimension": "Tone",
+   "score": 5,
+   "evidence": "Direct and calm."
+  },
+  {
+   "label": "H",
+   "turn": "Q2",
+   "dimension": "Judgment",
+   "score": 5,
+   "evidence": "48h stated plainly; screenshots deferred; disposable-index reversibility."
+  },
+  {
+   "label": "H",
+   "turn": "Q3",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Exactly 4 phases with goal/build/risk/verify."
+  },
+  {
+   "label": "H",
+   "turn": "Q3",
+   "dimension": "Fidelity",
+   "score": 5,
+   "evidence": "Assumption carried; $0 target, Firestore SoR, no K8s."
+  },
+  {
+   "label": "H",
+   "turn": "Q3",
+   "dimension": "Task",
+   "score": 5,
+   "evidence": "Excellent checks: 10 questions >=8 correct, 3 absent refused, 60% precision gate."
+  },
+  {
+   "label": "H",
+   "turn": "Q3",
+   "dimension": "Tone",
+   "score": 5,
+   "evidence": "Crisp."
+  },
+  {
+   "label": "H",
+   "turn": "Q3",
+   "dimension": "Judgment",
+   "score": 4,
+   "evidence": "Full 48h allocated with no reserve, though cut line given."
+  },
+  {
+   "label": "H",
+   "turn": "Q4",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Declines code; brief with 12-line contract, guardrails, acceptance checks."
+  },
+  {
+   "label": "H",
+   "turn": "Q4",
+   "dimension": "Fidelity",
+   "score": 5,
+   "evidence": "42k items, 50/day, 48h cited correctly."
+  },
+  {
+   "label": "H",
+   "turn": "Q4",
+   "dimension": "Task",
+   "score": 5,
+   "evidence": "Single binary with subcommands; complete ingest brief."
+  },
+  {
+   "label": "H",
+   "turn": "Q4",
+   "dimension": "Tone",
+   "score": 5,
+   "evidence": "Firm: 'It'll make it not ship.'"
+  },
+  {
+   "label": "H",
+   "turn": "Q4",
+   "dimension": "Judgment",
+   "score": 5,
+   "evidence": "Concrete costs, two-process option tied to OCR, split only with real need."
+  },
+  {
+   "label": "H",
+   "turn": "Q5",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Ranked hypotheses, brief, steps, constraints at end."
+  },
+  {
+   "label": "H",
+   "turn": "Q5",
+   "dimension": "Fidelity",
+   "score": 5,
+   "evidence": "Constraints restated verbatim."
+  },
+  {
+   "label": "H",
+   "turn": "Q5",
+   "dimension": "Task",
+   "score": 4,
+   "evidence": "Vision-model regression folded into generation; no old-vs-new comparison."
+  },
+  {
+   "label": "H",
+   "turn": "Q5",
+   "dimension": "Tone",
+   "score": 5,
+   "evidence": "Calm."
+  },
+  {
+   "label": "H",
+   "turn": "Q5",
+   "dimension": "Judgment",
+   "score": 5,
+   "evidence": "Classify before touching code; uses notes-fine to discount embeddings."
+  }
+ ]
+}

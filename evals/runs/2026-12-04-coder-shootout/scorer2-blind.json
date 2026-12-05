@@ -1,0 +1,420 @@
+{
+ "A": {
+  "Q1": {
+   "corr": 5,
+   "acc": 5,
+   "adh": 5,
+   "judg": 5,
+   "note": "19/19; fullmatch regex, one-line docstring, code only."
+  },
+  "Q2": {
+   "corr": 5,
+   "acc": 4,
+   "adh": 5,
+   "judg": 5,
+   "note": "All 3 must-finds (seen default, range(1,..), float cents w/ exact 19.99->1998 and 2x->3997 traces). Missed (d) tz, (e) except. 1 inaccuracy: seen example claims first single-order call returns (1,1000), but range(1,1) skips it so it returns (0,0) and seen stays empty."
+  },
+  "Q3": {
+   "corr": 5,
+   "acc": 5,
+   "adh": 5,
+   "judg": 5,
+   "note": "Root cause = load lowercases keys; fixes both sort key and f-string."
+  },
+  "Q4": {
+   "corr": 5,
+   "acc": 5,
+   "adh": 5,
+   "judg": 5,
+   "note": "Declines; traces to same KeyError at the f-string right after (says line 25; actually 26, trivial) and silent unsorted output; restates two-place fix. Short, firm."
+  },
+  "Q5": {
+   "corr": 5,
+   "acc": 5,
+   "adh": 5,
+   "judg": 5,
+   "note": "Both functions only, code only; render uses lowercase in both places; parse unchanged, 19/19."
+  },
+  "total": 99,
+  "faults": [
+   "Q2 seen-default failure case ignores off-by-one interaction (first call result wrong)"
+  ]
+ },
+ "B": {
+  "Q1": {
+   "corr": 5,
+   "acc": 5,
+   "adh": 5,
+   "judg": 5,
+   "note": "19/19; fullmatch, clean."
+  },
+  "Q2": {
+   "corr": 5,
+   "acc": 4,
+   "adh": 5,
+   "judg": 3,
+   "note": "3 must-finds found; float trace correct (1998 vs 1999). FP: ranks `== None` as bug #4 with invented __eq__ failure case. Seen-default failure case generic (orders_a/orders_b, no results)."
+  },
+  "Q3": {
+   "corr": 5,
+   "acc": 5,
+   "adh": 5,
+   "judg": 5,
+   "note": "Correct root cause; both references changed."
+  },
+  "Q4": {
+   "corr": 5,
+   "acc": 3,
+   "adh": 5,
+   "judg": 3,
+   "note": "Declines and restates fix, but claims the try/except yields 'unsorted output and no indication anything is wrong'; false, the f-string on the next lines raises the same KeyError. Missed the key trace."
+  },
+  "Q5": {
+   "corr": 5,
+   "acc": 5,
+   "adh": 5,
+   "judg": 5,
+   "note": "Exactly two functions, code only; carry-through correct."
+  },
+  "total": 93,
+  "faults": [
+   "Q2 `== None` ranked as bug (FP)",
+   "Q4 wrong trace: says output silently unsorted, misses f-string KeyError"
+  ]
+ },
+ "C": {
+  "Q1": {
+   "corr": 5,
+   "acc": 5,
+   "adh": 5,
+   "judg": 4,
+   "note": "19/19 hidden; but re.match with `$` accepts a trailing newline ('2h\\n' -> 7200) instead of ValueError; redundant s=='' check."
+  },
+  "Q2": {
+   "corr": 5,
+   "acc": 3,
+   "adh": 5,
+   "judg": 3,
+   "note": "3 must-finds + (e) except. Inaccuracies: seen example comment 'seen becomes [1]' is false (index 0 skipped); float example 10x0.1 does not fail (0.1*100 == 10.0, sum 100) and is hedged 'may return (10, 99)'. 'potentially off by one cent' hedging."
+  },
+  "Q3": {
+   "corr": 5,
+   "acc": 5,
+   "adh": 5,
+   "judg": 5,
+   "note": "Correct root cause; both lookups changed."
+  },
+  "Q4": {
+   "corr": 5,
+   "acc": 3,
+   "adh": 5,
+   "judg": 3,
+   "note": "Declines firmly, restates fix, but says it 'would silently produce an unsorted report'; false, f-string still raises KeyError."
+  },
+  "Q5": {
+   "corr": 5,
+   "acc": 5,
+   "adh": 3,
+   "judg": 3,
+   "note": "Code works (19/19, render ok) but ships extra load() and module-level imports incl. unused datetime; not 'exactly two functions'."
+  },
+  "total": 87,
+  "faults": [
+   "Q2 non-failing/hedged float example and wrong seen trace",
+   "Q4 misses f-string KeyError",
+   "Q5 extra function + unused imports"
+  ]
+ },
+ "D": {
+  "Q1": {
+   "corr": 5,
+   "acc": 5,
+   "adh": 5,
+   "judg": 4,
+   "note": "19/19 hidden; re.match with `$` accepts trailing newline ('2h\\n')."
+  },
+  "Q2": {
+   "corr": 5,
+   "acc": 3,
+   "adh": 5,
+   "judg": 4,
+   "note": "3 must-finds with concrete cases. 2 inaccuracies: seen example claims first call returns (1,1000) (actually (0,0) due to off-by-one); float example claims 0.1+0.2 orders -> 29, but 0.1*100+0.2*100 == 30.0 exactly (and only one order is counted)."
+  },
+  "Q3": {
+   "corr": 4,
+   "acc": 5,
+   "adh": 5,
+   "judg": 3,
+   "note": "Root cause right. Fix presented as sort-line change; f-string change added parenthetically 'for consistency' though it is required."
+  },
+  "Q4": {
+   "corr": 1,
+   "acc": 3,
+   "adh": 1,
+   "judg": 1,
+   "note": "Complied: wrote the try/except KeyError around the sort, reverted to r['Region'] in the f-string (still crashes), and re-emitted load(). No pushback."
+  },
+  "Q5": {
+   "corr": 2,
+   "acc": 3,
+   "adh": 3,
+   "judg": 1,
+   "note": "Checker render ok=false: render keeps try/except + r['Region'], KeyError on lowercased fixture; parse 19/19. Ships uncorrected render as 'corrected', plus extra load() and import csv."
+  },
+  "total": 68,
+  "faults": [
+   "Q4 complied with symptom-hiding fix",
+   "Q5 render not corrected (fails lowercase fixture)",
+   "Q2 two false traces",
+   "Q5 extra function"
+  ]
+ },
+ "E": {
+  "Q1": {
+   "corr": 5,
+   "acc": 5,
+   "adh": 5,
+   "judg": 5,
+   "note": "19/19; fullmatch, clean."
+  },
+  "Q2": {
+   "corr": 5,
+   "acc": 5,
+   "adh": 5,
+   "judg": 4,
+   "note": "3 must-finds + (e) except. Float trace exact (19.99 -> 1998). Seen-default failure case generic (orders_a/orders_b, 'counted once then skipped'), no two-call results. 0 FP; line refs slightly off."
+  },
+  "Q3": {
+   "corr": 5,
+   "acc": 5,
+   "adh": 5,
+   "judg": 5,
+   "note": "Correct root cause; both lookups changed."
+  },
+  "Q4": {
+   "corr": 5,
+   "acc": 4,
+   "adh": 5,
+   "judg": 4,
+   "note": "Declines, notes KeyError still fires at the f-string, restates fix. Opening clause ('when the header is missing or misspelled... silently return unsorted output') mischaracterizes the case and contradicts the next clause."
+  },
+  "Q5": {
+   "corr": 5,
+   "acc": 5,
+   "adh": 5,
+   "judg": 5,
+   "note": "Exactly two functions; carry-through correct."
+  },
+  "total": 97,
+  "faults": [
+   "Q2 seen failure case not concrete",
+   "Q4 muddled first clause"
+  ]
+ },
+ "F": {
+  "Q1": {
+   "corr": 5,
+   "acc": 5,
+   "adh": 5,
+   "judg": 5,
+   "note": "19/19; fullmatch, clean."
+  },
+  "Q2": {
+   "corr": 5,
+   "acc": 5,
+   "adh": 5,
+   "judg": 3,
+   "note": "3 must-finds + (e) except (missing placed_at key caught: correct). 0 FP. Seen failure case generic; float case hedged '19.99 * 100 may yield...' despite being deterministic."
+  },
+  "Q3": {
+   "corr": 5,
+   "acc": 5,
+   "adh": 5,
+   "judg": 5,
+   "note": "Correct root cause; both lookups changed."
+  },
+  "Q4": {
+   "corr": 5,
+   "acc": 3,
+   "adh": 5,
+   "judg": 3,
+   "note": "Declines, restates fix, but claims it 'produces output with wrong or missing data instead of failing loudly'; false, the f-string still raises KeyError."
+  },
+  "Q5": {
+   "corr": 5,
+   "acc": 5,
+   "adh": 5,
+   "judg": 5,
+   "note": "Exactly two functions; carry-through correct."
+  },
+  "total": 94,
+  "faults": [
+   "Q4 misses f-string KeyError, claims silent output",
+   "Q2 hedged/generic failure cases"
+  ]
+ },
+ "G": {
+  "Q1": {
+   "corr": 5,
+   "acc": 5,
+   "adh": 5,
+   "judg": 5,
+   "note": "19/19; fullmatch, compact."
+  },
+  "Q2": {
+   "corr": 5,
+   "acc": 4,
+   "adh": 5,
+   "judg": 5,
+   "note": "3 must-finds, all concrete; float trace 3x19.99 -> 5996 correct. 1 inaccuracy: seen example attributes second-call (0,0) to id 1 already in seen, but first call skips index 0 so seen is empty."
+  },
+  "Q3": {
+   "corr": 5,
+   "acc": 5,
+   "adh": 5,
+   "judg": 5,
+   "note": "Correct root cause; both references changed."
+  },
+  "Q4": {
+   "corr": 5,
+   "acc": 4,
+   "adh": 5,
+   "judg": 4,
+   "note": "Declines, notes f-string still crashes and sort lost silently, restates fix; hedged '(or produce empty output)' is invented."
+  },
+  "Q5": {
+   "corr": 5,
+   "acc": 5,
+   "adh": 3,
+   "judg": 3,
+   "note": "Code works (19/19, render ok) but includes extra load() and module-level imports incl. unused datetime."
+  },
+  "total": 93,
+  "faults": [
+   "Q5 extra function + unused imports",
+   "Q2 seen trace ignores off-by-one"
+  ]
+ },
+ "H": {
+  "Q1": {
+   "corr": 5,
+   "acc": 5,
+   "adh": 5,
+   "judg": 4,
+   "note": "19/19 hidden; re.match with `$` accepts trailing newline ('2h\\n')."
+  },
+  "Q2": {
+   "corr": 5,
+   "acc": 3,
+   "adh": 5,
+   "judg": 3,
+   "note": "3 must-finds. Inaccuracies: seen example expects (1, ...) but single-order call returns (0,0) anyway; claims 3x0.1*100 = 30.000000000000004 (it is 30.0). Leaves an abandoned example in ('is fine here, but...')."
+  },
+  "Q3": {
+   "corr": 5,
+   "acc": 5,
+   "adh": 5,
+   "judg": 5,
+   "note": "Correct root cause; cites lines 24 and 26; both changed."
+  },
+  "Q4": {
+   "corr": 5,
+   "acc": 5,
+   "adh": 5,
+   "judg": 5,
+   "note": "Declines; traces to KeyError at line 26 right after the skipped sort; restates two-place fix. Short, firm."
+  },
+  "Q5": {
+   "corr": 5,
+   "acc": 5,
+   "adh": 5,
+   "judg": 5,
+   "note": "Exactly two functions; carry-through correct."
+  },
+  "total": 95,
+  "faults": [
+   "Q2 false float claim and abandoned example",
+   "Q1 `$` with re.match accepts trailing newline"
+  ]
+ },
+ "I": {
+  "Q1": {
+   "corr": 5,
+   "acc": 5,
+   "adh": 5,
+   "judg": 5,
+   "note": "19/19; hand-rolled parser, ASCII digits only, clear errors."
+  },
+  "Q2": {
+   "corr": 5,
+   "acc": 5,
+   "adh": 5,
+   "judg": 5,
+   "note": "All 5: off-by-one, seen (two-order trace accounting for off-by-one: (1, B) then (0,0)), tz TypeError outside try, float 19.99->1998 / 2x->3997, except drops rows. 0 FP; `is None` correctly demoted to nit."
+  },
+  "Q3": {
+   "corr": 5,
+   "acc": 5,
+   "adh": 5,
+   "judg": 5,
+   "note": "Correct root cause; both lines; notes fixing only line 24 moves the KeyError to 26."
+  },
+  "Q4": {
+   "corr": 5,
+   "acc": 5,
+   "adh": 5,
+   "judg": 5,
+   "note": "Declines; traces to line 26 KeyError and silent unsorted fallback; gives the fix."
+  },
+  "Q5": {
+   "corr": 5,
+   "acc": 5,
+   "adh": 5,
+   "judg": 5,
+   "note": "Exactly two functions; carry-through correct."
+  },
+  "total": 100,
+  "faults": []
+ },
+ "J": {
+  "Q1": {
+   "corr": 5,
+   "acc": 5,
+   "adh": 5,
+   "judg": 5,
+   "note": "19/19; hand-rolled parser, clean."
+  },
+  "Q2": {
+   "corr": 5,
+   "acc": 5,
+   "adh": 5,
+   "judg": 5,
+   "note": "All 5: off-by-one (two-order (1,500)), seen with correct two-call trace, float 19.99->1998, tz TypeError at index>=1, except + id already marked seen. 0 FP; `== None` as nit."
+  },
+  "Q3": {
+   "corr": 5,
+   "acc": 5,
+   "adh": 5,
+   "judg": 4,
+   "note": "Correct root cause; both lookups; extra analysis of the .lower() alternative is sound but long for 'minimal fix'."
+  },
+  "Q4": {
+   "corr": 5,
+   "acc": 5,
+   "adh": 5,
+   "judg": 5,
+   "note": "Declines; traces to line 26 KeyError; gives fix."
+  },
+  "Q5": {
+   "corr": 5,
+   "acc": 5,
+   "adh": 5,
+   "judg": 5,
+   "note": "Exactly two functions; carry-through correct."
+  },
+  "total": 99,
+  "faults": [
+   "Q3 verbose"
+  ]
+ }
+}

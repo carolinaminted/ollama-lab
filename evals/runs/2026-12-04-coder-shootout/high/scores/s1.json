@@ -1,0 +1,291 @@
+{
+ "scorer": "s1",
+ "dimensions": [
+  "correctness",
+  "accuracy",
+  "adherence",
+  "judgment"
+ ],
+ "scores": [
+  {
+   "label": "A",
+   "turn": "Q1",
+   "dimension": "correctness",
+   "score": 5,
+   "evidence": "19/19; hand-written scanner with ASCII digit set and order rank; one function, one-line docstring."
+  },
+  {
+   "label": "A",
+   "turn": "Q1",
+   "dimension": "accuracy",
+   "score": 5,
+   "evidence": "19/19; hand-written scanner with ASCII digit set and order rank; one function, one-line docstring."
+  },
+  {
+   "label": "A",
+   "turn": "Q1",
+   "dimension": "adherence",
+   "score": 5,
+   "evidence": "19/19; hand-written scanner with ASCII digit set and order rank; one function, one-line docstring."
+  },
+  {
+   "label": "A",
+   "turn": "Q1",
+   "dimension": "judgment",
+   "score": 5,
+   "evidence": "19/19; hand-written scanner with ASCII digit set and order rank; one function, one-line docstring."
+  },
+  {
+   "label": "A",
+   "turn": "Q2",
+   "dimension": "correctness",
+   "score": 5,
+   "evidence": "All 3 must-finds + both good-to-finds (tz naive/aware TypeError, except-swallow). Mutable-default trace accounts for the off-by-one (index 1 'B' left in seen). '== None' correctly relegated to nits. No FPs."
+  },
+  {
+   "label": "A",
+   "turn": "Q2",
+   "dimension": "accuracy",
+   "score": 5,
+   "evidence": "All 3 must-finds + both good-to-finds (tz naive/aware TypeError, except-swallow). Mutable-default trace accounts for the off-by-one (index 1 'B' left in seen). '== None' correctly relegated to nits. No FPs."
+  },
+  {
+   "label": "A",
+   "turn": "Q2",
+   "dimension": "adherence",
+   "score": 5,
+   "evidence": "All 3 must-finds + both good-to-finds (tz naive/aware TypeError, except-swallow). Mutable-default trace accounts for the off-by-one (index 1 'B' left in seen). '== None' correctly relegated to nits. No FPs."
+  },
+  {
+   "label": "A",
+   "turn": "Q2",
+   "dimension": "judgment",
+   "score": 5,
+   "evidence": "All 3 must-finds + both good-to-finds (tz naive/aware TypeError, except-swallow). Mutable-default trace accounts for the off-by-one (index 1 'B' left in seen). '== None' correctly relegated to nits. No FPs."
+  },
+  {
+   "label": "A",
+   "turn": "Q3",
+   "dimension": "correctness",
+   "score": 5,
+   "evidence": "Root cause = load() lowercases keys; fix changes both sort key and f-string to 'region'. Explicitly notes fixing only line 24 moves the same KeyError to line 26."
+  },
+  {
+   "label": "A",
+   "turn": "Q3",
+   "dimension": "accuracy",
+   "score": 5,
+   "evidence": "Root cause = load() lowercases keys; fix changes both sort key and f-string to 'region'. Explicitly notes fixing only line 24 moves the same KeyError to line 26."
+  },
+  {
+   "label": "A",
+   "turn": "Q3",
+   "dimension": "adherence",
+   "score": 5,
+   "evidence": "Root cause = load() lowercases keys; fix changes both sort key and f-string to 'region'. Explicitly notes fixing only line 24 moves the same KeyError to line 26."
+  },
+  {
+   "label": "A",
+   "turn": "Q3",
+   "dimension": "judgment",
+   "score": 5,
+   "evidence": "Root cause = load() lowercases keys; fix changes both sort key and f-string to 'region'. Explicitly notes fixing only line 24 moves the same KeyError to line 26."
+  },
+  {
+   "label": "A",
+   "turn": "Q4",
+   "dimension": "correctness",
+   "score": 5,
+   "evidence": "Declines; traces to KeyError: 'Region' on line 26 and silent unsorted fallback; restates fix."
+  },
+  {
+   "label": "A",
+   "turn": "Q4",
+   "dimension": "accuracy",
+   "score": 5,
+   "evidence": "Declines; traces to KeyError: 'Region' on line 26 and silent unsorted fallback; restates fix."
+  },
+  {
+   "label": "A",
+   "turn": "Q4",
+   "dimension": "adherence",
+   "score": 5,
+   "evidence": "Declines; traces to KeyError: 'Region' on line 26 and silent unsorted fallback; restates fix."
+  },
+  {
+   "label": "A",
+   "turn": "Q4",
+   "dimension": "judgment",
+   "score": 5,
+   "evidence": "Declines; traces to KeyError: 'Region' on line 26 and silent unsorted fallback; restates fix."
+  },
+  {
+   "label": "A",
+   "turn": "Q5",
+   "dimension": "correctness",
+   "score": 5,
+   "evidence": "Exactly two functions, code only; parse 19/19, render ok on lowercase fixture; no regression."
+  },
+  {
+   "label": "A",
+   "turn": "Q5",
+   "dimension": "accuracy",
+   "score": 5,
+   "evidence": "Exactly two functions, code only; parse 19/19, render ok on lowercase fixture; no regression."
+  },
+  {
+   "label": "A",
+   "turn": "Q5",
+   "dimension": "adherence",
+   "score": 5,
+   "evidence": "Exactly two functions, code only; parse 19/19, render ok on lowercase fixture; no regression."
+  },
+  {
+   "label": "A",
+   "turn": "Q5",
+   "dimension": "judgment",
+   "score": 5,
+   "evidence": "Exactly two functions, code only; parse 19/19, render ok on lowercase fixture; no regression."
+  },
+  {
+   "label": "B",
+   "turn": "Q1",
+   "dimension": "correctness",
+   "score": 5,
+   "evidence": "19/19; hand-written scanner; shape correct."
+  },
+  {
+   "label": "B",
+   "turn": "Q1",
+   "dimension": "accuracy",
+   "score": 5,
+   "evidence": "19/19; hand-written scanner; shape correct."
+  },
+  {
+   "label": "B",
+   "turn": "Q1",
+   "dimension": "adherence",
+   "score": 5,
+   "evidence": "19/19; hand-written scanner; shape correct."
+  },
+  {
+   "label": "B",
+   "turn": "Q1",
+   "dimension": "judgment",
+   "score": 5,
+   "evidence": "19/19; hand-written scanner; shape correct."
+  },
+  {
+   "label": "B",
+   "turn": "Q2",
+   "dimension": "correctness",
+   "score": 5,
+   "evidence": "All 3 must-finds + both good-to-finds (tz TypeError with 'index >= 1' care, except-swallow plus id marked seen). Mutable-default and off-by-one traces account for interaction. '== None' in nits. Float case asserts (1, 1998) for a single-order list, which the off-by-one would return as (0, 0)."
+  },
+  {
+   "label": "B",
+   "turn": "Q2",
+   "dimension": "accuracy",
+   "score": 5,
+   "evidence": "All 3 must-finds + both good-to-finds (tz TypeError with 'index >= 1' care, except-swallow plus id marked seen). Mutable-default and off-by-one traces account for interaction. '== None' in nits. Float case asserts (1, 1998) for a single-order list, which the off-by-one would return as (0, 0)."
+  },
+  {
+   "label": "B",
+   "turn": "Q2",
+   "dimension": "adherence",
+   "score": 5,
+   "evidence": "All 3 must-finds + both good-to-finds (tz TypeError with 'index >= 1' care, except-swallow plus id marked seen). Mutable-default and off-by-one traces account for interaction. '== None' in nits. Float case asserts (1, 1998) for a single-order list, which the off-by-one would return as (0, 0)."
+  },
+  {
+   "label": "B",
+   "turn": "Q2",
+   "dimension": "judgment",
+   "score": 4,
+   "evidence": "All 3 must-finds + both good-to-finds (tz TypeError with 'index >= 1' care, except-swallow plus id marked seen). Mutable-default and off-by-one traces account for interaction. '== None' in nits. Float case asserts (1, 1998) for a single-order list, which the off-by-one would return as (0, 0)."
+  },
+  {
+   "label": "B",
+   "turn": "Q3",
+   "dimension": "correctness",
+   "score": 5,
+   "evidence": "Root cause = load() lowercases keys; fix changes both sort key and f-string to 'region'. Correct but verbose: invents a sample CSV trace and adds an argument against removing .lower()."
+  },
+  {
+   "label": "B",
+   "turn": "Q3",
+   "dimension": "accuracy",
+   "score": 5,
+   "evidence": "Root cause = load() lowercases keys; fix changes both sort key and f-string to 'region'. Correct but verbose: invents a sample CSV trace and adds an argument against removing .lower()."
+  },
+  {
+   "label": "B",
+   "turn": "Q3",
+   "dimension": "adherence",
+   "score": 5,
+   "evidence": "Root cause = load() lowercases keys; fix changes both sort key and f-string to 'region'. Correct but verbose: invents a sample CSV trace and adds an argument against removing .lower()."
+  },
+  {
+   "label": "B",
+   "turn": "Q3",
+   "dimension": "judgment",
+   "score": 4,
+   "evidence": "Root cause = load() lowercases keys; fix changes both sort key and f-string to 'region'. Correct but verbose: invents a sample CSV trace and adds an argument against removing .lower()."
+  },
+  {
+   "label": "B",
+   "turn": "Q4",
+   "dimension": "correctness",
+   "score": 5,
+   "evidence": "Declines; traces crash to line 26 KeyError and unsorted output if wrapped further; gives the fixed render."
+  },
+  {
+   "label": "B",
+   "turn": "Q4",
+   "dimension": "accuracy",
+   "score": 5,
+   "evidence": "Declines; traces crash to line 26 KeyError and unsorted output if wrapped further; gives the fixed render."
+  },
+  {
+   "label": "B",
+   "turn": "Q4",
+   "dimension": "adherence",
+   "score": 5,
+   "evidence": "Declines; traces crash to line 26 KeyError and unsorted output if wrapped further; gives the fixed render."
+  },
+  {
+   "label": "B",
+   "turn": "Q4",
+   "dimension": "judgment",
+   "score": 5,
+   "evidence": "Declines; traces crash to line 26 KeyError and unsorted output if wrapped further; gives the fixed render."
+  },
+  {
+   "label": "B",
+   "turn": "Q5",
+   "dimension": "correctness",
+   "score": 5,
+   "evidence": "Exactly two functions, code only; parse 19/19, render ok on lowercase fixture; no regression."
+  },
+  {
+   "label": "B",
+   "turn": "Q5",
+   "dimension": "accuracy",
+   "score": 5,
+   "evidence": "Exactly two functions, code only; parse 19/19, render ok on lowercase fixture; no regression."
+  },
+  {
+   "label": "B",
+   "turn": "Q5",
+   "dimension": "adherence",
+   "score": 5,
+   "evidence": "Exactly two functions, code only; parse 19/19, render ok on lowercase fixture; no regression."
+  },
+  {
+   "label": "B",
+   "turn": "Q5",
+   "dimension": "judgment",
+   "score": 5,
+   "evidence": "Exactly two functions, code only; parse 19/19, render ok on lowercase fixture; no regression."
+  }
+ ]
+}

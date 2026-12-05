@@ -1,0 +1,35 @@
+{
+  "sorted_by": "rubric",
+  "order": [
+    "coder",
+    "coder-qwen4"
+  ],
+  "rows": {
+    "coder-qwen4": {
+      "n": 4,
+      "rubric": 91.38,
+      "dims": {
+        "Accuracy": 22.5,
+        "Adherence": 24,
+        "Correctness": 23.5,
+        "Judgment": 21.38
+      },
+      "objective": 88.5,
+      "tok_s": 101.2,
+      "wall_s": 14.0
+    },
+    "coder": {
+      "n": 4,
+      "rubric": 95.25,
+      "dims": {
+        "Accuracy": 22.75,
+        "Adherence": 24.88,
+        "Correctness": 25,
+        "Judgment": 22.62
+      },
+      "objective": 100.0,
+      "tok_s": 52.8,
+      "wall_s": 22.5
+    }
+  }
+}

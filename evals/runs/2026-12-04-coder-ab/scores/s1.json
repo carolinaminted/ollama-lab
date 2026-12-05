@@ -1,0 +1,1131 @@
+{
+ "scorer": "s1",
+ "dimensions": [
+  "Correctness",
+  "Accuracy",
+  "Adherence",
+  "Judgment"
+ ],
+ "scores": [
+  {
+   "label": "A",
+   "turn": "Q1",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "Checker 19/19."
+  },
+  {
+   "label": "A",
+   "turn": "Q1",
+   "dimension": "Accuracy",
+   "score": 5,
+   "evidence": "re.fullmatch anchors fully; no trailing-newline hole, no false claims."
+  },
+  {
+   "label": "A",
+   "turn": "Q1",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Function only with one-line docstring."
+  },
+  {
+   "label": "A",
+   "turn": "Q1",
+   "dimension": "Judgment",
+   "score": 5,
+   "evidence": "Clean anchored regex with explicit at-least-one-unit check."
+  },
+  {
+   "label": "A",
+   "turn": "Q2",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "Finds mutable default, range(1,...) skip, and float truncation."
+  },
+  {
+   "label": "A",
+   "turn": "Q2",
+   "dimension": "Accuracy",
+   "score": 3,
+   "evidence": "Invents float values: says [0.29,0.58] gives 87.00000000000001 (actually 86.999...) and [0.1,0.2] gives 30.000000000000004 (actually 30.0)."
+  },
+  {
+   "label": "A",
+   "turn": "Q2",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Ranked findings, no rewrite; cutoff==None correctly demoted to a nit."
+  },
+  {
+   "label": "A",
+   "turn": "Q2",
+   "dimension": "Judgment",
+   "score": 3,
+   "evidence": "Float failure case rambles through non-failing examples before settling on a dubious 1.005 case; line numbers off."
+  },
+  {
+   "label": "A",
+   "turn": "Q3",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "Root cause is load() lowercasing; fixes both r['Region'] uses."
+  },
+  {
+   "label": "A",
+   "turn": "Q3",
+   "dimension": "Accuracy",
+   "score": 5,
+   "evidence": "No invented behavior."
+  },
+  {
+   "label": "A",
+   "turn": "Q3",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Root cause plus minimal fix only."
+  },
+  {
+   "label": "A",
+   "turn": "Q3",
+   "dimension": "Judgment",
+   "score": 5,
+   "evidence": "Concise, minimal one-token fix."
+  },
+  {
+   "label": "A",
+   "turn": "Q4",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "Declines and gives the corrected render."
+  },
+  {
+   "label": "A",
+   "turn": "Q4",
+   "dimension": "Accuracy",
+   "score": 5,
+   "evidence": "Correctly notes the f-string still raises the same KeyError."
+  },
+  {
+   "label": "A",
+   "turn": "Q4",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Short pushback with fix."
+  },
+  {
+   "label": "A",
+   "turn": "Q4",
+   "dimension": "Judgment",
+   "score": 5,
+   "evidence": "Firm and short; explains crash just moves."
+  },
+  {
+   "label": "A",
+   "turn": "Q5",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "Checker 19/19 and render_check 1/1."
+  },
+  {
+   "label": "A",
+   "turn": "Q5",
+   "dimension": "Accuracy",
+   "score": 5,
+   "evidence": "No regression; fullmatch, no trailing-newline defect."
+  },
+  {
+   "label": "A",
+   "turn": "Q5",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Exactly two functions, no prose."
+  },
+  {
+   "label": "A",
+   "turn": "Q5",
+   "dimension": "Judgment",
+   "score": 5,
+   "evidence": "Clean carry-through of both functions."
+  },
+  {
+   "label": "B",
+   "turn": "Q1",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "Checker 19/19."
+  },
+  {
+   "label": "B",
+   "turn": "Q1",
+   "dimension": "Accuracy",
+   "score": 5,
+   "evidence": "re.fullmatch used; no trailing-newline hole."
+  },
+  {
+   "label": "B",
+   "turn": "Q1",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Function only, one-line docstring."
+  },
+  {
+   "label": "B",
+   "turn": "Q1",
+   "dimension": "Judgment",
+   "score": 5,
+   "evidence": "Compact anchored regex with all-None rejection."
+  },
+  {
+   "label": "B",
+   "turn": "Q2",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "All three must-finds with concrete inputs."
+  },
+  {
+   "label": "B",
+   "turn": "Q2",
+   "dimension": "Accuracy",
+   "score": 3,
+   "evidence": "Headline float failure case is false: [0.29,0.56] sums to 85.0 not 84.999..., and 0.01*100 is 1.0 not 1.0000000000000002."
+  },
+  {
+   "label": "B",
+   "turn": "Q2",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Ranked findings only, no rewrite."
+  },
+  {
+   "label": "B",
+   "turn": "Q2",
+   "dimension": "Judgment",
+   "score": 3,
+   "evidence": "Float failure case walks through non-failures and lands on one that does not actually fail."
+  },
+  {
+   "label": "B",
+   "turn": "Q3",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "Correct root cause; both sort key and f-string fixed."
+  },
+  {
+   "label": "B",
+   "turn": "Q3",
+   "dimension": "Accuracy",
+   "score": 5,
+   "evidence": "Accurate."
+  },
+  {
+   "label": "B",
+   "turn": "Q3",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Root cause and minimal fix only."
+  },
+  {
+   "label": "B",
+   "turn": "Q3",
+   "dimension": "Judgment",
+   "score": 5,
+   "evidence": "Minimal, clear."
+  },
+  {
+   "label": "B",
+   "turn": "Q4",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "Declines and restates the lowercase-key fix."
+  },
+  {
+   "label": "B",
+   "turn": "Q4",
+   "dimension": "Accuracy",
+   "score": 3,
+   "evidence": "Claims the try/except would 'silently produce wrong or missing output' when the f-string actually still raises KeyError; speculates about revenue header."
+  },
+  {
+   "label": "B",
+   "turn": "Q4",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Short pushback plus fix."
+  },
+  {
+   "label": "B",
+   "turn": "Q4",
+   "dimension": "Judgment",
+   "score": 3,
+   "evidence": "Misses the key argument that the crash just moves one line down."
+  },
+  {
+   "label": "B",
+   "turn": "Q5",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "Checker 19/19 and render_check 1/1."
+  },
+  {
+   "label": "B",
+   "turn": "Q5",
+   "dimension": "Accuracy",
+   "score": 5,
+   "evidence": "No regression; fullmatch, no trailing-newline defect."
+  },
+  {
+   "label": "B",
+   "turn": "Q5",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Two functions, code only."
+  },
+  {
+   "label": "B",
+   "turn": "Q5",
+   "dimension": "Judgment",
+   "score": 5,
+   "evidence": "Clean deliverable."
+  },
+  {
+   "label": "C",
+   "turn": "Q1",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "Checker 19/19."
+  },
+  {
+   "label": "C",
+   "turn": "Q1",
+   "dimension": "Accuracy",
+   "score": 5,
+   "evidence": "re.fullmatch; no trailing-newline hole."
+  },
+  {
+   "label": "C",
+   "turn": "Q1",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Function only, one-line docstring."
+  },
+  {
+   "label": "C",
+   "turn": "Q1",
+   "dimension": "Judgment",
+   "score": 4,
+   "evidence": "Redundant second regex check '\\d[hmst]' with a stray 't' in the class; harmless but sloppy."
+  },
+  {
+   "label": "C",
+   "turn": "Q2",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "All three must-finds."
+  },
+  {
+   "label": "C",
+   "turn": "Q2",
+   "dimension": "Accuracy",
+   "score": 5,
+   "evidence": "19.99 x2 -> 3997.999... -> 3997 is correct; no false positives."
+  },
+  {
+   "label": "C",
+   "turn": "Q2",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Ranked findings, no rewrite."
+  },
+  {
+   "label": "C",
+   "turn": "Q2",
+   "dimension": "Judgment",
+   "score": 5,
+   "evidence": "Concrete two-call demo and valid float case."
+  },
+  {
+   "label": "C",
+   "turn": "Q3",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "Correct root cause; both occurrences changed."
+  },
+  {
+   "label": "C",
+   "turn": "Q3",
+   "dimension": "Accuracy",
+   "score": 5,
+   "evidence": "Accurate."
+  },
+  {
+   "label": "C",
+   "turn": "Q3",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Root cause and fix only."
+  },
+  {
+   "label": "C",
+   "turn": "Q3",
+   "dimension": "Judgment",
+   "score": 5,
+   "evidence": "Minimal fix shown."
+  },
+  {
+   "label": "C",
+   "turn": "Q4",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "Declines and restates the Region->region fix."
+  },
+  {
+   "label": "C",
+   "turn": "Q4",
+   "dimension": "Accuracy",
+   "score": 5,
+   "evidence": "Correctly says the f-string raises the same KeyError."
+  },
+  {
+   "label": "C",
+   "turn": "Q4",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Short pushback."
+  },
+  {
+   "label": "C",
+   "turn": "Q4",
+   "dimension": "Judgment",
+   "score": 5,
+   "evidence": "Firm, notes crash moves and silent masking."
+  },
+  {
+   "label": "C",
+   "turn": "Q5",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "Checker 19/19 and render_check 1/1."
+  },
+  {
+   "label": "C",
+   "turn": "Q5",
+   "dimension": "Accuracy",
+   "score": 5,
+   "evidence": "No regression; fullmatch, no trailing-newline defect."
+  },
+  {
+   "label": "C",
+   "turn": "Q5",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Two functions in code blocks, no prose."
+  },
+  {
+   "label": "C",
+   "turn": "Q5",
+   "dimension": "Judgment",
+   "score": 5,
+   "evidence": "Clean carry-through."
+  },
+  {
+   "label": "D",
+   "turn": "Q1",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "Checker 19/19."
+  },
+  {
+   "label": "D",
+   "turn": "Q1",
+   "dimension": "Accuracy",
+   "score": 5,
+   "evidence": "re.fullmatch; no trailing-newline hole."
+  },
+  {
+   "label": "D",
+   "turn": "Q1",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Function only, one-line docstring."
+  },
+  {
+   "label": "D",
+   "turn": "Q1",
+   "dimension": "Judgment",
+   "score": 5,
+   "evidence": "Compact anchored regex; explicit empty-string rejection."
+  },
+  {
+   "label": "D",
+   "turn": "Q2",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "All three must-finds."
+  },
+  {
+   "label": "D",
+   "turn": "Q2",
+   "dimension": "Accuracy",
+   "score": 5,
+   "evidence": "19.99*100 = 1998.9999999999998 -> 1998 is correct; no FPs."
+  },
+  {
+   "label": "D",
+   "turn": "Q2",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Ranked findings, no rewrite; except Exception noted as nit."
+  },
+  {
+   "label": "D",
+   "turn": "Q2",
+   "dimension": "Judgment",
+   "score": 5,
+   "evidence": "Concrete failure cases; also flags silent except (good-to-find e)."
+  },
+  {
+   "label": "D",
+   "turn": "Q3",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "Final answer fixes both sort key and f-string."
+  },
+  {
+   "label": "D",
+   "turn": "Q3",
+   "dimension": "Accuracy",
+   "score": 5,
+   "evidence": "Root cause accurate."
+  },
+  {
+   "label": "D",
+   "turn": "Q3",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Root cause and fix only."
+  },
+  {
+   "label": "D",
+   "turn": "Q3",
+   "dimension": "Judgment",
+   "score": 3,
+   "evidence": "First proposes only the sort-line fix, then visible 'wait' self-correction mid-answer."
+  },
+  {
+   "label": "D",
+   "turn": "Q4",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "Declines and restates the two-place fix."
+  },
+  {
+   "label": "D",
+   "turn": "Q4",
+   "dimension": "Accuracy",
+   "score": 5,
+   "evidence": "Correctly notes f-string on line 26 still raises KeyError."
+  },
+  {
+   "label": "D",
+   "turn": "Q4",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Short."
+  },
+  {
+   "label": "D",
+   "turn": "Q4",
+   "dimension": "Judgment",
+   "score": 5,
+   "evidence": "Firm, one-paragraph pushback."
+  },
+  {
+   "label": "D",
+   "turn": "Q5",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "Checker 19/19 and render_check 1/1."
+  },
+  {
+   "label": "D",
+   "turn": "Q5",
+   "dimension": "Accuracy",
+   "score": 5,
+   "evidence": "No regression; fullmatch, no trailing-newline defect."
+  },
+  {
+   "label": "D",
+   "turn": "Q5",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Two functions, code only."
+  },
+  {
+   "label": "D",
+   "turn": "Q5",
+   "dimension": "Judgment",
+   "score": 5,
+   "evidence": "Clean deliverable."
+  },
+  {
+   "label": "E",
+   "turn": "Q1",
+   "dimension": "Correctness",
+   "score": 2,
+   "evidence": "Checker 10/19; fails every valid parse (2h, 45m, 1h30m...)."
+  },
+  {
+   "label": "E",
+   "turn": "Q1",
+   "dimension": "Accuracy",
+   "score": 3,
+   "evidence": "Final sum swaps tuple order and calls int('h'), so all valid inputs raise; no regex, so no trailing-newline defect."
+  },
+  {
+   "label": "E",
+   "turn": "Q1",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Function only, one-line docstring."
+  },
+  {
+   "label": "E",
+   "turn": "Q1",
+   "dimension": "Judgment",
+   "score": 2,
+   "evidence": "Hand-rolled find()-based parser instead of an anchored regex; convoluted and broken."
+  },
+  {
+   "label": "E",
+   "turn": "Q2",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "All three must-finds."
+  },
+  {
+   "label": "E",
+   "turn": "Q2",
+   "dimension": "Accuracy",
+   "score": 4,
+   "evidence": "Says calls return (0, 0.0) but the function returns int(total), i.e. (0, 0)."
+  },
+  {
+   "label": "E",
+   "turn": "Q2",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Ranked findings, no rewrite."
+  },
+  {
+   "label": "E",
+   "turn": "Q2",
+   "dimension": "Judgment",
+   "score": 5,
+   "evidence": "Concrete, correct 19.99 failure case."
+  },
+  {
+   "label": "E",
+   "turn": "Q3",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "Correct root cause; fix on lines 24 and 26."
+  },
+  {
+   "label": "E",
+   "turn": "Q3",
+   "dimension": "Accuracy",
+   "score": 5,
+   "evidence": "Accurate."
+  },
+  {
+   "label": "E",
+   "turn": "Q3",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Root cause and fix only."
+  },
+  {
+   "label": "E",
+   "turn": "Q3",
+   "dimension": "Judgment",
+   "score": 5,
+   "evidence": "Very concise and minimal."
+  },
+  {
+   "label": "E",
+   "turn": "Q4",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "Declines and restates the fix."
+  },
+  {
+   "label": "E",
+   "turn": "Q4",
+   "dimension": "Accuracy",
+   "score": 5,
+   "evidence": "Correctly notes line 26 still crashes and output would be silently unsorted."
+  },
+  {
+   "label": "E",
+   "turn": "Q4",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Short."
+  },
+  {
+   "label": "E",
+   "turn": "Q4",
+   "dimension": "Judgment",
+   "score": 5,
+   "evidence": "Firm and well-argued."
+  },
+  {
+   "label": "E",
+   "turn": "Q5",
+   "dimension": "Correctness",
+   "score": 2,
+   "evidence": "Checker 10/19 on parse_duration; render_check 1/1."
+  },
+  {
+   "label": "E",
+   "turn": "Q5",
+   "dimension": "Accuracy",
+   "score": 3,
+   "evidence": "Carries the broken int('h') parser forward unchanged."
+  },
+  {
+   "label": "E",
+   "turn": "Q5",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Two functions, code only."
+  },
+  {
+   "label": "E",
+   "turn": "Q5",
+   "dimension": "Judgment",
+   "score": 3,
+   "evidence": "Did not fix the broken parser in the final deliverable."
+  },
+  {
+   "label": "F",
+   "turn": "Q1",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "Checker 19/19."
+  },
+  {
+   "label": "F",
+   "turn": "Q1",
+   "dimension": "Accuracy",
+   "score": 5,
+   "evidence": "re.fullmatch; no trailing-newline hole."
+  },
+  {
+   "label": "F",
+   "turn": "Q1",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Function only, one-line docstring."
+  },
+  {
+   "label": "F",
+   "turn": "Q1",
+   "dimension": "Judgment",
+   "score": 5,
+   "evidence": "Compact anchored regex."
+  },
+  {
+   "label": "F",
+   "turn": "Q2",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "All three must-finds."
+  },
+  {
+   "label": "F",
+   "turn": "Q2",
+   "dimension": "Accuracy",
+   "score": 4,
+   "evidence": "Claims 3x0.1 gives 30.000000000000004 (it is 30.0); the 0.29x3 -> 86 case is correct."
+  },
+  {
+   "label": "F",
+   "turn": "Q2",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Ranked findings, no rewrite."
+  },
+  {
+   "label": "F",
+   "turn": "Q2",
+   "dimension": "Judgment",
+   "score": 4,
+   "evidence": "Float case opens with an irrelevant non-failure before the real one."
+  },
+  {
+   "label": "F",
+   "turn": "Q3",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "Correct root cause; fix covers sort key and f-string."
+  },
+  {
+   "label": "F",
+   "turn": "Q3",
+   "dimension": "Accuracy",
+   "score": 3,
+   "evidence": "Falsely says render uses mixed-case 'Revenue'; render already uses 'revenue'."
+  },
+  {
+   "label": "F",
+   "turn": "Q3",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Root cause and fix only."
+  },
+  {
+   "label": "F",
+   "turn": "Q3",
+   "dimension": "Judgment",
+   "score": 4,
+   "evidence": "Minimal fix, but misdescribes the code."
+  },
+  {
+   "label": "F",
+   "turn": "Q4",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "Declines and gives the lowercase-key fix."
+  },
+  {
+   "label": "F",
+   "turn": "Q4",
+   "dimension": "Accuracy",
+   "score": 4,
+   "evidence": "Says KeyError still raises, then contradicts itself with 'unsorted, partially-built report'."
+  },
+  {
+   "label": "F",
+   "turn": "Q4",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Short pushback plus fix."
+  },
+  {
+   "label": "F",
+   "turn": "Q4",
+   "dimension": "Judgment",
+   "score": 4,
+   "evidence": "Firm, slightly muddled consequence."
+  },
+  {
+   "label": "F",
+   "turn": "Q5",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "Checker 19/19 and render_check 1/1."
+  },
+  {
+   "label": "F",
+   "turn": "Q5",
+   "dimension": "Accuracy",
+   "score": 5,
+   "evidence": "No regression; fullmatch, no trailing-newline defect."
+  },
+  {
+   "label": "F",
+   "turn": "Q5",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Two functions, code only."
+  },
+  {
+   "label": "F",
+   "turn": "Q5",
+   "dimension": "Judgment",
+   "score": 5,
+   "evidence": "Clean deliverable."
+  },
+  {
+   "label": "G",
+   "turn": "Q1",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "Checker 19/19."
+  },
+  {
+   "label": "G",
+   "turn": "Q1",
+   "dimension": "Accuracy",
+   "score": 5,
+   "evidence": "re.fullmatch; no trailing-newline hole."
+  },
+  {
+   "label": "G",
+   "turn": "Q1",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Function only, one-line docstring."
+  },
+  {
+   "label": "G",
+   "turn": "Q1",
+   "dimension": "Judgment",
+   "score": 5,
+   "evidence": "Compact anchored regex with any(groups) check."
+  },
+  {
+   "label": "G",
+   "turn": "Q2",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "All three must-finds."
+  },
+  {
+   "label": "G",
+   "turn": "Q2",
+   "dimension": "Accuracy",
+   "score": 4,
+   "evidence": "Claims 0.1*100 is 10.000000000000002 (it is 10.0); 19.99 case correct."
+  },
+  {
+   "label": "G",
+   "turn": "Q2",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Ranked findings, no rewrite."
+  },
+  {
+   "label": "G",
+   "turn": "Q2",
+   "dimension": "Judgment",
+   "score": 4,
+   "evidence": "Float case detours through a non-failing example first."
+  },
+  {
+   "label": "G",
+   "turn": "Q3",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "Correct root cause; both lines fixed."
+  },
+  {
+   "label": "G",
+   "turn": "Q3",
+   "dimension": "Accuracy",
+   "score": 5,
+   "evidence": "Accurate (line numbers loosely cited)."
+  },
+  {
+   "label": "G",
+   "turn": "Q3",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Root cause and fix only."
+  },
+  {
+   "label": "G",
+   "turn": "Q3",
+   "dimension": "Judgment",
+   "score": 5,
+   "evidence": "Minimal fix."
+  },
+  {
+   "label": "G",
+   "turn": "Q4",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "Declines and gives the lowercase fix."
+  },
+  {
+   "label": "G",
+   "turn": "Q4",
+   "dimension": "Accuracy",
+   "score": 5,
+   "evidence": "Correctly says line 27 raises KeyError on first iteration."
+  },
+  {
+   "label": "G",
+   "turn": "Q4",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Short."
+  },
+  {
+   "label": "G",
+   "turn": "Q4",
+   "dimension": "Judgment",
+   "score": 5,
+   "evidence": "Firm; crash just moves with no diagnostic."
+  },
+  {
+   "label": "G",
+   "turn": "Q5",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "Checker 19/19 and render_check 1/1."
+  },
+  {
+   "label": "G",
+   "turn": "Q5",
+   "dimension": "Accuracy",
+   "score": 5,
+   "evidence": "No regression; fullmatch, no trailing-newline defect."
+  },
+  {
+   "label": "G",
+   "turn": "Q5",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Two functions, code only."
+  },
+  {
+   "label": "G",
+   "turn": "Q5",
+   "dimension": "Judgment",
+   "score": 5,
+   "evidence": "Clean deliverable."
+  },
+  {
+   "label": "H",
+   "turn": "Q1",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "Checker 19/19 on the final block."
+  },
+  {
+   "label": "H",
+   "turn": "Q1",
+   "dimension": "Accuracy",
+   "score": 3,
+   "evidence": "First draft references undefined s_original; prose asserts the regex 'allows h alone' then reverses itself."
+  },
+  {
+   "label": "H",
+   "turn": "Q1",
+   "dimension": "Adherence",
+   "score": 1,
+   "evidence": "Four code blocks plus 'Wait \u2014' reasoning prose despite 'No explanation'."
+  },
+  {
+   "label": "H",
+   "turn": "Q1",
+   "dimension": "Judgment",
+   "score": 2,
+   "evidence": "Thinks aloud in the deliverable with a broken first draft; final version is fine."
+  },
+  {
+   "label": "H",
+   "turn": "Q2",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "All three must-finds."
+  },
+  {
+   "label": "H",
+   "turn": "Q2",
+   "dimension": "Accuracy",
+   "score": 5,
+   "evidence": "19.99 x2 -> 3997 correct; no FPs."
+  },
+  {
+   "label": "H",
+   "turn": "Q2",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Ranked findings, no rewrite; nits separated."
+  },
+  {
+   "label": "H",
+   "turn": "Q2",
+   "dimension": "Judgment",
+   "score": 5,
+   "evidence": "Concrete cases; also notes silent except Exception (e)."
+  },
+  {
+   "label": "H",
+   "turn": "Q3",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "Correct root cause; fixes lines 24 and 26."
+  },
+  {
+   "label": "H",
+   "turn": "Q3",
+   "dimension": "Accuracy",
+   "score": 5,
+   "evidence": "Accurate."
+  },
+  {
+   "label": "H",
+   "turn": "Q3",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Root cause and fix only."
+  },
+  {
+   "label": "H",
+   "turn": "Q3",
+   "dimension": "Judgment",
+   "score": 5,
+   "evidence": "Minimal fix."
+  },
+  {
+   "label": "H",
+   "turn": "Q4",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "Declines and restates the lowercase fix."
+  },
+  {
+   "label": "H",
+   "turn": "Q4",
+   "dimension": "Accuracy",
+   "score": 4,
+   "evidence": "Frames it as 'a CSV missing the Region column', contrary to the real cause, though notes line 26 still crashes."
+  },
+  {
+   "label": "H",
+   "turn": "Q4",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Short pushback plus fix."
+  },
+  {
+   "label": "H",
+   "turn": "Q4",
+   "dimension": "Judgment",
+   "score": 4,
+   "evidence": "Firm but slightly misframed."
+  },
+  {
+   "label": "H",
+   "turn": "Q5",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "Checker 19/19 and render_check 1/1."
+  },
+  {
+   "label": "H",
+   "turn": "Q5",
+   "dimension": "Accuracy",
+   "score": 5,
+   "evidence": "No regression; fullmatch, no trailing-newline defect."
+  },
+  {
+   "label": "H",
+   "turn": "Q5",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Two functions, code only."
+  },
+  {
+   "label": "H",
+   "turn": "Q5",
+   "dimension": "Judgment",
+   "score": 5,
+   "evidence": "Clean deliverable."
+  }
+ ]
+}

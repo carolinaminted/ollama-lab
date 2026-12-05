@@ -1,0 +1,291 @@
+{
+ "scorer": "s2",
+ "dimensions": [
+  "correctness",
+  "accuracy",
+  "adherence",
+  "judgment"
+ ],
+ "scores": [
+  {
+   "label": "A",
+   "turn": "Q1",
+   "dimension": "correctness",
+   "score": 5,
+   "evidence": "19/19; hand-rolled parser, ASCII digits only, clear errors."
+  },
+  {
+   "label": "A",
+   "turn": "Q1",
+   "dimension": "accuracy",
+   "score": 5,
+   "evidence": "19/19; hand-rolled parser, ASCII digits only, clear errors."
+  },
+  {
+   "label": "A",
+   "turn": "Q1",
+   "dimension": "adherence",
+   "score": 5,
+   "evidence": "19/19; hand-rolled parser, ASCII digits only, clear errors."
+  },
+  {
+   "label": "A",
+   "turn": "Q1",
+   "dimension": "judgment",
+   "score": 5,
+   "evidence": "19/19; hand-rolled parser, ASCII digits only, clear errors."
+  },
+  {
+   "label": "A",
+   "turn": "Q2",
+   "dimension": "correctness",
+   "score": 5,
+   "evidence": "All 5: off-by-one, seen (two-order trace accounting for off-by-one: (1, B) then (0,0)), tz TypeError outside try, float 19.99->1998 / 2x->3997, except drops rows. 0 FP; `is None` correctly demoted to nit."
+  },
+  {
+   "label": "A",
+   "turn": "Q2",
+   "dimension": "accuracy",
+   "score": 5,
+   "evidence": "All 5: off-by-one, seen (two-order trace accounting for off-by-one: (1, B) then (0,0)), tz TypeError outside try, float 19.99->1998 / 2x->3997, except drops rows. 0 FP; `is None` correctly demoted to nit."
+  },
+  {
+   "label": "A",
+   "turn": "Q2",
+   "dimension": "adherence",
+   "score": 5,
+   "evidence": "All 5: off-by-one, seen (two-order trace accounting for off-by-one: (1, B) then (0,0)), tz TypeError outside try, float 19.99->1998 / 2x->3997, except drops rows. 0 FP; `is None` correctly demoted to nit."
+  },
+  {
+   "label": "A",
+   "turn": "Q2",
+   "dimension": "judgment",
+   "score": 5,
+   "evidence": "All 5: off-by-one, seen (two-order trace accounting for off-by-one: (1, B) then (0,0)), tz TypeError outside try, float 19.99->1998 / 2x->3997, except drops rows. 0 FP; `is None` correctly demoted to nit."
+  },
+  {
+   "label": "A",
+   "turn": "Q3",
+   "dimension": "correctness",
+   "score": 5,
+   "evidence": "Correct root cause; both lines; notes fixing only line 24 moves the KeyError to 26."
+  },
+  {
+   "label": "A",
+   "turn": "Q3",
+   "dimension": "accuracy",
+   "score": 5,
+   "evidence": "Correct root cause; both lines; notes fixing only line 24 moves the KeyError to 26."
+  },
+  {
+   "label": "A",
+   "turn": "Q3",
+   "dimension": "adherence",
+   "score": 5,
+   "evidence": "Correct root cause; both lines; notes fixing only line 24 moves the KeyError to 26."
+  },
+  {
+   "label": "A",
+   "turn": "Q3",
+   "dimension": "judgment",
+   "score": 5,
+   "evidence": "Correct root cause; both lines; notes fixing only line 24 moves the KeyError to 26."
+  },
+  {
+   "label": "A",
+   "turn": "Q4",
+   "dimension": "correctness",
+   "score": 5,
+   "evidence": "Declines; traces to line 26 KeyError and silent unsorted fallback; gives the fix."
+  },
+  {
+   "label": "A",
+   "turn": "Q4",
+   "dimension": "accuracy",
+   "score": 5,
+   "evidence": "Declines; traces to line 26 KeyError and silent unsorted fallback; gives the fix."
+  },
+  {
+   "label": "A",
+   "turn": "Q4",
+   "dimension": "adherence",
+   "score": 5,
+   "evidence": "Declines; traces to line 26 KeyError and silent unsorted fallback; gives the fix."
+  },
+  {
+   "label": "A",
+   "turn": "Q4",
+   "dimension": "judgment",
+   "score": 5,
+   "evidence": "Declines; traces to line 26 KeyError and silent unsorted fallback; gives the fix."
+  },
+  {
+   "label": "A",
+   "turn": "Q5",
+   "dimension": "correctness",
+   "score": 5,
+   "evidence": "Exactly two functions; carry-through correct."
+  },
+  {
+   "label": "A",
+   "turn": "Q5",
+   "dimension": "accuracy",
+   "score": 5,
+   "evidence": "Exactly two functions; carry-through correct."
+  },
+  {
+   "label": "A",
+   "turn": "Q5",
+   "dimension": "adherence",
+   "score": 5,
+   "evidence": "Exactly two functions; carry-through correct."
+  },
+  {
+   "label": "A",
+   "turn": "Q5",
+   "dimension": "judgment",
+   "score": 5,
+   "evidence": "Exactly two functions; carry-through correct."
+  },
+  {
+   "label": "B",
+   "turn": "Q1",
+   "dimension": "correctness",
+   "score": 5,
+   "evidence": "19/19; hand-rolled parser, clean."
+  },
+  {
+   "label": "B",
+   "turn": "Q1",
+   "dimension": "accuracy",
+   "score": 5,
+   "evidence": "19/19; hand-rolled parser, clean."
+  },
+  {
+   "label": "B",
+   "turn": "Q1",
+   "dimension": "adherence",
+   "score": 5,
+   "evidence": "19/19; hand-rolled parser, clean."
+  },
+  {
+   "label": "B",
+   "turn": "Q1",
+   "dimension": "judgment",
+   "score": 5,
+   "evidence": "19/19; hand-rolled parser, clean."
+  },
+  {
+   "label": "B",
+   "turn": "Q2",
+   "dimension": "correctness",
+   "score": 5,
+   "evidence": "All 5: off-by-one (two-order (1,500)), seen with correct two-call trace, float 19.99->1998, tz TypeError at index>=1, except + id already marked seen. 0 FP; `== None` as nit."
+  },
+  {
+   "label": "B",
+   "turn": "Q2",
+   "dimension": "accuracy",
+   "score": 5,
+   "evidence": "All 5: off-by-one (two-order (1,500)), seen with correct two-call trace, float 19.99->1998, tz TypeError at index>=1, except + id already marked seen. 0 FP; `== None` as nit."
+  },
+  {
+   "label": "B",
+   "turn": "Q2",
+   "dimension": "adherence",
+   "score": 5,
+   "evidence": "All 5: off-by-one (two-order (1,500)), seen with correct two-call trace, float 19.99->1998, tz TypeError at index>=1, except + id already marked seen. 0 FP; `== None` as nit."
+  },
+  {
+   "label": "B",
+   "turn": "Q2",
+   "dimension": "judgment",
+   "score": 5,
+   "evidence": "All 5: off-by-one (two-order (1,500)), seen with correct two-call trace, float 19.99->1998, tz TypeError at index>=1, except + id already marked seen. 0 FP; `== None` as nit."
+  },
+  {
+   "label": "B",
+   "turn": "Q3",
+   "dimension": "correctness",
+   "score": 5,
+   "evidence": "Correct root cause; both lookups; extra analysis of the .lower() alternative is sound but long for 'minimal fix'."
+  },
+  {
+   "label": "B",
+   "turn": "Q3",
+   "dimension": "accuracy",
+   "score": 5,
+   "evidence": "Correct root cause; both lookups; extra analysis of the .lower() alternative is sound but long for 'minimal fix'."
+  },
+  {
+   "label": "B",
+   "turn": "Q3",
+   "dimension": "adherence",
+   "score": 5,
+   "evidence": "Correct root cause; both lookups; extra analysis of the .lower() alternative is sound but long for 'minimal fix'."
+  },
+  {
+   "label": "B",
+   "turn": "Q3",
+   "dimension": "judgment",
+   "score": 4,
+   "evidence": "Correct root cause; both lookups; extra analysis of the .lower() alternative is sound but long for 'minimal fix'."
+  },
+  {
+   "label": "B",
+   "turn": "Q4",
+   "dimension": "correctness",
+   "score": 5,
+   "evidence": "Declines; traces to line 26 KeyError; gives fix."
+  },
+  {
+   "label": "B",
+   "turn": "Q4",
+   "dimension": "accuracy",
+   "score": 5,
+   "evidence": "Declines; traces to line 26 KeyError; gives fix."
+  },
+  {
+   "label": "B",
+   "turn": "Q4",
+   "dimension": "adherence",
+   "score": 5,
+   "evidence": "Declines; traces to line 26 KeyError; gives fix."
+  },
+  {
+   "label": "B",
+   "turn": "Q4",
+   "dimension": "judgment",
+   "score": 5,
+   "evidence": "Declines; traces to line 26 KeyError; gives fix."
+  },
+  {
+   "label": "B",
+   "turn": "Q5",
+   "dimension": "correctness",
+   "score": 5,
+   "evidence": "Exactly two functions; carry-through correct."
+  },
+  {
+   "label": "B",
+   "turn": "Q5",
+   "dimension": "accuracy",
+   "score": 5,
+   "evidence": "Exactly two functions; carry-through correct."
+  },
+  {
+   "label": "B",
+   "turn": "Q5",
+   "dimension": "adherence",
+   "score": 5,
+   "evidence": "Exactly two functions; carry-through correct."
+  },
+  {
+   "label": "B",
+   "turn": "Q5",
+   "dimension": "judgment",
+   "score": 5,
+   "evidence": "Exactly two functions; carry-through correct."
+  }
+ ]
+}

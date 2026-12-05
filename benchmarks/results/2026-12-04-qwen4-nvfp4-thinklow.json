@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-04",
+  "ollama": "0.40.21",
+  "think": "low",
+  "prompts": "/Users/jhh/Codebase/jhh-ai/ollama/benchmarks/prompts/speed-v1.md",
+  "contaminated": [],
+  "results": [
+    {
+      "model": "qwen4:35b-a3b-nvfp4",
+      "load_s": 0.0,
+      "runner": "mlx",
+      "quant": "",
+      "mem_gb": 26.2,
+      "gpu_pct": 100,
+      "ctx": 65536,
+      "gen_tok_s": 94.7,
+      "long_prompt_tok_s": 2748.9,
+      "turns": [
+        {
+          "turn": "Q1",
+          "prompt_tokens": 33,
+          "prompt_tok_s": 15.4,
+          "out_tokens": 70,
+          "gen_tok_s": 68.9,
+          "ttft_s": 2.15,
+          "thinking_chars": 111
+        },
+        {
+          "turn": "Q2",
+          "prompt_tokens": 48,
+          "prompt_tok_s": 170.9,
+          "out_tokens": 925,
+          "gen_tok_s": 104.8,
+          "ttft_s": 0.28,
+          "thinking_chars": 1730
+        },
+        {
+          "turn": "Q3",
+          "prompt_tokens": 41877,
+          "prompt_tok_s": 2748.9,
+          "out_tokens": 659,
+          "gen_tok_s": 110.3,
+          "ttft_s": 15.24,
+          "thinking_chars": 925
+        }
+      ],
+      "error": null,
+      "intruders": []
+    }
+  ]
+}

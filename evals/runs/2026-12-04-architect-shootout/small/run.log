@@ -1,0 +1,49 @@
+[A] architect-qwen4-noprompt run 2
+    Q1: 2562 tok, 103.2 tok/s, 27.15s
+    Q2: 5020 tok, 101.2 tok/s, 50.01s
+    Q3: 3120 tok, 102.8 tok/s, 31.03s
+    Q4: 7350 tok, 106.8 tok/s, 69.58s
+    Q5: 4523 tok, 101.8 tok/s, 45.85s
+[B] architect-qwen4 run 1
+    Q1: 2376 tok, 102.1 tok/s, 24.95s
+    Q2: 4809 tok, 103.2 tok/s, 46.86s
+    Q3: 4516 tok, 106.6 tok/s, 42.78s
+    Q4: 2360 tok, 104.6 tok/s, 23.04s
+    Q5: 3728 tok, 102.2 tok/s, 36.89s
+[C] architect-high-slow run 2
+    Q1: 3133 tok, 35.3 tok/s, 93.77s
+    Q2: 4403 tok, 37.1 tok/s, 123.32s
+    Q3: 3888 tok, 37.9 tok/s, 106.21s
+    Q4: 1545 tok, 36.8 tok/s, 48.56s
+    Q5: 3403 tok, 38.0 tok/s, 91.59s
+[D] architect-low-fast run 2
+    Q1: 1800 tok, 120.8 tok/s, 18.98s
+    Q2: 2469 tok, 108.3 tok/s, 23.19s
+    Q3: 2135 tok, 118.8 tok/s, 18.4s
+    Q4: 1412 tok, 111.4 tok/s, 12.96s
+    Q5: 2459 tok, 113.8 tok/s, 21.88s
+[E] architect-qwen4-noprompt run 1
+    Q1: 2594 tok, 104.6 tok/s, 28.23s
+    Q2: 4937 tok, 101.6 tok/s, 48.91s
+    Q3: 5399 tok, 104.9 tok/s, 51.97s
+    Q4: 7882 tok, 110.3 tok/s, 71.91s
+    Q5: 5817 tok, 102.3 tok/s, 57.97s
+[F] architect-qwen4 run 2
+    Q1: 2023 tok, 105.0 tok/s, 22.12s
+    Q2: 4080 tok, 104.0 tok/s, 39.49s
+    Q3: 2968 tok, 108.4 tok/s, 27.76s
+    Q4: 1663 tok, 106.1 tok/s, 16.04s
+    Q5: 5375 tok, 104.5 tok/s, 51.74s
+[G] architect-low-fast run 1
+    Q1: 1895 tok, 121.8 tok/s, 17.9s
+    Q2: 3028 tok, 116.3 tok/s, 26.44s
+    Q3: 2063 tok, 119.2 tok/s, 17.73s
+    Q4: 1213 tok, 108.1 tok/s, 11.55s
+    Q5: 2142 tok, 122.3 tok/s, 17.77s
+[H] architect-high-slow run 1
+    Q1: 2898 tok, 37.1 tok/s, 83.18s
+    Q2: 4491 tok, 38.3 tok/s, 121.18s
+    Q3: 2031 tok, 41.8 tok/s, 53.08s
+    Q4: 2230 tok, 39.6 tok/s, 59.45s
+    Q5: 3336 tok, 39.7 tok/s, 86.51s
+wrote 8 transcripts to /private/tmp/claude-501/s/870564682301/scratchpad/arch-shootout/small/transcripts; mapping in evals/.mappings/architect-shootout-2026-12-04-small.json

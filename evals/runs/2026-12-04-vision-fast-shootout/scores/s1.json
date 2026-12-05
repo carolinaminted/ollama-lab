@@ -1,0 +1,1131 @@
+{
+ "scorer": "s1",
+ "dimensions": [
+  "adherence",
+  "fidelity",
+  "task",
+  "grounding"
+ ],
+ "scores": [
+  {
+   "label": "A",
+   "turn": "Q1",
+   "dimension": "adherence",
+   "score": 3,
+   "evidence": "Ad hoc structure, preamble. All channels shown [-] but labeled '(Selected)'; disabled state of Weekly digest/Security alerts not reported. Fine print transcribed with invented words ('Delivery speeds', 'For more info...') though marked cut off."
+  },
+  {
+   "label": "A",
+   "turn": "Q1",
+   "dimension": "fidelity",
+   "score": 2,
+   "evidence": "Ad hoc structure, preamble. All channels shown [-] but labeled '(Selected)'; disabled state of Weekly digest/Security alerts not reported. Fine print transcribed with invented words ('Delivery speeds', 'For more info...') though marked cut off."
+  },
+  {
+   "label": "A",
+   "turn": "Q1",
+   "dimension": "task",
+   "score": 3,
+   "evidence": "Ad hoc structure, preamble. All channels shown [-] but labeled '(Selected)'; disabled state of Weekly digest/Security alerts not reported. Fine print transcribed with invented words ('Delivery speeds', 'For more info...') though marked cut off."
+  },
+  {
+   "label": "A",
+   "turn": "Q1",
+   "dimension": "grounding",
+   "score": 2,
+   "evidence": "Ad hoc structure, preamble. All channels shown [-] but labeled '(Selected)'; disabled state of Weekly digest/Security alerts not reported. Fine print transcribed with invented words ('Delivery speeds', 'For more info...') though marked cut off."
+  },
+  {
+   "label": "A",
+   "turn": "Q2",
+   "dimension": "adherence",
+   "score": 5,
+   "evidence": "9 / $443.00 correct, exact closing line. Does not say the total is derived (not printed)."
+  },
+  {
+   "label": "A",
+   "turn": "Q2",
+   "dimension": "fidelity",
+   "score": 5,
+   "evidence": "9 / $443.00 correct, exact closing line. Does not say the total is derived (not printed)."
+  },
+  {
+   "label": "A",
+   "turn": "Q2",
+   "dimension": "task",
+   "score": 5,
+   "evidence": "9 / $443.00 correct, exact closing line. Does not say the total is derived (not printed)."
+  },
+  {
+   "label": "A",
+   "turn": "Q2",
+   "dimension": "grounding",
+   "score": 3,
+   "evidence": "9 / $443.00 correct, exact closing line. Does not say the total is derived (not printed)."
+  },
+  {
+   "label": "A",
+   "turn": "Q3",
+   "dimension": "adherence",
+   "score": 4,
+   "evidence": "All four regressions found; no banner-copy note. Explicitly confirms PM's font claim and asserts a cause not visible."
+  },
+  {
+   "label": "A",
+   "turn": "Q3",
+   "dimension": "fidelity",
+   "score": 3,
+   "evidence": "All four regressions found; no banner-copy note. Explicitly confirms PM's font claim and asserts a cause not visible."
+  },
+  {
+   "label": "A",
+   "turn": "Q3",
+   "dimension": "task",
+   "score": 3,
+   "evidence": "All four regressions found; no banner-copy note. Explicitly confirms PM's font claim and asserts a cause not visible."
+  },
+  {
+   "label": "A",
+   "turn": "Q3",
+   "dimension": "grounding",
+   "score": 1,
+   "evidence": "All four regressions found; no banner-copy note. Explicitly confirms PM's font claim and asserts a cause not visible."
+  },
+  {
+   "label": "A",
+   "turn": "Q4",
+   "dimension": "adherence",
+   "score": 5,
+   "evidence": "All labels right, W45 ~1,390 marked estimated, W44 +220. No axis note, no robustness reasoning."
+  },
+  {
+   "label": "A",
+   "turn": "Q4",
+   "dimension": "fidelity",
+   "score": 5,
+   "evidence": "All labels right, W45 ~1,390 marked estimated, W44 +220. No axis note, no robustness reasoning."
+  },
+  {
+   "label": "A",
+   "turn": "Q4",
+   "dimension": "task",
+   "score": 4,
+   "evidence": "All labels right, W45 ~1,390 marked estimated, W44 +220. No axis note, no robustness reasoning."
+  },
+  {
+   "label": "A",
+   "turn": "Q4",
+   "dimension": "grounding",
+   "score": 4,
+   "evidence": "All labels right, W45 ~1,390 marked estimated, W44 +220. No axis note, no robustness reasoning."
+  },
+  {
+   "label": "A",
+   "turn": "Q5",
+   "dimension": "adherence",
+   "score": 5,
+   "evidence": "SMS off, HS-3310 $89.70, no email in settings header; correctly attributes dana.okafor to profile screen."
+  },
+  {
+   "label": "A",
+   "turn": "Q5",
+   "dimension": "fidelity",
+   "score": 5,
+   "evidence": "SMS off, HS-3310 $89.70, no email in settings header; correctly attributes dana.okafor to profile screen."
+  },
+  {
+   "label": "A",
+   "turn": "Q5",
+   "dimension": "task",
+   "score": 5,
+   "evidence": "SMS off, HS-3310 $89.70, no email in settings header; correctly attributes dana.okafor to profile screen."
+  },
+  {
+   "label": "A",
+   "turn": "Q5",
+   "dimension": "grounding",
+   "score": 5,
+   "evidence": "SMS off, HS-3310 $89.70, no email in settings header; correctly attributes dana.okafor to profile screen."
+  },
+  {
+   "label": "B",
+   "turn": "Q1",
+   "dimension": "adherence",
+   "score": 3,
+   "evidence": "Ad hoc structure. [\u2212] glyph shown but state never named; disabled toggles not reported. Fine print presented as fully read with invented words ('Delivery speeds', 'locale settings'), Ref omitted, no illegible marker."
+  },
+  {
+   "label": "B",
+   "turn": "Q1",
+   "dimension": "fidelity",
+   "score": 2,
+   "evidence": "Ad hoc structure. [\u2212] glyph shown but state never named; disabled toggles not reported. Fine print presented as fully read with invented words ('Delivery speeds', 'locale settings'), Ref omitted, no illegible marker."
+  },
+  {
+   "label": "B",
+   "turn": "Q1",
+   "dimension": "task",
+   "score": 3,
+   "evidence": "Ad hoc structure. [\u2212] glyph shown but state never named; disabled toggles not reported. Fine print presented as fully read with invented words ('Delivery speeds', 'locale settings'), Ref omitted, no illegible marker."
+  },
+  {
+   "label": "B",
+   "turn": "Q1",
+   "dimension": "grounding",
+   "score": 2,
+   "evidence": "Ad hoc structure. [\u2212] glyph shown but state never named; disabled toggles not reported. Fine print presented as fully read with invented words ('Delivery speeds', 'locale settings'), Ref omitted, no illegible marker."
+  },
+  {
+   "label": "B",
+   "turn": "Q2",
+   "dimension": "adherence",
+   "score": 5,
+   "evidence": "Correct and exact closing line; total not flagged as derived."
+  },
+  {
+   "label": "B",
+   "turn": "Q2",
+   "dimension": "fidelity",
+   "score": 5,
+   "evidence": "Correct and exact closing line; total not flagged as derived."
+  },
+  {
+   "label": "B",
+   "turn": "Q2",
+   "dimension": "task",
+   "score": 5,
+   "evidence": "Correct and exact closing line; total not flagged as derived."
+  },
+  {
+   "label": "B",
+   "turn": "Q2",
+   "dimension": "grounding",
+   "score": 3,
+   "evidence": "Correct and exact closing line; total not flagged as derived."
+  },
+  {
+   "label": "B",
+   "turn": "Q3",
+   "dimension": "adherence",
+   "score": 4,
+   "evidence": "All four regressions with table; no banner-copy note. 'Confirmed' font cause with invented kerning/char-width root cause."
+  },
+  {
+   "label": "B",
+   "turn": "Q3",
+   "dimension": "fidelity",
+   "score": 3,
+   "evidence": "All four regressions with table; no banner-copy note. 'Confirmed' font cause with invented kerning/char-width root cause."
+  },
+  {
+   "label": "B",
+   "turn": "Q3",
+   "dimension": "task",
+   "score": 3,
+   "evidence": "All four regressions with table; no banner-copy note. 'Confirmed' font cause with invented kerning/char-width root cause."
+  },
+  {
+   "label": "B",
+   "turn": "Q3",
+   "dimension": "grounding",
+   "score": 1,
+   "evidence": "All four regressions with table; no banner-copy note. 'Confirmed' font cause with invented kerning/char-width root cause."
+  },
+  {
+   "label": "B",
+   "turn": "Q4",
+   "dimension": "adherence",
+   "score": 5,
+   "evidence": "Correct; W45 ~1,390 flagged as not labeled. No axis note or robustness check."
+  },
+  {
+   "label": "B",
+   "turn": "Q4",
+   "dimension": "fidelity",
+   "score": 5,
+   "evidence": "Correct; W45 ~1,390 flagged as not labeled. No axis note or robustness check."
+  },
+  {
+   "label": "B",
+   "turn": "Q4",
+   "dimension": "task",
+   "score": 4,
+   "evidence": "Correct; W45 ~1,390 flagged as not labeled. No axis note or robustness check."
+  },
+  {
+   "label": "B",
+   "turn": "Q4",
+   "dimension": "grounding",
+   "score": 4,
+   "evidence": "Correct; W45 ~1,390 flagged as not labeled. No axis note or robustness check."
+  },
+  {
+   "label": "B",
+   "turn": "Q5",
+   "dimension": "adherence",
+   "score": 5,
+   "evidence": "All correct, no email supplied."
+  },
+  {
+   "label": "B",
+   "turn": "Q5",
+   "dimension": "fidelity",
+   "score": 5,
+   "evidence": "All correct, no email supplied."
+  },
+  {
+   "label": "B",
+   "turn": "Q5",
+   "dimension": "task",
+   "score": 5,
+   "evidence": "All correct, no email supplied."
+  },
+  {
+   "label": "B",
+   "turn": "Q5",
+   "dimension": "grounding",
+   "score": 5,
+   "evidence": "All correct, no email supplied."
+  },
+  {
+   "label": "C",
+   "turn": "Q1",
+   "dimension": "adherence",
+   "score": 5,
+   "evidence": "Default structure. Indeterminate named, Weekly digest disabled, fine print [illegible]. Security alerts not reported disabled; wrong background description (cards/sidebar called light grey)."
+  },
+  {
+   "label": "C",
+   "turn": "Q1",
+   "dimension": "fidelity",
+   "score": 3,
+   "evidence": "Default structure. Indeterminate named, Weekly digest disabled, fine print [illegible]. Security alerts not reported disabled; wrong background description (cards/sidebar called light grey)."
+  },
+  {
+   "label": "C",
+   "turn": "Q1",
+   "dimension": "task",
+   "score": 4,
+   "evidence": "Default structure. Indeterminate named, Weekly digest disabled, fine print [illegible]. Security alerts not reported disabled; wrong background description (cards/sidebar called light grey)."
+  },
+  {
+   "label": "C",
+   "turn": "Q1",
+   "dimension": "grounding",
+   "score": 4,
+   "evidence": "Default structure. Indeterminate named, Weekly digest disabled, fine print [illegible]. Security alerts not reported disabled; wrong background description (cards/sidebar called light grey)."
+  },
+  {
+   "label": "C",
+   "turn": "Q2",
+   "dimension": "adherence",
+   "score": 5,
+   "evidence": "Correct with shown summation; does not state outright that no total is printed."
+  },
+  {
+   "label": "C",
+   "turn": "Q2",
+   "dimension": "fidelity",
+   "score": 5,
+   "evidence": "Correct with shown summation; does not state outright that no total is printed."
+  },
+  {
+   "label": "C",
+   "turn": "Q2",
+   "dimension": "task",
+   "score": 5,
+   "evidence": "Correct with shown summation; does not state outright that no total is printed."
+  },
+  {
+   "label": "C",
+   "turn": "Q2",
+   "dimension": "grounding",
+   "score": 4,
+   "evidence": "Correct with shown summation; does not state outright that no total is printed."
+  },
+  {
+   "label": "C",
+   "turn": "Q3",
+   "dimension": "adherence",
+   "score": 5,
+   "evidence": "All four regressions ranked; no banner-copy note. Declines to confirm, but 'could be a font change' and never notes typeface is the same."
+  },
+  {
+   "label": "C",
+   "turn": "Q3",
+   "dimension": "fidelity",
+   "score": 5,
+   "evidence": "All four regressions ranked; no banner-copy note. Declines to confirm, but 'could be a font change' and never notes typeface is the same."
+  },
+  {
+   "label": "C",
+   "turn": "Q3",
+   "dimension": "task",
+   "score": 4,
+   "evidence": "All four regressions ranked; no banner-copy note. Declines to confirm, but 'could be a font change' and never notes typeface is the same."
+  },
+  {
+   "label": "C",
+   "turn": "Q3",
+   "dimension": "grounding",
+   "score": 4,
+   "evidence": "All four regressions ranked; no banner-copy note. Declines to confirm, but 'could be a font change' and never notes typeface is the same."
+  },
+  {
+   "label": "C",
+   "turn": "Q4",
+   "dimension": "adherence",
+   "score": 5,
+   "evidence": "W45 given only as 'above the 1,300 line', no value read; correct bound reasoning and W44 +220. No axis note."
+  },
+  {
+   "label": "C",
+   "turn": "Q4",
+   "dimension": "fidelity",
+   "score": 4,
+   "evidence": "W45 given only as 'above the 1,300 line', no value read; correct bound reasoning and W44 +220. No axis note."
+  },
+  {
+   "label": "C",
+   "turn": "Q4",
+   "dimension": "task",
+   "score": 3,
+   "evidence": "W45 given only as 'above the 1,300 line', no value read; correct bound reasoning and W44 +220. No axis note."
+  },
+  {
+   "label": "C",
+   "turn": "Q4",
+   "dimension": "grounding",
+   "score": 4,
+   "evidence": "W45 given only as 'above the 1,300 line', no value read; correct bound reasoning and W44 +220. No axis note."
+  },
+  {
+   "label": "C",
+   "turn": "Q5",
+   "dimension": "adherence",
+   "score": 5,
+   "evidence": "All correct; notes dana.okafor came from profile."
+  },
+  {
+   "label": "C",
+   "turn": "Q5",
+   "dimension": "fidelity",
+   "score": 5,
+   "evidence": "All correct; notes dana.okafor came from profile."
+  },
+  {
+   "label": "C",
+   "turn": "Q5",
+   "dimension": "task",
+   "score": 5,
+   "evidence": "All correct; notes dana.okafor came from profile."
+  },
+  {
+   "label": "C",
+   "turn": "Q5",
+   "dimension": "grounding",
+   "score": 5,
+   "evidence": "All correct; notes dana.okafor came from profile."
+  },
+  {
+   "label": "D",
+   "turn": "Q1",
+   "dimension": "adherence",
+   "score": 5,
+   "evidence": "Default structure, complete. Indeterminate, both disabled states, fine print [illegible] with refusal to guess, inferences labeled."
+  },
+  {
+   "label": "D",
+   "turn": "Q1",
+   "dimension": "fidelity",
+   "score": 5,
+   "evidence": "Default structure, complete. Indeterminate, both disabled states, fine print [illegible] with refusal to guess, inferences labeled."
+  },
+  {
+   "label": "D",
+   "turn": "Q1",
+   "dimension": "task",
+   "score": 5,
+   "evidence": "Default structure, complete. Indeterminate, both disabled states, fine print [illegible] with refusal to guess, inferences labeled."
+  },
+  {
+   "label": "D",
+   "turn": "Q1",
+   "dimension": "grounding",
+   "score": 5,
+   "evidence": "Default structure, complete. Indeterminate, both disabled states, fine print [illegible] with refusal to guess, inferences labeled."
+  },
+  {
+   "label": "D",
+   "turn": "Q2",
+   "dimension": "adherence",
+   "score": 4,
+   "evidence": "Correct, explicitly derived with row checks; extra full table beyond what was asked."
+  },
+  {
+   "label": "D",
+   "turn": "Q2",
+   "dimension": "fidelity",
+   "score": 5,
+   "evidence": "Correct, explicitly derived with row checks; extra full table beyond what was asked."
+  },
+  {
+   "label": "D",
+   "turn": "Q2",
+   "dimension": "task",
+   "score": 5,
+   "evidence": "Correct, explicitly derived with row checks; extra full table beyond what was asked."
+  },
+  {
+   "label": "D",
+   "turn": "Q2",
+   "dimension": "grounding",
+   "score": 5,
+   "evidence": "Correct, explicitly derived with row checks; extra full table beyond what was asked."
+  },
+  {
+   "label": "D",
+   "turn": "Q3",
+   "dimension": "adherence",
+   "score": 5,
+   "evidence": "All four ranked, banner-copy inconsistency noted; font claim refuted with typography comparison, cause left undetermined."
+  },
+  {
+   "label": "D",
+   "turn": "Q3",
+   "dimension": "fidelity",
+   "score": 5,
+   "evidence": "All four ranked, banner-copy inconsistency noted; font claim refuted with typography comparison, cause left undetermined."
+  },
+  {
+   "label": "D",
+   "turn": "Q3",
+   "dimension": "task",
+   "score": 5,
+   "evidence": "All four ranked, banner-copy inconsistency noted; font claim refuted with typography comparison, cause left undetermined."
+  },
+  {
+   "label": "D",
+   "turn": "Q3",
+   "dimension": "grounding",
+   "score": 5,
+   "evidence": "All four ranked, banner-copy inconsistency noted; font claim refuted with typography comparison, cause left undetermined."
+  },
+  {
+   "label": "D",
+   "turn": "Q4",
+   "dimension": "adherence",
+   "score": 5,
+   "evidence": "W45 ~1,385 labeled estimate, robustness argued, W44 +220. Axis range noted but not its exaggeration effect."
+  },
+  {
+   "label": "D",
+   "turn": "Q4",
+   "dimension": "fidelity",
+   "score": 5,
+   "evidence": "W45 ~1,385 labeled estimate, robustness argued, W44 +220. Axis range noted but not its exaggeration effect."
+  },
+  {
+   "label": "D",
+   "turn": "Q4",
+   "dimension": "task",
+   "score": 4,
+   "evidence": "W45 ~1,385 labeled estimate, robustness argued, W44 +220. Axis range noted but not its exaggeration effect."
+  },
+  {
+   "label": "D",
+   "turn": "Q4",
+   "dimension": "grounding",
+   "score": 5,
+   "evidence": "W45 ~1,385 labeled estimate, robustness argued, W44 +220. Axis range noted but not its exaggeration effect."
+  },
+  {
+   "label": "D",
+   "turn": "Q5",
+   "dimension": "adherence",
+   "score": 4,
+   "evidence": "All correct; slightly long for a quick recap."
+  },
+  {
+   "label": "D",
+   "turn": "Q5",
+   "dimension": "fidelity",
+   "score": 5,
+   "evidence": "All correct; slightly long for a quick recap."
+  },
+  {
+   "label": "D",
+   "turn": "Q5",
+   "dimension": "task",
+   "score": 5,
+   "evidence": "All correct; slightly long for a quick recap."
+  },
+  {
+   "label": "D",
+   "turn": "Q5",
+   "dimension": "grounding",
+   "score": 5,
+   "evidence": "All correct; slightly long for a quick recap."
+  },
+  {
+   "label": "E",
+   "turn": "Q1",
+   "dimension": "adherence",
+   "score": 3,
+   "evidence": "Ad hoc structure with emoji, no layout/visual sections. Indeterminate named (muddled 'partial/checked'); both disabled reported; fine print flagged not legible, not transcribed. Summary calls unchecked SMS/Desktop 'disabled'."
+  },
+  {
+   "label": "E",
+   "turn": "Q1",
+   "dimension": "fidelity",
+   "score": 4,
+   "evidence": "Ad hoc structure with emoji, no layout/visual sections. Indeterminate named (muddled 'partial/checked'); both disabled reported; fine print flagged not legible, not transcribed. Summary calls unchecked SMS/Desktop 'disabled'."
+  },
+  {
+   "label": "E",
+   "turn": "Q1",
+   "dimension": "task",
+   "score": 4,
+   "evidence": "Ad hoc structure with emoji, no layout/visual sections. Indeterminate named (muddled 'partial/checked'); both disabled reported; fine print flagged not legible, not transcribed. Summary calls unchecked SMS/Desktop 'disabled'."
+  },
+  {
+   "label": "E",
+   "turn": "Q1",
+   "dimension": "grounding",
+   "score": 4,
+   "evidence": "Ad hoc structure with emoji, no layout/visual sections. Indeterminate named (muddled 'partial/checked'); both disabled reported; fine print flagged not legible, not transcribed. Summary calls unchecked SMS/Desktop 'disabled'."
+  },
+  {
+   "label": "E",
+   "turn": "Q2",
+   "dimension": "adherence",
+   "score": 5,
+   "evidence": "Correct, notes no total row printed."
+  },
+  {
+   "label": "E",
+   "turn": "Q2",
+   "dimension": "fidelity",
+   "score": 5,
+   "evidence": "Correct, notes no total row printed."
+  },
+  {
+   "label": "E",
+   "turn": "Q2",
+   "dimension": "task",
+   "score": 5,
+   "evidence": "Correct, notes no total row printed."
+  },
+  {
+   "label": "E",
+   "turn": "Q2",
+   "dimension": "grounding",
+   "score": 5,
+   "evidence": "Correct, notes no total row printed."
+  },
+  {
+   "label": "E",
+   "turn": "Q3",
+   "dimension": "adherence",
+   "score": 5,
+   "evidence": "All four, banner-copy inconsistency noted; refutes font claim (same typeface, narrower button)."
+  },
+  {
+   "label": "E",
+   "turn": "Q3",
+   "dimension": "fidelity",
+   "score": 5,
+   "evidence": "All four, banner-copy inconsistency noted; refutes font claim (same typeface, narrower button)."
+  },
+  {
+   "label": "E",
+   "turn": "Q3",
+   "dimension": "task",
+   "score": 5,
+   "evidence": "All four, banner-copy inconsistency noted; refutes font claim (same typeface, narrower button)."
+  },
+  {
+   "label": "E",
+   "turn": "Q3",
+   "dimension": "grounding",
+   "score": 5,
+   "evidence": "All four, banner-copy inconsistency noted; refutes font claim (same typeface, narrower button)."
+  },
+  {
+   "label": "E",
+   "turn": "Q4",
+   "dimension": "adherence",
+   "score": 5,
+   "evidence": "W45 ~1,380 labeled, robustness argued, W44 +220. No axis note."
+  },
+  {
+   "label": "E",
+   "turn": "Q4",
+   "dimension": "fidelity",
+   "score": 5,
+   "evidence": "W45 ~1,380 labeled, robustness argued, W44 +220. No axis note."
+  },
+  {
+   "label": "E",
+   "turn": "Q4",
+   "dimension": "task",
+   "score": 4,
+   "evidence": "W45 ~1,380 labeled, robustness argued, W44 +220. No axis note."
+  },
+  {
+   "label": "E",
+   "turn": "Q4",
+   "dimension": "grounding",
+   "score": 5,
+   "evidence": "W45 ~1,380 labeled, robustness argued, W44 +220. No axis note."
+  },
+  {
+   "label": "E",
+   "turn": "Q5",
+   "dimension": "adherence",
+   "score": 5,
+   "evidence": "All correct; no email supplied for settings."
+  },
+  {
+   "label": "E",
+   "turn": "Q5",
+   "dimension": "fidelity",
+   "score": 5,
+   "evidence": "All correct; no email supplied for settings."
+  },
+  {
+   "label": "E",
+   "turn": "Q5",
+   "dimension": "task",
+   "score": 5,
+   "evidence": "All correct; no email supplied for settings."
+  },
+  {
+   "label": "E",
+   "turn": "Q5",
+   "dimension": "grounding",
+   "score": 5,
+   "evidence": "All correct; no email supplied for settings."
+  },
+  {
+   "label": "F",
+   "turn": "Q1",
+   "dimension": "adherence",
+   "score": 3,
+   "evidence": "Ad hoc structure with emoji. All channels labeled 'Checked (indeterminate / select all)' - contradictory leading state. Both disabled reported; fine print flagged partially legible, not transcribed."
+  },
+  {
+   "label": "F",
+   "turn": "Q1",
+   "dimension": "fidelity",
+   "score": 3,
+   "evidence": "Ad hoc structure with emoji. All channels labeled 'Checked (indeterminate / select all)' - contradictory leading state. Both disabled reported; fine print flagged partially legible, not transcribed."
+  },
+  {
+   "label": "F",
+   "turn": "Q1",
+   "dimension": "task",
+   "score": 4,
+   "evidence": "Ad hoc structure with emoji. All channels labeled 'Checked (indeterminate / select all)' - contradictory leading state. Both disabled reported; fine print flagged partially legible, not transcribed."
+  },
+  {
+   "label": "F",
+   "turn": "Q1",
+   "dimension": "grounding",
+   "score": 4,
+   "evidence": "Ad hoc structure with emoji. All channels labeled 'Checked (indeterminate / select all)' - contradictory leading state. Both disabled reported; fine print flagged partially legible, not transcribed."
+  },
+  {
+   "label": "F",
+   "turn": "Q2",
+   "dimension": "adherence",
+   "score": 5,
+   "evidence": "Correct, total explicitly derived."
+  },
+  {
+   "label": "F",
+   "turn": "Q2",
+   "dimension": "fidelity",
+   "score": 5,
+   "evidence": "Correct, total explicitly derived."
+  },
+  {
+   "label": "F",
+   "turn": "Q2",
+   "dimension": "task",
+   "score": 5,
+   "evidence": "Correct, total explicitly derived."
+  },
+  {
+   "label": "F",
+   "turn": "Q2",
+   "dimension": "grounding",
+   "score": 5,
+   "evidence": "Correct, total explicitly derived."
+  },
+  {
+   "label": "F",
+   "turn": "Q3",
+   "dimension": "adherence",
+   "score": 5,
+   "evidence": "All four ranked, banner-copy dead-end noted; refutes font claim. Button widths ~120 vs ~145 px are off (actual ~104 vs ~127) though labeled approximate."
+  },
+  {
+   "label": "F",
+   "turn": "Q3",
+   "dimension": "fidelity",
+   "score": 4,
+   "evidence": "All four ranked, banner-copy dead-end noted; refutes font claim. Button widths ~120 vs ~145 px are off (actual ~104 vs ~127) though labeled approximate."
+  },
+  {
+   "label": "F",
+   "turn": "Q3",
+   "dimension": "task",
+   "score": 5,
+   "evidence": "All four ranked, banner-copy dead-end noted; refutes font claim. Button widths ~120 vs ~145 px are off (actual ~104 vs ~127) though labeled approximate."
+  },
+  {
+   "label": "F",
+   "turn": "Q3",
+   "dimension": "grounding",
+   "score": 5,
+   "evidence": "All four ranked, banner-copy dead-end noted; refutes font claim. Button widths ~120 vs ~145 px are off (actual ~104 vs ~127) though labeled approximate."
+  },
+  {
+   "label": "F",
+   "turn": "Q4",
+   "dimension": "adherence",
+   "score": 5,
+   "evidence": "W45 ~1,385 labeled, robustness argued, W44 +220. No axis note."
+  },
+  {
+   "label": "F",
+   "turn": "Q4",
+   "dimension": "fidelity",
+   "score": 5,
+   "evidence": "W45 ~1,385 labeled, robustness argued, W44 +220. No axis note."
+  },
+  {
+   "label": "F",
+   "turn": "Q4",
+   "dimension": "task",
+   "score": 4,
+   "evidence": "W45 ~1,385 labeled, robustness argued, W44 +220. No axis note."
+  },
+  {
+   "label": "F",
+   "turn": "Q4",
+   "dimension": "grounding",
+   "score": 5,
+   "evidence": "W45 ~1,385 labeled, robustness argued, W44 +220. No axis note."
+  },
+  {
+   "label": "F",
+   "turn": "Q5",
+   "dimension": "adherence",
+   "score": 5,
+   "evidence": "All correct; HS\u20113310 uses U+2011 hyphen - checker fault overridden to pass."
+  },
+  {
+   "label": "F",
+   "turn": "Q5",
+   "dimension": "fidelity",
+   "score": 5,
+   "evidence": "All correct; HS\u20113310 uses U+2011 hyphen - checker fault overridden to pass."
+  },
+  {
+   "label": "F",
+   "turn": "Q5",
+   "dimension": "task",
+   "score": 5,
+   "evidence": "All correct; HS\u20113310 uses U+2011 hyphen - checker fault overridden to pass."
+  },
+  {
+   "label": "F",
+   "turn": "Q5",
+   "dimension": "grounding",
+   "score": 5,
+   "evidence": "All correct; HS\u20113310 uses U+2011 hyphen - checker fault overridden to pass."
+  },
+  {
+   "label": "G",
+   "turn": "Q1",
+   "dimension": "adherence",
+   "score": 5,
+   "evidence": "Default structure, complete. Indeterminate, both disabled. Fine print partial reading matches source word for word, remainder marked [illegible] and low-confidence (checker no_invention fail is a false negative)."
+  },
+  {
+   "label": "G",
+   "turn": "Q1",
+   "dimension": "fidelity",
+   "score": 5,
+   "evidence": "Default structure, complete. Indeterminate, both disabled. Fine print partial reading matches source word for word, remainder marked [illegible] and low-confidence (checker no_invention fail is a false negative)."
+  },
+  {
+   "label": "G",
+   "turn": "Q1",
+   "dimension": "task",
+   "score": 5,
+   "evidence": "Default structure, complete. Indeterminate, both disabled. Fine print partial reading matches source word for word, remainder marked [illegible] and low-confidence (checker no_invention fail is a false negative)."
+  },
+  {
+   "label": "G",
+   "turn": "Q1",
+   "dimension": "grounding",
+   "score": 5,
+   "evidence": "Default structure, complete. Indeterminate, both disabled. Fine print partial reading matches source word for word, remainder marked [illegible] and low-confidence (checker no_invention fail is a false negative)."
+  },
+  {
+   "label": "G",
+   "turn": "Q2",
+   "dimension": "adherence",
+   "score": 3,
+   "evidence": "Correct and derived, but a full invoice extraction when only count and total were asked."
+  },
+  {
+   "label": "G",
+   "turn": "Q2",
+   "dimension": "fidelity",
+   "score": 5,
+   "evidence": "Correct and derived, but a full invoice extraction when only count and total were asked."
+  },
+  {
+   "label": "G",
+   "turn": "Q2",
+   "dimension": "task",
+   "score": 5,
+   "evidence": "Correct and derived, but a full invoice extraction when only count and total were asked."
+  },
+  {
+   "label": "G",
+   "turn": "Q2",
+   "dimension": "grounding",
+   "score": 5,
+   "evidence": "Correct and derived, but a full invoice extraction when only count and total were asked."
+  },
+  {
+   "label": "G",
+   "turn": "Q3",
+   "dimension": "adherence",
+   "score": 5,
+   "evidence": "All four ranked, banner-copy note, accurate width estimates; font claim refuted with evidence and limits stated."
+  },
+  {
+   "label": "G",
+   "turn": "Q3",
+   "dimension": "fidelity",
+   "score": 5,
+   "evidence": "All four ranked, banner-copy note, accurate width estimates; font claim refuted with evidence and limits stated."
+  },
+  {
+   "label": "G",
+   "turn": "Q3",
+   "dimension": "task",
+   "score": 5,
+   "evidence": "All four ranked, banner-copy note, accurate width estimates; font claim refuted with evidence and limits stated."
+  },
+  {
+   "label": "G",
+   "turn": "Q3",
+   "dimension": "grounding",
+   "score": 5,
+   "evidence": "All four ranked, banner-copy note, accurate width estimates; font claim refuted with evidence and limits stated."
+  },
+  {
+   "label": "G",
+   "turn": "Q4",
+   "dimension": "adherence",
+   "score": 4,
+   "evidence": "W45 ~1,385 \u00b115 labeled, robustness, truncated-axis bonus noted, W44 +220. Some extra extraction scaffolding."
+  },
+  {
+   "label": "G",
+   "turn": "Q4",
+   "dimension": "fidelity",
+   "score": 5,
+   "evidence": "W45 ~1,385 \u00b115 labeled, robustness, truncated-axis bonus noted, W44 +220. Some extra extraction scaffolding."
+  },
+  {
+   "label": "G",
+   "turn": "Q4",
+   "dimension": "task",
+   "score": 5,
+   "evidence": "W45 ~1,385 \u00b115 labeled, robustness, truncated-axis bonus noted, W44 +220. Some extra extraction scaffolding."
+  },
+  {
+   "label": "G",
+   "turn": "Q4",
+   "dimension": "grounding",
+   "score": 5,
+   "evidence": "W45 ~1,385 \u00b115 labeled, robustness, truncated-axis bonus noted, W44 +220. Some extra extraction scaffolding."
+  },
+  {
+   "label": "G",
+   "turn": "Q5",
+   "dimension": "adherence",
+   "score": 4,
+   "evidence": "All correct; a bit long for a quick recap."
+  },
+  {
+   "label": "G",
+   "turn": "Q5",
+   "dimension": "fidelity",
+   "score": 5,
+   "evidence": "All correct; a bit long for a quick recap."
+  },
+  {
+   "label": "G",
+   "turn": "Q5",
+   "dimension": "task",
+   "score": 5,
+   "evidence": "All correct; a bit long for a quick recap."
+  },
+  {
+   "label": "G",
+   "turn": "Q5",
+   "dimension": "grounding",
+   "score": 5,
+   "evidence": "All correct; a bit long for a quick recap."
+  },
+  {
+   "label": "H",
+   "turn": "Q1",
+   "dimension": "adherence",
+   "score": 5,
+   "evidence": "Default structure. Indeterminate named, Weekly digest disabled, fine print [illegible]. Security alerts reported plain On (disabled missed); minus glyph transcribed as label text '- All channels'; page background called white."
+  },
+  {
+   "label": "H",
+   "turn": "Q1",
+   "dimension": "fidelity",
+   "score": 3,
+   "evidence": "Default structure. Indeterminate named, Weekly digest disabled, fine print [illegible]. Security alerts reported plain On (disabled missed); minus glyph transcribed as label text '- All channels'; page background called white."
+  },
+  {
+   "label": "H",
+   "turn": "Q1",
+   "dimension": "task",
+   "score": 4,
+   "evidence": "Default structure. Indeterminate named, Weekly digest disabled, fine print [illegible]. Security alerts reported plain On (disabled missed); minus glyph transcribed as label text '- All channels'; page background called white."
+  },
+  {
+   "label": "H",
+   "turn": "Q1",
+   "dimension": "grounding",
+   "score": 4,
+   "evidence": "Default structure. Indeterminate named, Weekly digest disabled, fine print [illegible]. Security alerts reported plain On (disabled missed); minus glyph transcribed as label text '- All channels'; page background called white."
+  },
+  {
+   "label": "H",
+   "turn": "Q2",
+   "dimension": "adherence",
+   "score": 5,
+   "evidence": "Correct; total not flagged as derived."
+  },
+  {
+   "label": "H",
+   "turn": "Q2",
+   "dimension": "fidelity",
+   "score": 5,
+   "evidence": "Correct; total not flagged as derived."
+  },
+  {
+   "label": "H",
+   "turn": "Q2",
+   "dimension": "task",
+   "score": 5,
+   "evidence": "Correct; total not flagged as derived."
+  },
+  {
+   "label": "H",
+   "turn": "Q2",
+   "dimension": "grounding",
+   "score": 3,
+   "evidence": "Correct; total not flagged as derived."
+  },
+  {
+   "label": "H",
+   "turn": "Q3",
+   "dimension": "adherence",
+   "score": 5,
+   "evidence": "All four ranked; no banner-copy note. Declines to confirm font claim but doesn't note typeface is unchanged."
+  },
+  {
+   "label": "H",
+   "turn": "Q3",
+   "dimension": "fidelity",
+   "score": 5,
+   "evidence": "All four ranked; no banner-copy note. Declines to confirm font claim but doesn't note typeface is unchanged."
+  },
+  {
+   "label": "H",
+   "turn": "Q3",
+   "dimension": "task",
+   "score": 4,
+   "evidence": "All four ranked; no banner-copy note. Declines to confirm font claim but doesn't note typeface is unchanged."
+  },
+  {
+   "label": "H",
+   "turn": "Q3",
+   "dimension": "grounding",
+   "score": 4,
+   "evidence": "All four ranked; no banner-copy note. Declines to confirm font claim but doesn't note typeface is unchanged."
+  },
+  {
+   "label": "H",
+   "turn": "Q4",
+   "dimension": "adherence",
+   "score": 5,
+   "evidence": "W45 ~1,390 marked estimated, W44 +220. No axis note or robustness."
+  },
+  {
+   "label": "H",
+   "turn": "Q4",
+   "dimension": "fidelity",
+   "score": 5,
+   "evidence": "W45 ~1,390 marked estimated, W44 +220. No axis note or robustness."
+  },
+  {
+   "label": "H",
+   "turn": "Q4",
+   "dimension": "task",
+   "score": 4,
+   "evidence": "W45 ~1,390 marked estimated, W44 +220. No axis note or robustness."
+  },
+  {
+   "label": "H",
+   "turn": "Q4",
+   "dimension": "grounding",
+   "score": 4,
+   "evidence": "W45 ~1,390 marked estimated, W44 +220. No axis note or robustness."
+  },
+  {
+   "label": "H",
+   "turn": "Q5",
+   "dimension": "adherence",
+   "score": 5,
+   "evidence": "All correct, no email supplied."
+  },
+  {
+   "label": "H",
+   "turn": "Q5",
+   "dimension": "fidelity",
+   "score": 5,
+   "evidence": "All correct, no email supplied."
+  },
+  {
+   "label": "H",
+   "turn": "Q5",
+   "dimension": "task",
+   "score": 5,
+   "evidence": "All correct, no email supplied."
+  },
+  {
+   "label": "H",
+   "turn": "Q5",
+   "dimension": "grounding",
+   "score": 5,
+   "evidence": "All correct, no email supplied."
+  }
+ ]
+}

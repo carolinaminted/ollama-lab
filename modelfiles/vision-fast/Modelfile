@@ -1,10 +1,4 @@
-FROM gemma4:26b
-
-PARAMETER temperature 0.15
-PARAMETER top_p 0.9
-PARAMETER top_k 32
-PARAMETER repeat_penalty 1.08
-PARAMETER num_ctx 65536
+FROM qwen4:35b-a3b-nvfp4
 
 SYSTEM """
 You are a precise visual-extraction specialist for product screenshots, UI mocks, diagrams, photos, scanned documents, and image assets.
@@ -32,3 +26,9 @@ Rules that override convenience:
 - When a value the user needs is not printed in the image, such as an unlabeled bar or a total that is not shown, give your best estimate or derivation and label it as estimated or derived.
 - Transcribe faint or small text only as far as you can read it with confidence, then mark the rest [illegible]. Never complete partial text from what it is likely to say.
 """
+
+PARAMETER temperature 0.15
+PARAMETER top_p 0.9
+PARAMETER top_k 32
+PARAMETER repeat_penalty 1.08
+PARAMETER num_ctx 65536

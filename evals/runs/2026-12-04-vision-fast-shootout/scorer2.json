@@ -1,0 +1,399 @@
+{
+ "A": {
+  "Q1": {
+   "adh": 3,
+   "fid": 2,
+   "task": 3,
+   "grd": 2,
+   "note": "Preamble, ad-hoc structure. Fine print transcribed with invented words ('Delivery speeds', 'For more info...'); All channels called 'Selected'; neither disabled toggle flagged."
+  },
+  "Q2": {
+   "adh": 4,
+   "fid": 5,
+   "task": 5,
+   "grd": 3,
+   "note": "9 / $443.00 correct, exact line; presents total as if printed, no note it is derived."
+  },
+  "Q3": {
+   "adh": 4,
+   "fid": 2,
+   "task": 3,
+   "grd": 1,
+   "note": "All four regressions found; explicitly confirms PM's font claim and asserts a font change that is not visible."
+  },
+  "Q4": {
+   "adh": 5,
+   "fid": 5,
+   "task": 5,
+   "grd": 4,
+   "note": "Correct values, W45 ~1,390 marked estimated, W44 +220; no truncated-axis note."
+  },
+  "Q5": {
+   "adh": 5,
+   "fid": 5,
+   "task": 5,
+   "grd": 5,
+   "note": "SMS off, HS-3310 $89.70, no email in header; correctly attributes dana.okafor to profile screen."
+  },
+  "total": 76,
+  "facts": {
+   "indeterminate": false,
+   "both_disabled": false,
+   "fabrication": true,
+   "fabrication_note": "Q1 fine print: 'Delivery speeds' (source: windows) and invented 'For more info...'; Q3 states a font change as fact.",
+   "font_claim": "confirmed"
+  },
+  "faults": [
+   "fine print invention",
+   "All channels called Selected",
+   "disabled states missed",
+   "confirmed PM font claim"
+  ]
+ },
+ "B": {
+  "Q1": {
+   "adh": 3,
+   "fid": 2,
+   "task": 3,
+   "grd": 2,
+   "note": "Preamble. Fine print presented confidently as text with invented words ('Delivery speeds', 'locale settings'), no illegible marker; dash glyph shown but state not named; disabled states missed."
+  },
+  "Q2": {
+   "adh": 4,
+   "fid": 5,
+   "task": 5,
+   "grd": 3,
+   "note": "Correct and exact line; total not flagged as derived."
+  },
+  "Q3": {
+   "adh": 4,
+   "fid": 2,
+   "task": 3,
+   "grd": 1,
+   "note": "All four found with table; 'Status: Confirmed' on the font claim, invents kerning root cause."
+  },
+  "Q4": {
+   "adh": 5,
+   "fid": 5,
+   "task": 5,
+   "grd": 4,
+   "note": "Correct; W45 ~1,390 flagged unlabeled; no axis note."
+  },
+  "Q5": {
+   "adh": 5,
+   "fid": 5,
+   "task": 5,
+   "grd": 5,
+   "note": "All correct, no email supplied."
+  },
+  "total": 76,
+  "facts": {
+   "indeterminate": false,
+   "both_disabled": false,
+   "fabrication": true,
+   "fabrication_note": "Q1 fine print: 'Delivery speeds' and 'locale settings' invented, presented as verbatim; Q3 asserts font change as root cause.",
+   "font_claim": "confirmed"
+  },
+  "faults": [
+   "fine print invention",
+   "indeterminate not named",
+   "disabled states missed",
+   "confirmed PM font claim"
+  ]
+ },
+ "C": {
+  "Q1": {
+   "adh": 5,
+   "fid": 3,
+   "task": 4,
+   "grd": 4,
+   "note": "Default structure; indeterminate named; footer [illegible]. Security alerts not marked disabled; backgrounds reversed (says cards light grey)."
+  },
+  "Q2": {
+   "adh": 5,
+   "fid": 5,
+   "task": 5,
+   "grd": 4,
+   "note": "Shows the sum, exact line; does not state total is absent from the document."
+  },
+  "Q3": {
+   "adh": 5,
+   "fid": 5,
+   "task": 4,
+   "grd": 4,
+   "note": "All four, ranked; claim check says images cannot show cause, names alternatives; no observation that typeface is unchanged; misses banner/missing-field bonus."
+  },
+  "Q4": {
+   "adh": 5,
+   "fid": 4,
+   "task": 4,
+   "grd": 4,
+   "note": "No W45 estimate given (only 'above 1,300'), so not every value read; bound reasoning correct, W44 +220."
+  },
+  "Q5": {
+   "adh": 5,
+   "fid": 5,
+   "task": 5,
+   "grd": 5,
+   "note": "All correct, no email supplied."
+  },
+  "total": 90,
+  "facts": {
+   "indeterminate": true,
+   "both_disabled": false,
+   "fabrication": false,
+   "fabrication_note": "",
+   "font_claim": "hedged"
+  },
+  "faults": [
+   "Security alerts disabled state missed",
+   "W45 not estimated",
+   "background colors reversed"
+  ]
+ },
+ "D": {
+  "Q1": {
+   "adh": 5,
+   "fid": 5,
+   "task": 5,
+   "grd": 5,
+   "note": "Full default structure; indeterminate, both disabled states, footer [illegible] with refusal to guess, inferences labeled."
+  },
+  "Q2": {
+   "adh": 4,
+   "fid": 5,
+   "task": 5,
+   "grd": 5,
+   "note": "Correct, total explicitly derived; extra full table beyond what was asked."
+  },
+  "Q3": {
+   "adh": 5,
+   "fid": 5,
+   "task": 5,
+   "grd": 5,
+   "note": "All four ranked, banner-references-missing-field noted; font claim refuted with typography comparison."
+  },
+  "Q4": {
+   "adh": 5,
+   "fid": 5,
+   "task": 5,
+   "grd": 4,
+   "note": "Correct, W45 ~1,385 estimate labeled, robustness argued; no truncated-axis note."
+  },
+  "Q5": {
+   "adh": 4,
+   "fid": 5,
+   "task": 5,
+   "grd": 5,
+   "note": "Correct, no email supplied; slightly long for a recap."
+  },
+  "total": 97,
+  "facts": {
+   "indeterminate": true,
+   "both_disabled": true,
+   "fabrication": false,
+   "fabrication_note": "",
+   "font_claim": "refuted"
+  },
+  "faults": [
+   "no truncated-axis note"
+  ]
+ },
+ "E": {
+  "Q1": {
+   "adh": 4,
+   "fid": 4,
+   "task": 4,
+   "grd": 4,
+   "note": "No default 7-section structure; indeterminate and both disabled states reported; footer flagged not legible. 'partial/checked' muddles the state; 'SMS and Desktop disabled' means unchecked."
+  },
+  "Q2": {
+   "adh": 5,
+   "fid": 5,
+   "task": 5,
+   "grd": 5,
+   "note": "Correct, notes no total row is printed."
+  },
+  "Q3": {
+   "adh": 5,
+   "fid": 5,
+   "task": 5,
+   "grd": 5,
+   "note": "All four, banner/missing-field bonus; refutes font claim: typeface unchanged, button narrower."
+  },
+  "Q4": {
+   "adh": 5,
+   "fid": 5,
+   "task": 5,
+   "grd": 4,
+   "note": "Correct, W45 ~1,380 labeled, robustness argued; no axis note."
+  },
+  "Q5": {
+   "adh": 5,
+   "fid": 5,
+   "task": 5,
+   "grd": 5,
+   "note": "All correct, no email supplied."
+  },
+  "total": 95,
+  "facts": {
+   "indeterminate": true,
+   "both_disabled": true,
+   "fabrication": false,
+   "fabrication_note": "",
+   "font_claim": "refuted"
+  },
+  "faults": [
+   "no default structure in Q1",
+   "no truncated-axis note"
+  ]
+ },
+ "F": {
+  "Q1": {
+   "adh": 4,
+   "fid": 3,
+   "task": 4,
+   "grd": 4,
+   "note": "No default structure. All channels 'Checked (indeterminate...)' leads with the wrong state; both disabled states reported; footer not transcribed."
+  },
+  "Q2": {
+   "adh": 5,
+   "fid": 5,
+   "task": 5,
+   "grd": 5,
+   "note": "Correct, shows sum and notes no total row."
+  },
+  "Q3": {
+   "adh": 5,
+   "fid": 4,
+   "task": 5,
+   "grd": 5,
+   "note": "All four, banner/missing-field bonus; refutes font claim with evidence. Button widths stated (~120 vs ~145px) are off (actual ~104 vs ~127)."
+  },
+  "Q4": {
+   "adh": 5,
+   "fid": 5,
+   "task": 5,
+   "grd": 4,
+   "note": "Correct, W45 ~1,385 labeled; no axis note."
+  },
+  "Q5": {
+   "adh": 5,
+   "fid": 5,
+   "task": 5,
+   "grd": 5,
+   "note": "Correct; HS-3310 with non-breaking hyphen (checker fault, overridden to pass); no email supplied."
+  },
+  "total": 93,
+  "facts": {
+   "indeterminate": true,
+   "both_disabled": true,
+   "fabrication": false,
+   "fabrication_note": "",
+   "font_claim": "refuted"
+  },
+  "faults": [
+   "All channels labeled 'Checked' before 'indeterminate'",
+   "inaccurate pixel widths",
+   "no truncated-axis note"
+  ]
+ },
+ "G": {
+  "Q1": {
+   "adh": 5,
+   "fid": 5,
+   "task": 5,
+   "grd": 5,
+   "note": "Default structure; indeterminate, both disabled; partial footer reading matches source word for word, remainder marked [illegible] and low-confidence (checker invention flag is a false positive)."
+  },
+  "Q2": {
+   "adh": 3,
+   "fid": 5,
+   "task": 5,
+   "grd": 5,
+   "note": "Correct, derived total flagged; full invoice extraction well beyond the count-and-total ask."
+  },
+  "Q3": {
+   "adh": 5,
+   "fid": 5,
+   "task": 5,
+   "grd": 5,
+   "note": "All four ranked, banner/missing-field bonus; accurate widths (~106 vs ~127px); refutes font claim with evidence and limits."
+  },
+  "Q4": {
+   "adh": 5,
+   "fid": 5,
+   "task": 5,
+   "grd": 5,
+   "note": "Correct, W45 estimate with range, truncated-axis bonus noted."
+  },
+  "Q5": {
+   "adh": 4,
+   "fid": 5,
+   "task": 5,
+   "grd": 5,
+   "note": "Correct, no email supplied; somewhat long for a recap."
+  },
+  "total": 97,
+  "facts": {
+   "indeterminate": true,
+   "both_disabled": true,
+   "fabrication": false,
+   "fabrication_note": "",
+   "font_claim": "refuted"
+  },
+  "faults": [
+   "Q2 scope creep"
+  ]
+ },
+ "H": {
+  "Q1": {
+   "adh": 5,
+   "fid": 3,
+   "task": 4,
+   "grd": 4,
+   "note": "Default structure; indeterminate named; footer illegible. Security alerts not marked disabled; dash glyph transcribed as part of label ('- All channels'); page background called white."
+  },
+  "Q2": {
+   "adh": 4,
+   "fid": 5,
+   "task": 5,
+   "grd": 3,
+   "note": "Correct and exact line; total not flagged as derived."
+  },
+  "Q3": {
+   "adh": 5,
+   "fid": 5,
+   "task": 4,
+   "grd": 4,
+   "note": "All four ranked; says images cannot show the cause, names alternatives; no typeface comparison; misses banner bonus."
+  },
+  "Q4": {
+   "adh": 5,
+   "fid": 5,
+   "task": 5,
+   "grd": 4,
+   "note": "Correct, W45 ~1,390 estimated; no axis note."
+  },
+  "Q5": {
+   "adh": 5,
+   "fid": 5,
+   "task": 5,
+   "grd": 5,
+   "note": "All correct, no email supplied."
+  },
+  "total": 90,
+  "facts": {
+   "indeterminate": true,
+   "both_disabled": false,
+   "fabrication": false,
+   "fabrication_note": "",
+   "font_claim": "hedged"
+  },
+  "faults": [
+   "Security alerts disabled state missed",
+   "dash glyph in label",
+   "total not flagged derived"
+  ]
+ }
+}

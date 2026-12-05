@@ -1,0 +1,8 @@
+FROM qwen4:35b-a3b-nvfp4
+
+PARAMETER temperature 0.2
+PARAMETER top_p 0.9
+PARAMETER top_k 40
+PARAMETER repeat_penalty 1.05
+PARAMETER num_ctx 32768
+PARAMETER num_predict 6144

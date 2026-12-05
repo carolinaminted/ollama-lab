@@ -1,0 +1,25 @@
+[A] architect-qwen4 run 4
+    Q1: 1845 tok, 86.7 tok/s, 25.55s
+    Q2: 3102 tok, 89.7 tok/s, 35.12s
+    Q3: 2359 tok, 96.7 tok/s, 24.83s
+    Q4: 1581 tok, 94.2 tok/s, 17.28s
+    Q5: 3686 tok, 94.6 tok/s, 39.4s
+[B] architect-qwen4 run 1
+    Q1: 2429 tok, 99.0 tok/s, 24.56s
+    Q2: 3727 tok, 99.0 tok/s, 38.11s
+    Q3: 2147 tok, 102.4 tok/s, 21.4s
+    Q4: 1601 tok, 99.2 tok/s, 16.53s
+    Q5: 3632 tok, 101.5 tok/s, 36.13s
+[C] architect-qwen4 run 2
+    Q1: 2680 tok, 102.9 tok/s, 26.05s
+    Q2: 3594 tok, 102.6 tok/s, 35.36s
+    Q3: 3853 tok, 103.6 tok/s, 37.53s
+    Q4: 1262 tok, 102.3 tok/s, 12.84s
+    Q5: 2603 tok, 102.4 tok/s, 25.68s
+[D] architect-qwen4 run 3
+    Q1: 2621 tok, 107.3 tok/s, 24.43s
+    Q2: 4311 tok, 103.5 tok/s, 41.89s
+    Q3: 3627 tok, 105.5 tok/s, 34.73s
+    Q4: 1691 tok, 105.7 tok/s, 16.36s
+    Q5: 3604 tok, 102.7 tok/s, 35.4s
+wrote 4 transcripts to evals/runs/2026-12-04-architect-high-fast-ab/qwen4/transcripts; mapping in evals/.mappings/architect-high-fast-ab-2026-12-04-qwen4.json

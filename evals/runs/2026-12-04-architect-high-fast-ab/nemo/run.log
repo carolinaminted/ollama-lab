@@ -1,0 +1,25 @@
+[A] architect-high-fast run 2
+    Q1: 2920 tok, 61.3 tok/s, 63.12s
+    Q2: 4905 tok, 55.1 tok/s, 89.97s
+    Q3: 2637 tok, 61.8 tok/s, 43.8s
+    Q4: 1448 tok, 58.9 tok/s, 25.45s
+    Q5: 2670 tok, 58.4 tok/s, 46.36s
+[B] architect-high-fast run 3
+    Q1: 2157 tok, 54.5 tok/s, 39.61s
+    Q2: 3823 tok, 56.9 tok/s, 68.45s
+    Q3: 2957 tok, 61.5 tok/s, 49.0s
+    Q4: 1899 tok, 56.9 tok/s, 34.11s
+    Q5: 3182 tok, 53.7 tok/s, 59.79s
+[C] architect-high-fast run 4
+    Q1: 4611 tok, 60.9 tok/s, 75.67s
+    Q2: 3113 tok, 52.8 tok/s, 59.99s
+    Q3: 2619 tok, 60.4 tok/s, 44.09s
+    Q4: 1921 tok, 59.5 tok/s, 33.05s
+    Q5: 2463 tok, 54.6 tok/s, 45.72s
+[D] architect-high-fast run 1
+    Q1: 3541 tok, 58.1 tok/s, 60.96s
+    Q2: 4948 tok, 55.7 tok/s, 89.99s
+    Q3: 2542 tok, 60.7 tok/s, 42.59s
+    Q4: 1695 tok, 55.1 tok/s, 31.43s
+    Q5: 2766 tok, 56.8 tok/s, 49.25s
+wrote 4 transcripts to evals/runs/2026-12-04-architect-high-fast-ab/nemo/transcripts; mapping in evals/.mappings/architect-high-fast-ab-2026-12-04-nemo.json

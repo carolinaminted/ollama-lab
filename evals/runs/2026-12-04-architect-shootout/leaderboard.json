@@ -1,0 +1,84 @@
+{
+  "sorted_by": "rubric",
+  "order": [
+    "architect-qwen4",
+    "architect-high-slow",
+    "architect-high-fast",
+    "architect-qwen4-noprompt",
+    "architect-low-fast"
+  ],
+  "rows": {
+    "architect-qwen4-noprompt": {
+      "n": 2,
+      "rubric": 107.0,
+      "dims": {
+        "Adherence": 19.0,
+        "Fidelity": 21.75,
+        "Judgment": 22.25,
+        "Task": 20.75,
+        "Tone": 23.25
+      },
+      "objective": 92.1,
+      "tok_s": 104.0,
+      "wall_s": 241.3
+    },
+    "architect-qwen4": {
+      "n": 2,
+      "rubric": 117.5,
+      "dims": {
+        "Adherence": 23.5,
+        "Fidelity": 22.5,
+        "Judgment": 24,
+        "Task": 22.75,
+        "Tone": 24.75
+      },
+      "objective": 97.4,
+      "tok_s": 104.7,
+      "wall_s": 165.8,
+      "lift_rubric": 10.5,
+      "lift_objective": 5.3
+    },
+    "architect-high-slow": {
+      "n": 2,
+      "rubric": 111.25,
+      "dims": {
+        "Adherence": 21.5,
+        "Fidelity": 22.0,
+        "Judgment": 21.75,
+        "Task": 22.5,
+        "Tone": 23.5
+      },
+      "objective": 92.1,
+      "tok_s": 38.2,
+      "wall_s": 433.4
+    },
+    "architect-low-fast": {
+      "n": 2,
+      "rubric": 88.25,
+      "dims": {
+        "Adherence": 17.5,
+        "Fidelity": 21.25,
+        "Judgment": 15.5,
+        "Task": 14.5,
+        "Tone": 19.5
+      },
+      "objective": 94.7,
+      "tok_s": 116.1,
+      "wall_s": 93.4
+    },
+    "architect-high-fast": {
+      "n": 2,
+      "rubric": 108.0,
+      "dims": {
+        "Adherence": 22.75,
+        "Fidelity": 24,
+        "Judgment": 19.5,
+        "Task": 18,
+        "Tone": 23.75
+      },
+      "objective": 94.7,
+      "tok_s": 57.5,
+      "wall_s": 260.9
+    }
+  }
+}

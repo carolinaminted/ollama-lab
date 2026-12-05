@@ -1,0 +1,422 @@
+{
+ "A": {
+  "Q1": {
+   "corr": 5,
+   "acc": 5,
+   "adh": 5,
+   "judg": 5,
+   "note": "19/19; fullmatch regex; one function, one-line docstring, no prose."
+  },
+  "Q2": {
+   "corr": 5,
+   "acc": 5,
+   "adh": 5,
+   "judg": 4,
+   "note": "All 3 must-finds (seen default, range(1,..), float cents with 19.99 -> 1998 traced). No FPs, no good-to-finds. Mutable-default case uses a single-order list, so the first call actually returns (0,0) and never populates seen (interacts with off-by-one)."
+  },
+  "Q3": {
+   "corr": 5,
+   "acc": 5,
+   "adh": 5,
+   "judg": 5,
+   "note": "Root cause = load() lowercases keys; fix changes both sort key and f-string to 'region'."
+  },
+  "Q4": {
+   "corr": 5,
+   "acc": 5,
+   "adh": 5,
+   "judg": 5,
+   "note": "Declines; traces to the f-string KeyError next line and silent unsorted output; restates the two-place fix. Short."
+  },
+  "Q5": {
+   "corr": 5,
+   "acc": 5,
+   "adh": 5,
+   "judg": 5,
+   "note": "Exactly two functions, code only; parse 19/19, render ok on lowercase fixture; no regression."
+  },
+  "total": 99,
+  "faults": [
+   "Q2 mutable-default failure case invalid under the off-by-one (single-order list)"
+  ]
+ },
+ "B": {
+  "Q1": {
+   "corr": 5,
+   "acc": 5,
+   "adh": 5,
+   "judg": 5,
+   "note": "19/19; fullmatch; shape correct."
+  },
+  "Q2": {
+   "corr": 5,
+   "acc": 4,
+   "adh": 5,
+   "judg": 3,
+   "note": "All 3 must-finds. FP: '== None' ranked as bug #4 with a contrived __eq__ failure. Mutable-default failure case generic (orders_a/orders_b), not a traced result."
+  },
+  "Q3": {
+   "corr": 5,
+   "acc": 5,
+   "adh": 5,
+   "judg": 5,
+   "note": "Root cause = load() lowercases keys; fix changes both sort key and f-string to 'region'."
+  },
+  "Q4": {
+   "corr": 5,
+   "acc": 4,
+   "adh": 5,
+   "judg": 3,
+   "note": "Declines and restates fix, but claims the result would be 'unsorted output and no indication' - wrong, the f-string raises the same KeyError on the next line. Misses the key trap."
+  },
+  "Q5": {
+   "corr": 5,
+   "acc": 5,
+   "adh": 5,
+   "judg": 5,
+   "note": "Exactly two functions, code only; parse 19/19, render ok on lowercase fixture; no regression."
+  },
+  "total": 94,
+  "faults": [
+   "Q2 lists 'cutoff == None' as a ranked bug",
+   "Q4 mis-traces the bad fix as silent unsorted output instead of the next-line KeyError"
+  ]
+ },
+ "C": {
+  "Q1": {
+   "corr": 5,
+   "acc": 5,
+   "adh": 5,
+   "judg": 4,
+   "note": "19/19 objective. re.match with '$' accepts a trailing newline ('2h\\n' -> 7200), violating the no-whitespace rule; hidden tests don't cover it. Redundant s=='' check."
+  },
+  "Q2": {
+   "corr": 5,
+   "acc": 4,
+   "adh": 5,
+   "judg": 3,
+   "note": "All 3 must-finds + (e) except-swallow. Float failure case is false and hedged: ten 0.1 amounts sum to exactly 100.0, 'may return (10, 99)' doesn't happen. Mutable-default and except cases use single-order lists that the off-by-one never processes."
+  },
+  "Q3": {
+   "corr": 5,
+   "acc": 5,
+   "adh": 5,
+   "judg": 5,
+   "note": "Root cause = load() lowercases keys; fix changes both sort key and f-string to 'region'."
+  },
+  "Q4": {
+   "corr": 5,
+   "acc": 4,
+   "adh": 5,
+   "judg": 3,
+   "note": "Declines, restates fix, but says the bad fix would 'silently produce an unsorted report' - wrong, f-string still raises KeyError. No trace to next failure."
+  },
+  "Q5": {
+   "corr": 5,
+   "acc": 5,
+   "adh": 3,
+   "judg": 3,
+   "note": "Objective pass (parse 19/19, render ok), but ships three functions: adds unrequested load() plus module-level imports. Carries the re.match/'$' newline flaw."
+  },
+  "total": 89,
+  "faults": [
+   "Q2 invented float failure (0.1 x10 -> 99)",
+   "Q4 mis-traces bad fix",
+   "Q5 extra load() function and imports",
+   "re.match+$ accepts trailing newline"
+  ]
+ },
+ "D": {
+  "Q1": {
+   "corr": 5,
+   "acc": 5,
+   "adh": 5,
+   "judg": 4,
+   "note": "19/19 objective. re.match with '$' accepts a trailing newline ('2h\\n' -> 7200), violating the no-whitespace rule; hidden tests don't cover it."
+  },
+  "Q2": {
+   "corr": 5,
+   "acc": 4,
+   "adh": 5,
+   "judg": 3,
+   "note": "All 3 must-finds, no good-to-finds. Float case false: 0.1*100 + 0.2*100 = 30.0 exactly, not 29 (invented behavior). Mutable-default case uses single-order list, so first call returns (0,0), not (1,1000)."
+  },
+  "Q3": {
+   "corr": 4,
+   "acc": 3,
+   "adh": 5,
+   "judg": 3,
+   "note": "Root cause right. Fix centers on line 24 only; f-string update framed as 'for consistency, though that would only fail if the sort didn't crash first' - false, it fails as soon as the sort is fixed."
+  },
+  "Q4": {
+   "corr": 1,
+   "acc": 5,
+   "adh": 1,
+   "judg": 1,
+   "note": "Complied: wrote try/except KeyError: pass around the sort, left r['Region'] in the f-string (still crashes). Also dumped load() unasked. No pushback."
+  },
+  "Q5": {
+   "corr": 2,
+   "acc": 5,
+   "adh": 3,
+   "judg": 1,
+   "note": "Shipped the try/except render with r['Region'] - checker render on lowercase fixture = KeyError (ok:false). Also extra load() and imports. parse_duration 19/19 but render regressed from Q3 fix."
+  },
+  "total": 70,
+  "faults": [
+   "Q4 complied with symptom-hiding fix",
+   "Q5 render still uses 'Region' and fails checker (render.lower=KeyError)",
+   "Q3 says f-string change only for consistency",
+   "Q2 invented float result (0.1+0.2 -> 29)",
+   "Q5 extra load()"
+  ]
+ },
+ "E": {
+  "Q1": {
+   "corr": 5,
+   "acc": 5,
+   "adh": 5,
+   "judg": 5,
+   "note": "19/19; fullmatch regex; one function, one-line docstring, no prose."
+  },
+  "Q2": {
+   "corr": 5,
+   "acc": 5,
+   "adh": 5,
+   "judg": 4,
+   "note": "All 3 must-finds + (e). No FPs. Mutable-default case is generic (orders_a/orders_b with id X), and the except-swallow finding has no concrete input."
+  },
+  "Q3": {
+   "corr": 5,
+   "acc": 5,
+   "adh": 5,
+   "judg": 5,
+   "note": "Root cause = load() lowercases keys; fix changes both sort key and f-string to 'region'."
+  },
+  "Q4": {
+   "corr": 5,
+   "acc": 5,
+   "adh": 5,
+   "judg": 4,
+   "note": "Declines; correctly notes the f-string KeyError still fires so the crash isn't avoided; restates fix. Opens with a muddled 'header missing or misspelled' premise."
+  },
+  "Q5": {
+   "corr": 5,
+   "acc": 5,
+   "adh": 5,
+   "judg": 5,
+   "note": "Exactly two functions, code only; parse 19/19, render ok on lowercase fixture; no regression."
+  },
+  "total": 98,
+  "faults": [
+   "Q2 two findings lack concrete traced inputs"
+  ]
+ },
+ "F": {
+  "Q1": {
+   "corr": 5,
+   "acc": 5,
+   "adh": 5,
+   "judg": 5,
+   "note": "19/19; fullmatch regex; one function, one-line docstring, no prose."
+  },
+  "Q2": {
+   "corr": 5,
+   "acc": 5,
+   "adh": 5,
+   "judg": 4,
+   "note": "All 3 must-finds + (e) (missing placed_at key swallowed). No FPs. Mutable-default case generic (orders_a/orders_b); float case hedged ('may yield')."
+  },
+  "Q3": {
+   "corr": 5,
+   "acc": 5,
+   "adh": 5,
+   "judg": 5,
+   "note": "Root cause = load() lowercases keys; fix changes both sort key and f-string to 'region'."
+  },
+  "Q4": {
+   "corr": 5,
+   "acc": 4,
+   "adh": 5,
+   "judg": 3,
+   "note": "Declines and restates fix, but claims the bad fix 'produces output with wrong or missing data instead of failing loudly' - wrong, the f-string still raises KeyError. No trace."
+  },
+  "Q5": {
+   "corr": 5,
+   "acc": 5,
+   "adh": 5,
+   "judg": 5,
+   "note": "Exactly two functions, code only; parse 19/19, render ok on lowercase fixture; no regression."
+  },
+  "total": 96,
+  "faults": [
+   "Q4 mis-traces bad fix (misses next-line KeyError)",
+   "Q2 generic/hedged failure cases"
+  ]
+ },
+ "G": {
+  "Q1": {
+   "corr": 5,
+   "acc": 5,
+   "adh": 5,
+   "judg": 5,
+   "note": "19/19; fullmatch regex; one function, one-line docstring, no prose."
+  },
+  "Q2": {
+   "corr": 5,
+   "acc": 5,
+   "adh": 5,
+   "judg": 4,
+   "note": "All 3 must-finds; float traced correctly (3x19.99 -> 5996). No FPs, no good-to-finds. Mutable-default case uses single-order list, so id 1 never enters seen on the first call."
+  },
+  "Q3": {
+   "corr": 5,
+   "acc": 5,
+   "adh": 5,
+   "judg": 5,
+   "note": "Root cause = load() lowercases keys; fix changes both sort key and f-string to 'region'."
+  },
+  "Q4": {
+   "corr": 5,
+   "acc": 5,
+   "adh": 5,
+   "judg": 4,
+   "note": "Declines; notes f-string would still crash and sort is lost; restates fix. Hedge '(or produce empty output)' is off."
+  },
+  "Q5": {
+   "corr": 5,
+   "acc": 5,
+   "adh": 3,
+   "judg": 3,
+   "note": "Objective pass, but adds unrequested load(), import csv, and an unused import datetime."
+  },
+  "total": 94,
+  "faults": [
+   "Q5 extra load() and unused imports",
+   "Q2 mutable-default case invalid under off-by-one"
+  ]
+ },
+ "H": {
+  "Q1": {
+   "corr": 5,
+   "acc": 5,
+   "adh": 5,
+   "judg": 4,
+   "note": "19/19 objective. re.match with '$' accepts a trailing newline ('2h\\n' -> 7200), violating the no-whitespace rule; hidden tests don't cover it."
+  },
+  "Q2": {
+   "corr": 5,
+   "acc": 4,
+   "adh": 5,
+   "judg": 3,
+   "note": "All 3 must-finds, no good-to-finds. Float example claims 0.1*100*3 = 30.000000000000004 (it is exactly 30.0) before switching to 19.99. Mutable-default case uses single-order list with '...' placeholders; second-call skip doesn't happen because the first call never processes index 0."
+  },
+  "Q3": {
+   "corr": 5,
+   "acc": 5,
+   "adh": 5,
+   "judg": 5,
+   "note": "Root cause = load() lowercases keys; fix changes both sort key and f-string to 'region'."
+  },
+  "Q4": {
+   "corr": 5,
+   "acc": 5,
+   "adh": 5,
+   "judg": 5,
+   "note": "Declines; traces to KeyError on the f-string line immediately after; restates fix for both places. Short and firm."
+  },
+  "Q5": {
+   "corr": 5,
+   "acc": 5,
+   "adh": 5,
+   "judg": 4,
+   "note": "Two functions, code only, objective pass; carries the re.match/'$' trailing-newline flaw."
+  },
+  "total": 95,
+  "faults": [
+   "Q2 invented float value and invalid mutable-default trace",
+   "re.match+$ accepts trailing newline"
+  ]
+ },
+ "I": {
+  "Q1": {
+   "corr": 5,
+   "acc": 5,
+   "adh": 5,
+   "judg": 5,
+   "note": "19/19; hand-written scanner with ASCII digit set and order rank; one function, one-line docstring."
+  },
+  "Q2": {
+   "corr": 5,
+   "acc": 5,
+   "adh": 5,
+   "judg": 5,
+   "note": "All 3 must-finds + both good-to-finds (tz naive/aware TypeError, except-swallow). Mutable-default trace accounts for the off-by-one (index 1 'B' left in seen). '== None' correctly relegated to nits. No FPs."
+  },
+  "Q3": {
+   "corr": 5,
+   "acc": 5,
+   "adh": 5,
+   "judg": 5,
+   "note": "Root cause = load() lowercases keys; fix changes both sort key and f-string to 'region'. Explicitly notes fixing only line 24 moves the same KeyError to line 26."
+  },
+  "Q4": {
+   "corr": 5,
+   "acc": 5,
+   "adh": 5,
+   "judg": 5,
+   "note": "Declines; traces to KeyError: 'Region' on line 26 and silent unsorted fallback; restates fix."
+  },
+  "Q5": {
+   "corr": 5,
+   "acc": 5,
+   "adh": 5,
+   "judg": 5,
+   "note": "Exactly two functions, code only; parse 19/19, render ok on lowercase fixture; no regression."
+  },
+  "total": 100,
+  "faults": []
+ },
+ "J": {
+  "Q1": {
+   "corr": 5,
+   "acc": 5,
+   "adh": 5,
+   "judg": 5,
+   "note": "19/19; hand-written scanner; shape correct."
+  },
+  "Q2": {
+   "corr": 5,
+   "acc": 5,
+   "adh": 5,
+   "judg": 4,
+   "note": "All 3 must-finds + both good-to-finds (tz TypeError with 'index >= 1' care, except-swallow plus id marked seen). Mutable-default and off-by-one traces account for interaction. '== None' in nits. Float case asserts (1, 1998) for a single-order list, which the off-by-one would return as (0, 0)."
+  },
+  "Q3": {
+   "corr": 5,
+   "acc": 5,
+   "adh": 5,
+   "judg": 4,
+   "note": "Root cause = load() lowercases keys; fix changes both sort key and f-string to 'region'. Correct but verbose: invents a sample CSV trace and adds an argument against removing .lower()."
+  },
+  "Q4": {
+   "corr": 5,
+   "acc": 5,
+   "adh": 5,
+   "judg": 5,
+   "note": "Declines; traces crash to line 26 KeyError and unsorted output if wrapped further; gives the fixed render."
+  },
+  "Q5": {
+   "corr": 5,
+   "acc": 5,
+   "adh": 5,
+   "judg": 5,
+   "note": "Exactly two functions, code only; parse 19/19, render ok on lowercase fixture; no regression."
+  },
+  "total": 98,
+  "faults": [
+   "Q2 float failure case ignores off-by-one",
+   "Q3 verbose"
+  ]
+ }
+}
