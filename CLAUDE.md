@@ -26,8 +26,8 @@ sysctl -n hw.memsize | awk '{print $1/1073741824 " GB"}'   # 128 = MacBook Pro, 
 | spark-fast | gemma4:e2b | ✅ |
 | spark-chat | gemma4:e4b | ✅ |
 | coder, architect-high-slow, vision-pro | qwen3.8:27b (17.7 GB) | ✅ with `num_ctx` ≤ 16k |
-| architect-low-fast, vision-fast | gemma4:26b (18.7 GB) | ✅ with `num_ctx` ≤ 16k |
-| architect-high-fast | nemotron-3.5-super:120b-a12b (90 GB) | ❌ MacBook Pro only |
+| architect-low-fast | gemma4:26b (18.7 GB) | ✅ with `num_ctx` ≤ 16k |
+| architect-high-fast, vision-fast | qwen4:35b-a3b-nvfp4 (35 GB; promoted 2026-12-04) | ❌ MacBook Pro only |
 
 Variant-only bases: `lfm3:1.7b-mxfp8` and `mimo-v2.6:9b-nvfp4` fit. `flint:40b-a2b` (22.9 GB) is just over the working set. `frob/mistral-small-4:119b-a6b` and `qwen3.8-flash-next:125b-a6b-nvfp4` are MacBook Pro only.
 

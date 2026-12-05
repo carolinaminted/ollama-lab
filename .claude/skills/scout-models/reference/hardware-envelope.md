@@ -8,7 +8,7 @@ The single reference for "will this model run well here". Every lab skill reads 
 
 - GPU working set: about 21 GB by default. For machines with 36 GB or less, macOS gives the GPU about 2/3 of RAM, not 75%.
 - Budget: keep weights at or under ~18 GB, and keep `num_ctx` at or under 16k for 26–27B bases. qwen3.8:27b (17.7 GB) and gemma4:26b (18.7 GB) are the ceiling.
-- Too big: nemotron-3.5-super, mistral-small-4, qwen3.8-flash-next, and flint:40b-a2b (22.9 GB, just over the limit).
+- Too big: qwen4:35b-a3b-nvfp4 (35 GB), nemotron-3.5-super, mistral-small-4, qwen3.8-flash-next, and flint:40b-a2b (22.9 GB, just over the limit).
 - The M1 Max has less memory bandwidth than the M5 Max, so tok/s is lower. Results from this machine are not promotion evidence.
 - Weight store: the default `~/.ollama/models`. Check free space with `df -h ~` before pulling.
 

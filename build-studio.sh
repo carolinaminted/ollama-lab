@@ -13,7 +13,8 @@
 set -euo pipefail
 cd "$(dirname "$0")"
 
-# role:num_ctx. architect-high-fast (nemotron-3.5-super, 90 GB) doesn't fit on this machine.
+# role:num_ctx. architect-high-fast and vision-fast (qwen4:35b-a3b-nvfp4, 35 GB, since 2026-12-04)
+# don't fit on this machine.
 ROLES=(
   spark-fast:32768
   spark-chat:32768
@@ -21,7 +22,6 @@ ROLES=(
   architect-high-slow:16384
   vision-pro:16384
   architect-low-fast:16384
-  vision-fast:16384
 )
 
 CHECK=0
