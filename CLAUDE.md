@@ -2,11 +2,44 @@
 
 This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
 
-Local Ollama lab for finding the best local model per agent role on this Mac (M5 Max, 128 GB), then building, evaluating, benchmarking and promoting it. Not a git repo, no build system. This folder holds the build inputs and eval evidence. The Notion record (🦙 Local AI Models, IDs in the workspace `../CLAUDE.md`) holds the model list, run history and agent cards.
+Local Ollama lab for finding the best local model per agent role, then building, evaluating, benchmarking and promoting it. No build system. This folder holds the build inputs and eval evidence. The Notion record (🦙 Local AI Models, IDs in the workspace `../CLAUDE.md`) holds the model list, run history and agent cards.
+
+## Which machine am I on?
+
+The lab runs on two Macs with very different memory. **Check before pulling, building, benchmarking or giving fit advice:**
+
+```sh
+sysctl -n hw.memsize | awk '{print $1/1073741824 " GB"}'   # 128 = MacBook Pro, 32 = Mac Studio
+```
+
+| | MacBook Pro 16 | Mac Studio |
+|---|---|---|
+| Chip / RAM | M5 Max, 128 GB | M1 Max, 32 GB (`Mac13,1`) |
+| GPU working set (default) | ~96 GB | ~21 GB (macOS gives ≤36 GB machines about 2/3 of RAM) |
+| Lab path | `~/Codebase/jhh-ai/ollama/` (weight store in `models/`) | `~/jhh-repo/ollama-lab/` (weights in the default `~/.ollama/models`) |
+| Role | Primary lab. All evals, benchmarks and promotions happen here. | Runs the small and mid models only. |
+
+**Promoted roles on the Mac Studio:**
+
+| Role | Base | Runs on Mac Studio? |
+|---|---|---|
+| spark-fast | gemma4:e2b | ✅ |
+| spark-chat | gemma4:e4b | ✅ |
+| coder, architect-high-slow, vision-pro | qwen3.8:27b (17.7 GB) | ✅ with `num_ctx` ≤ 16k |
+| architect-low-fast, vision-fast | gemma4:26b (18.7 GB) | ✅ with `num_ctx` ≤ 16k |
+| architect-high-fast | nemotron-3.5-super:120b-a12b (90 GB) | ❌ MacBook Pro only |
+
+Variant-only bases: `lfm3:1.7b-mxfp8` and `mimo-v2.6:9b-nvfp4` fit. `flint:40b-a2b` (22.9 GB) is just over the working set. `frob/mistral-small-4:119b-a6b` and `qwen3.8-flash-next:125b-a6b-nvfp4` are MacBook Pro only.
+
+Rules on the Mac Studio:
+
+- The Modelfiles set `num_ctx 65536` for the MacBook Pro. On the Mac Studio, run `./build-studio.sh` to build `<role>-studio` tags from temporary copies with `num_ctx` lowered (32k for spark-fast and spark-chat, 16k for the 26–27B roles). Add `--check` to load each base once and report % GPU. Rerun it whenever a promoted Modelfile changes. Never commit a lowered `num_ctx` over a promoted Modelfile.
+- Keep one mid-size model loaded at a time. Run `ollama stop <tag>` before loading another.
+- Benchmarks and eval scores from the Mac Studio aren't comparable with MacBook Pro results. Don't record them as promotion evidence. If you record them at all, label them with the machine.
 
 ## What fits on this machine
 
-Read `.claude/skills/scout-models/reference/hardware-envelope.md` before pulling, choosing a base or setting `num_ctx`. It covers the GPU memory limit (~103 GB by default), KV-cache sizing, runners and quants, and think levels. Check a specific model with `python3 .claude/skills/scout-models/fit.py <tag> --ctx <n>`.
+Read `.claude/skills/scout-models/reference/hardware-envelope.md` before pulling, choosing a base or setting `num_ctx`. It covers the GPU memory limit for both machines, KV-cache sizing, runners and quants, and think levels. Check a specific model with `python3 .claude/skills/scout-models/fit.py <tag> --ctx <n>`. It reads this machine's RAM, but it assumes 75% of RAM for the GPU limit. On the Mac Studio the real limit is closer to 2/3, so leave a few GB of headroom.
 
 ## Roles and naming
 
