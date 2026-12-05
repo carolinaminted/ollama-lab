@@ -86,3 +86,4 @@ python3 evals/run-thread.py evals/threads/<thread>.md <outdir> <mapping.json> mo
 - It parses only `## Qn ...` headings each followed by a bare ```` ``` ```` fence. Fences with a language tag are skipped.
 - It sends fence contents verbatim. The `"""` wrappers in `spark.md`/`spark-reasoning.md` are meant for interactive `ollama run` and get sent literally through the API.
 - Transcripts are shuffled and labeled A, B, C… with no model names inside. Keep `mapping.json` outside anything the scorer reads, so not in `<outdir>`.
+- Every call, here and in `bench.py`, is appended to `~/.ollama-usage.jsonl` (override with `OLLAMA_USAGE_LOG`). The Lights Out Brain reads it for MLX usage, which Ollama's own log never counts. Don't delete it.

@@ -8,11 +8,41 @@ Each (model, run) becomes one continuous multi-turn session via /api/chat.
 Sessions are shuffled and labeled A, B, C... Transcripts go to OUTDIR/<label>.md
 with no model name inside. The label->model mapping goes to MAPPING.json, which
 should live somewhere the scorer does not read.
+
+Every call is also appended to the usage log (~/.ollama-usage.jsonl, or $OLLAMA_USAGE_LOG),
+which the Lights Out Brain reads: Ollama's MLX runner logs no token counts of its own.
 """
-import base64, json, random, re, sys, time, urllib.request
+import base64, datetime, json, os, random, re, sys, time, urllib.request, uuid
 from pathlib import Path
 
 API = "http://localhost:11434/api/chat"
+USAGE_LOG = Path(os.environ.get("OLLAMA_USAGE_LOG") or Path.home() / ".ollama-usage.jsonl")
+_fingerprints = {}
+
+
+def fingerprint(model):
+    # Read at call time: a role name can later point at other weights, so the Brain files the call by these, not the name.
+    if model not in _fingerprints:
+        req = urllib.request.Request(API.replace("/api/chat", "/api/show"), json.dumps({"model": model}).encode(), {"Content-Type": "application/json"})
+        with urllib.request.urlopen(req, timeout=60) as r:
+            shown = json.load(r)
+        details, info = shown.get("details") or {}, shown.get("model_info") or {}
+        _fingerprints[model] = {
+            "format": details.get("format", ""),
+            "architecture": info.get("general.architecture") or details.get("family", ""),
+            "parameter_count": info.get("general.parameter_count", 0),
+            "parameter_size": details.get("parameter_size", ""),
+            "quantization": details.get("quantization_level", ""),
+        }
+    return _fingerprints[model]
+
+
+def record_usage(model, response, source):
+    entry = {"id": str(uuid.uuid4()), "at": datetime.datetime.now(datetime.timezone.utc).isoformat(), "model": model,
+             **fingerprint(model), "input_tokens": response.get("prompt_eval_count", 0),
+             "output_tokens": response.get("eval_count", 0), "source": source}
+    with USAGE_LOG.open("a") as f:
+        f.write(json.dumps(entry) + "\n")
 
 
 def parse_thread(path):
@@ -48,10 +78,12 @@ def chat(model, messages):
         else:
             raise
     wall = time.time() - t0
+    record_usage(model, d, "run-thread")
     toks = d.get("eval_count", 0)
     ed = d.get("eval_duration", 0) / 1e9
     return d["message"]["content"], {
         "wall_s": round(wall, 2),
+        "prompt_tokens": d.get("prompt_eval_count", 0),
         "out_tokens": toks,
         "tok_per_s": round(toks / ed, 1) if ed else None,
         "prompt_eval_s": round(d.get("prompt_eval_duration", 0) / 1e9, 2),
