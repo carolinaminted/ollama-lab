@@ -79,6 +79,7 @@ def bench_model(model, prompts, think, models):
     for qid, prompt, *_ in prompts:
         try:
             d = chat(model, expand(prompt), think)
+            run_thread.record_usage(model, d, "bench")
         except urllib.error.HTTPError as e:
             error = f"{qid}: HTTP {e.code} {e.read().decode(errors='replace')[:300]}"
             intruders |= others_loaded(models)
