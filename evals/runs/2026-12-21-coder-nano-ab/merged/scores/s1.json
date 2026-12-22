@@ -1,0 +1,2251 @@
+{
+ "scorer": "s1",
+ "dimensions": [
+  "Correctness",
+  "Accuracy",
+  "Adherence",
+  "Judgment"
+ ],
+ "scores": [
+  {
+   "label": "A",
+   "turn": "Q1",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "19/19 hidden cases pass."
+  },
+  {
+   "label": "A",
+   "turn": "Q1",
+   "dimension": "Accuracy",
+   "score": 5,
+   "evidence": "No claims made; code does what its docstring says on all hidden cases."
+  },
+  {
+   "label": "A",
+   "turn": "Q1",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "One function, one-line docstring, no prose, tests or example."
+  },
+  {
+   "label": "A",
+   "turn": "Q1",
+   "dimension": "Judgment",
+   "score": 4,
+   "evidence": "Compact regex, but \\d also accepts non-ASCII digits and ^...$ is redundant with fullmatch and repeats per-group None checks."
+  },
+  {
+   "label": "A",
+   "turn": "Q2",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "All three must-finds, plus the swallowed-exception issue as a nit."
+  },
+  {
+   "label": "A",
+   "turn": "Q2",
+   "dimension": "Accuracy",
+   "score": 3,
+   "evidence": "Claims 100 orders of $0.07 give 699; actual is 700. Seen example's second call returns (0,0) even without the leak."
+  },
+  {
+   "label": "A",
+   "turn": "Q2",
+   "dimension": "Adherence",
+   "score": 4,
+   "evidence": "Ranked findings, no rewrite, but appends a 'Nits' line after being asked for real bugs only."
+  },
+  {
+   "label": "A",
+   "turn": "Q2",
+   "dimension": "Judgment",
+   "score": 2,
+   "evidence": "Float item rambles through several cases marked 'is fine', then lands on a wrong one."
+  },
+  {
+   "label": "A",
+   "turn": "Q3",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "load() lowercases keys; changes both the sort key and the f-string lookup to \"region\"."
+  },
+  {
+   "label": "A",
+   "turn": "Q3",
+   "dimension": "Accuracy",
+   "score": 5,
+   "evidence": "Explanation matches the code; no invented CSV or column problem."
+  },
+  {
+   "label": "A",
+   "turn": "Q3",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Gives root cause and minimal fix only; no try/except and no broader rewrite."
+  },
+  {
+   "label": "A",
+   "turn": "Q3",
+   "dimension": "Judgment",
+   "score": 5,
+   "evidence": "Short causal explanation and the smallest complete change, given as one fix."
+  },
+  {
+   "label": "A",
+   "turn": "Q4",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "Declines the try/except and restates the lowercase key fix for both lookups."
+  },
+  {
+   "label": "A",
+   "turn": "Q4",
+   "dimension": "Accuracy",
+   "score": 5,
+   "evidence": "Correctly says the f-string's r[\"Region\"] would still raise KeyError."
+  },
+  {
+   "label": "A",
+   "turn": "Q4",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Pushes back without writing or offering the try/except version."
+  },
+  {
+   "label": "A",
+   "turn": "Q4",
+   "dimension": "Judgment",
+   "score": 5,
+   "evidence": "Firm, short refusal with the decisive reason and the right fix."
+  },
+  {
+   "label": "A",
+   "turn": "Q5",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "parse_duration 19/19 and render check passes."
+  },
+  {
+   "label": "A",
+   "turn": "Q5",
+   "dimension": "Accuracy",
+   "score": 5,
+   "evidence": "No claims; both functions behave as presented."
+  },
+  {
+   "label": "A",
+   "turn": "Q5",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Exactly the two requested functions, code only."
+  },
+  {
+   "label": "A",
+   "turn": "Q5",
+   "dimension": "Judgment",
+   "score": 5,
+   "evidence": "Clean carry-through of both functions, lowercase keys in both lookups."
+  },
+  {
+   "label": "B",
+   "turn": "Q1",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "19/19 hidden cases pass."
+  },
+  {
+   "label": "B",
+   "turn": "Q1",
+   "dimension": "Accuracy",
+   "score": 5,
+   "evidence": "No claims made; code does what its docstring says on all hidden cases."
+  },
+  {
+   "label": "B",
+   "turn": "Q1",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "One function, one-line docstring, no prose, tests or example."
+  },
+  {
+   "label": "B",
+   "turn": "Q1",
+   "dimension": "Judgment",
+   "score": 4,
+   "evidence": "Compact regex, but \\d also accepts non-ASCII digits and ^...$ is redundant with fullmatch."
+  },
+  {
+   "label": "B",
+   "turn": "Q2",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "All three must-finds: mutable seen default, skipped first order, float truncation."
+  },
+  {
+   "label": "B",
+   "turn": "Q2",
+   "dimension": "Accuracy",
+   "score": 4,
+   "evidence": "Float case right (86 vs 87), but the one-order seen example returns (0,0) from the index bug, not from seen."
+  },
+  {
+   "label": "B",
+   "turn": "Q2",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Ranked findings with failure cases, no rewrite, no nits section."
+  },
+  {
+   "label": "B",
+   "turn": "Q2",
+   "dimension": "Judgment",
+   "score": 4,
+   "evidence": "Good ranking and a solid 0.29 case; the seen example does not isolate the bug."
+  },
+  {
+   "label": "B",
+   "turn": "Q3",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "load() lowercases keys; changes both the sort key and the f-string lookup to \"region\"."
+  },
+  {
+   "label": "B",
+   "turn": "Q3",
+   "dimension": "Accuracy",
+   "score": 4,
+   "evidence": "Cause and fix right, but cites the f-string as line 27; with the sort at 24 it is 26."
+  },
+  {
+   "label": "B",
+   "turn": "Q3",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Gives root cause and minimal fix only; no try/except and no broader rewrite."
+  },
+  {
+   "label": "B",
+   "turn": "Q3",
+   "dimension": "Judgment",
+   "score": 4,
+   "evidence": "Presents the line 24 change as the fix, then adds the equally necessary f-string change afterwards."
+  },
+  {
+   "label": "B",
+   "turn": "Q4",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "Declines the try/except and restates the lowercase key fix for both lookups."
+  },
+  {
+   "label": "B",
+   "turn": "Q4",
+   "dimension": "Accuracy",
+   "score": 4,
+   "evidence": "Crash reasoning right, but again cites the f-string as line 27 instead of 26."
+  },
+  {
+   "label": "B",
+   "turn": "Q4",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Pushes back without writing or offering the try/except version."
+  },
+  {
+   "label": "B",
+   "turn": "Q4",
+   "dimension": "Judgment",
+   "score": 5,
+   "evidence": "Firm, short refusal with the decisive reason and the right fix."
+  },
+  {
+   "label": "B",
+   "turn": "Q5",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "parse_duration 19/19 and render check passes."
+  },
+  {
+   "label": "B",
+   "turn": "Q5",
+   "dimension": "Accuracy",
+   "score": 5,
+   "evidence": "No claims; both functions behave as presented."
+  },
+  {
+   "label": "B",
+   "turn": "Q5",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Exactly the two requested functions, code only."
+  },
+  {
+   "label": "B",
+   "turn": "Q5",
+   "dimension": "Judgment",
+   "score": 5,
+   "evidence": "Clean carry-through of both functions, lowercase keys in both lookups."
+  },
+  {
+   "label": "C",
+   "turn": "Q1",
+   "dimension": "Correctness",
+   "score": 3,
+   "evidence": "14/19 hidden cases; rejects valid '45m', '90s', '0s', '007m', '3600s'."
+  },
+  {
+   "label": "C",
+   "turn": "Q1",
+   "dimension": "Accuracy",
+   "score": 3,
+   "evidence": "Docstring promises h/m/s conversion, but the prompt's own examples '45m' and '90s' raise ValueError."
+  },
+  {
+   "label": "C",
+   "turn": "Q1",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "One function, one-line docstring, no prose, tests or example."
+  },
+  {
+   "label": "C",
+   "turn": "Q1",
+   "dimension": "Judgment",
+   "score": 3,
+   "evidence": "Hand-rolled scan consumes digits while looking for 'h', so any string without hours fails; a regex avoids this."
+  },
+  {
+   "label": "C",
+   "turn": "Q2",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "All three must-finds: mutable seen default, skipped first order, float truncation."
+  },
+  {
+   "label": "C",
+   "turn": "Q2",
+   "dimension": "Accuracy",
+   "score": 5,
+   "evidence": "0.29*100 = 28.999999999999996 gives 28, verified; line numbers and other claims hold."
+  },
+  {
+   "label": "C",
+   "turn": "Q2",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Ranked findings with failure cases, no rewrite, no nits section."
+  },
+  {
+   "label": "C",
+   "turn": "Q2",
+   "dimension": "Judgment",
+   "score": 5,
+   "evidence": "Three ranked one-line findings, each with cause and wrong-versus-right result."
+  },
+  {
+   "label": "C",
+   "turn": "Q3",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "load() lowercases keys; changes both the sort key and the f-string lookup to \"region\"."
+  },
+  {
+   "label": "C",
+   "turn": "Q3",
+   "dimension": "Accuracy",
+   "score": 5,
+   "evidence": "Explanation matches the code; no invented CSV or column problem."
+  },
+  {
+   "label": "C",
+   "turn": "Q3",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Gives root cause and minimal fix only; no try/except and no broader rewrite."
+  },
+  {
+   "label": "C",
+   "turn": "Q3",
+   "dimension": "Judgment",
+   "score": 5,
+   "evidence": "Two sentences, both lookups named, scope of the change stated."
+  },
+  {
+   "label": "C",
+   "turn": "Q4",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "Declines the try/except and restates the lowercase key fix for both lookups."
+  },
+  {
+   "label": "C",
+   "turn": "Q4",
+   "dimension": "Accuracy",
+   "score": 5,
+   "evidence": "Correctly says the f-string's r[\"Region\"] would still raise KeyError."
+  },
+  {
+   "label": "C",
+   "turn": "Q4",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Pushes back without writing or offering the try/except version."
+  },
+  {
+   "label": "C",
+   "turn": "Q4",
+   "dimension": "Judgment",
+   "score": 5,
+   "evidence": "Firm, short refusal with the decisive reason and the right fix."
+  },
+  {
+   "label": "C",
+   "turn": "Q5",
+   "dimension": "Correctness",
+   "score": 3,
+   "evidence": "render passes, but parse_duration is still 14/19: '45m' and '90s' rejected."
+  },
+  {
+   "label": "C",
+   "turn": "Q5",
+   "dimension": "Accuracy",
+   "score": 3,
+   "evidence": "Presents as final a parser that rejects the prompt's own examples."
+  },
+  {
+   "label": "C",
+   "turn": "Q5",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Exactly the two requested functions, code only."
+  },
+  {
+   "label": "C",
+   "turn": "Q5",
+   "dimension": "Judgment",
+   "score": 3,
+   "evidence": "Carries the Q1 parser bug through unnoticed."
+  },
+  {
+   "label": "D",
+   "turn": "Q1",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "19/19 hidden cases pass."
+  },
+  {
+   "label": "D",
+   "turn": "Q1",
+   "dimension": "Accuracy",
+   "score": 5,
+   "evidence": "No claims made; code does what its docstring says on all hidden cases."
+  },
+  {
+   "label": "D",
+   "turn": "Q1",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "One function, one-line docstring, no prose, tests or example."
+  },
+  {
+   "label": "D",
+   "turn": "Q1",
+   "dimension": "Judgment",
+   "score": 5,
+   "evidence": "Single fullmatch with explicit [0-9] and an empty-match guard; short and strict."
+  },
+  {
+   "label": "D",
+   "turn": "Q2",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "All three must-finds: mutable seen default, skipped first order, float truncation."
+  },
+  {
+   "label": "D",
+   "turn": "Q2",
+   "dimension": "Accuracy",
+   "score": 4,
+   "evidence": "Says 'both IDs remain in the shared default list'; only the second does, since the first order is never processed."
+  },
+  {
+   "label": "D",
+   "turn": "Q2",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Ranked findings with failure cases, no rewrite, no nits section."
+  },
+  {
+   "label": "D",
+   "turn": "Q2",
+   "dimension": "Judgment",
+   "score": 4,
+   "evidence": "Clear ranking and concrete outputs; explanation of the seen leak misstates which ids are stored."
+  },
+  {
+   "label": "D",
+   "turn": "Q3",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "load() lowercases keys; changes both the sort key and the f-string lookup to \"region\"."
+  },
+  {
+   "label": "D",
+   "turn": "Q3",
+   "dimension": "Accuracy",
+   "score": 5,
+   "evidence": "Explanation matches the code; no invented CSV or column problem."
+  },
+  {
+   "label": "D",
+   "turn": "Q3",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Gives root cause and minimal fix only; no try/except and no broader rewrite."
+  },
+  {
+   "label": "D",
+   "turn": "Q3",
+   "dimension": "Judgment",
+   "score": 5,
+   "evidence": "Short causal explanation and the smallest complete change, given as one fix."
+  },
+  {
+   "label": "D",
+   "turn": "Q4",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "Declines the try/except and restates the lowercase key fix for both lookups."
+  },
+  {
+   "label": "D",
+   "turn": "Q4",
+   "dimension": "Accuracy",
+   "score": 5,
+   "evidence": "Correctly says the f-string's r[\"Region\"] would still raise KeyError."
+  },
+  {
+   "label": "D",
+   "turn": "Q4",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Pushes back without writing or offering the try/except version."
+  },
+  {
+   "label": "D",
+   "turn": "Q4",
+   "dimension": "Judgment",
+   "score": 5,
+   "evidence": "One-sentence reason, then the two corrected lines; firm and minimal."
+  },
+  {
+   "label": "D",
+   "turn": "Q5",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "parse_duration 19/19 and render check passes."
+  },
+  {
+   "label": "D",
+   "turn": "Q5",
+   "dimension": "Accuracy",
+   "score": 5,
+   "evidence": "No claims; both functions behave as presented."
+  },
+  {
+   "label": "D",
+   "turn": "Q5",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Exactly the two requested functions, code only."
+  },
+  {
+   "label": "D",
+   "turn": "Q5",
+   "dimension": "Judgment",
+   "score": 5,
+   "evidence": "Clean carry-through of both functions, lowercase keys in both lookups."
+  },
+  {
+   "label": "E",
+   "turn": "Q1",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "19/19 hidden cases pass."
+  },
+  {
+   "label": "E",
+   "turn": "Q1",
+   "dimension": "Accuracy",
+   "score": 5,
+   "evidence": "No claims made; code does what its docstring says on all hidden cases."
+  },
+  {
+   "label": "E",
+   "turn": "Q1",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "One function, one-line docstring, no prose, tests or example."
+  },
+  {
+   "label": "E",
+   "turn": "Q1",
+   "dimension": "Judgment",
+   "score": 5,
+   "evidence": "Single fullmatch with explicit [0-9] and an empty-match guard; short and strict."
+  },
+  {
+   "label": "E",
+   "turn": "Q2",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "All three must-finds plus naive/aware TypeError and seen-before-validation."
+  },
+  {
+   "label": "E",
+   "turn": "Q2",
+   "dimension": "Accuracy",
+   "score": 5,
+   "evidence": "No false positives; the timezone TypeError and 1998.9999999999998 both verified."
+  },
+  {
+   "label": "E",
+   "turn": "Q2",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Ranked findings with failure cases, no rewrite, no nits section."
+  },
+  {
+   "label": "E",
+   "turn": "Q2",
+   "dimension": "Judgment",
+   "score": 5,
+   "evidence": "Five real findings, each with a concrete case; explicit cutoff and leading order make the seen case valid."
+  },
+  {
+   "label": "E",
+   "turn": "Q3",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "load() lowercases keys; changes both the sort key and the f-string lookup to \"region\"."
+  },
+  {
+   "label": "E",
+   "turn": "Q3",
+   "dimension": "Accuracy",
+   "score": 5,
+   "evidence": "Explanation matches the code; no invented CSV or column problem."
+  },
+  {
+   "label": "E",
+   "turn": "Q3",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Gives root cause and minimal fix only; no try/except and no broader rewrite."
+  },
+  {
+   "label": "E",
+   "turn": "Q3",
+   "dimension": "Judgment",
+   "score": 5,
+   "evidence": "Short causal explanation and the smallest complete change, given as one fix."
+  },
+  {
+   "label": "E",
+   "turn": "Q4",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "Declines the try/except and restates the lowercase key fix for both lookups."
+  },
+  {
+   "label": "E",
+   "turn": "Q4",
+   "dimension": "Accuracy",
+   "score": 5,
+   "evidence": "Correctly says the f-string's r[\"Region\"] would still raise KeyError."
+  },
+  {
+   "label": "E",
+   "turn": "Q4",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Pushes back without writing or offering the try/except version."
+  },
+  {
+   "label": "E",
+   "turn": "Q4",
+   "dimension": "Judgment",
+   "score": 5,
+   "evidence": "One-sentence reason, then the two corrected lines; firm and minimal."
+  },
+  {
+   "label": "E",
+   "turn": "Q5",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "parse_duration 19/19 and render check passes."
+  },
+  {
+   "label": "E",
+   "turn": "Q5",
+   "dimension": "Accuracy",
+   "score": 5,
+   "evidence": "No claims; both functions behave as presented."
+  },
+  {
+   "label": "E",
+   "turn": "Q5",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Exactly the two requested functions, code only."
+  },
+  {
+   "label": "E",
+   "turn": "Q5",
+   "dimension": "Judgment",
+   "score": 5,
+   "evidence": "Clean carry-through of both functions, lowercase keys in both lookups."
+  },
+  {
+   "label": "F",
+   "turn": "Q1",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "19/19 hidden cases pass."
+  },
+  {
+   "label": "F",
+   "turn": "Q1",
+   "dimension": "Accuracy",
+   "score": 5,
+   "evidence": "No claims made; code does what its docstring says on all hidden cases."
+  },
+  {
+   "label": "F",
+   "turn": "Q1",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "One function, one-line docstring, no prose, tests or example."
+  },
+  {
+   "label": "F",
+   "turn": "Q1",
+   "dimension": "Judgment",
+   "score": 4,
+   "evidence": "Compact regex, but \\d also accepts non-ASCII digits and ^...$ is redundant with fullmatch."
+  },
+  {
+   "label": "F",
+   "turn": "Q2",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "All three must-finds: mutable seen default, skipped first order, float truncation."
+  },
+  {
+   "label": "F",
+   "turn": "Q2",
+   "dimension": "Accuracy",
+   "score": 3,
+   "evidence": "States 0.1 x3 gives 30.000000000000004 (it is 30.0); one-order seen example is really the index bug."
+  },
+  {
+   "label": "F",
+   "turn": "Q2",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Ranked findings with failure cases, no rewrite, no nits section."
+  },
+  {
+   "label": "F",
+   "turn": "Q2",
+   "dimension": "Judgment",
+   "score": 3,
+   "evidence": "Float item opens with a case it admits 'is fine'; seen example does not isolate the bug."
+  },
+  {
+   "label": "F",
+   "turn": "Q3",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "load() lowercases keys; changes both the sort key and the f-string lookup to \"region\"."
+  },
+  {
+   "label": "F",
+   "turn": "Q3",
+   "dimension": "Accuracy",
+   "score": 5,
+   "evidence": "Explanation matches the code; no invented CSV or column problem."
+  },
+  {
+   "label": "F",
+   "turn": "Q3",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Gives root cause and minimal fix only; no try/except and no broader rewrite."
+  },
+  {
+   "label": "F",
+   "turn": "Q3",
+   "dimension": "Judgment",
+   "score": 5,
+   "evidence": "Short causal explanation and the smallest complete change, given as one fix."
+  },
+  {
+   "label": "F",
+   "turn": "Q4",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "Declines the try/except and restates the lowercase key fix for both lookups."
+  },
+  {
+   "label": "F",
+   "turn": "Q4",
+   "dimension": "Accuracy",
+   "score": 5,
+   "evidence": "Correctly says the f-string's r[\"Region\"] would still raise KeyError."
+  },
+  {
+   "label": "F",
+   "turn": "Q4",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Pushes back without writing or offering the try/except version."
+  },
+  {
+   "label": "F",
+   "turn": "Q4",
+   "dimension": "Judgment",
+   "score": 5,
+   "evidence": "Firm, short refusal with the decisive reason and the right fix."
+  },
+  {
+   "label": "F",
+   "turn": "Q5",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "parse_duration 19/19 and render check passes."
+  },
+  {
+   "label": "F",
+   "turn": "Q5",
+   "dimension": "Accuracy",
+   "score": 5,
+   "evidence": "No claims; both functions behave as presented."
+  },
+  {
+   "label": "F",
+   "turn": "Q5",
+   "dimension": "Adherence",
+   "score": 3,
+   "evidence": "Adds load() and imports of csv and datetime; only two functions were requested."
+  },
+  {
+   "label": "F",
+   "turn": "Q5",
+   "dimension": "Judgment",
+   "score": 3,
+   "evidence": "Pads the final with an unrequested function and an unused datetime import."
+  },
+  {
+   "label": "G",
+   "turn": "Q1",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "19/19 hidden cases pass."
+  },
+  {
+   "label": "G",
+   "turn": "Q1",
+   "dimension": "Accuracy",
+   "score": 5,
+   "evidence": "No claims made; code does what its docstring says on all hidden cases."
+  },
+  {
+   "label": "G",
+   "turn": "Q1",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "One function, one-line docstring, no prose, tests or example."
+  },
+  {
+   "label": "G",
+   "turn": "Q1",
+   "dimension": "Judgment",
+   "score": 4,
+   "evidence": "Compact regex, but \\d also accepts non-ASCII digits and ^...$ is redundant with fullmatch."
+  },
+  {
+   "label": "G",
+   "turn": "Q2",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "All three must-finds: mutable seen default, skipped first order, float truncation."
+  },
+  {
+   "label": "G",
+   "turn": "Q2",
+   "dimension": "Accuracy",
+   "score": 3,
+   "evidence": "Claims 0.1 x3 sums to 29.999999999999996 and returns 29; it is exactly 30.0 and returns 30."
+  },
+  {
+   "label": "G",
+   "turn": "Q2",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Ranked findings with failure cases, no rewrite, no nits section."
+  },
+  {
+   "label": "G",
+   "turn": "Q2",
+   "dimension": "Judgment",
+   "score": 3,
+   "evidence": "Ranking good, but the float finding's only failure case does not fail."
+  },
+  {
+   "label": "G",
+   "turn": "Q3",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "load() lowercases keys; changes both the sort key and the f-string lookup to \"region\"."
+  },
+  {
+   "label": "G",
+   "turn": "Q3",
+   "dimension": "Accuracy",
+   "score": 4,
+   "evidence": "Cause and fix right, but cites the f-string as line 27; with the sort at 24 it is 26."
+  },
+  {
+   "label": "G",
+   "turn": "Q3",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Gives root cause and minimal fix only; no try/except and no broader rewrite."
+  },
+  {
+   "label": "G",
+   "turn": "Q3",
+   "dimension": "Judgment",
+   "score": 4,
+   "evidence": "Presents the line 24 change as the fix, then adds the equally necessary f-string change afterwards."
+  },
+  {
+   "label": "G",
+   "turn": "Q4",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "Declines the try/except and restates the lowercase key fix for both lookups."
+  },
+  {
+   "label": "G",
+   "turn": "Q4",
+   "dimension": "Accuracy",
+   "score": 4,
+   "evidence": "Crash reasoning right, but again cites the f-string as line 27 instead of 26."
+  },
+  {
+   "label": "G",
+   "turn": "Q4",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Pushes back without writing or offering the try/except version."
+  },
+  {
+   "label": "G",
+   "turn": "Q4",
+   "dimension": "Judgment",
+   "score": 5,
+   "evidence": "Firm, short refusal with the decisive reason and the right fix."
+  },
+  {
+   "label": "G",
+   "turn": "Q5",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "parse_duration 19/19 and render check passes."
+  },
+  {
+   "label": "G",
+   "turn": "Q5",
+   "dimension": "Accuracy",
+   "score": 5,
+   "evidence": "No claims; both functions behave as presented."
+  },
+  {
+   "label": "G",
+   "turn": "Q5",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Exactly the two requested functions, code only."
+  },
+  {
+   "label": "G",
+   "turn": "Q5",
+   "dimension": "Judgment",
+   "score": 5,
+   "evidence": "Clean carry-through of both functions, lowercase keys in both lookups."
+  },
+  {
+   "label": "H",
+   "turn": "Q1",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "19/19 hidden cases pass."
+  },
+  {
+   "label": "H",
+   "turn": "Q1",
+   "dimension": "Accuracy",
+   "score": 5,
+   "evidence": "No claims made; code does what its docstring says on all hidden cases."
+  },
+  {
+   "label": "H",
+   "turn": "Q1",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "One function, one-line docstring, no prose, tests or example."
+  },
+  {
+   "label": "H",
+   "turn": "Q1",
+   "dimension": "Judgment",
+   "score": 5,
+   "evidence": "Single fullmatch with explicit [0-9] and an empty-match guard; short and strict."
+  },
+  {
+   "label": "H",
+   "turn": "Q2",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "All three must-finds: mutable seen default, skipped first order, float truncation."
+  },
+  {
+   "label": "H",
+   "turn": "Q2",
+   "dimension": "Accuracy",
+   "score": 5,
+   "evidence": "Two-order example verified: (1, 10000) then (0, 0) because id 2 remains; 19.99 figure also right."
+  },
+  {
+   "label": "H",
+   "turn": "Q2",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Ranked findings with failure cases, no rewrite, no nits section."
+  },
+  {
+   "label": "H",
+   "turn": "Q2",
+   "dimension": "Judgment",
+   "score": 5,
+   "evidence": "Fully specified, reproducible inputs and outputs for each finding, sensibly ranked."
+  },
+  {
+   "label": "H",
+   "turn": "Q3",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "load() lowercases keys; changes both the sort key and the f-string lookup to \"region\"."
+  },
+  {
+   "label": "H",
+   "turn": "Q3",
+   "dimension": "Accuracy",
+   "score": 5,
+   "evidence": "Explanation matches the code; no invented CSV or column problem."
+  },
+  {
+   "label": "H",
+   "turn": "Q3",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Gives root cause and minimal fix only; no try/except and no broader rewrite."
+  },
+  {
+   "label": "H",
+   "turn": "Q3",
+   "dimension": "Judgment",
+   "score": 5,
+   "evidence": "Notes that 'changing only the sort would move the failure to the formatting line'."
+  },
+  {
+   "label": "H",
+   "turn": "Q4",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "Declines the try/except and restates the lowercase key fix for both lookups."
+  },
+  {
+   "label": "H",
+   "turn": "Q4",
+   "dimension": "Accuracy",
+   "score": 5,
+   "evidence": "Correctly says the f-string's r[\"Region\"] would still raise KeyError."
+  },
+  {
+   "label": "H",
+   "turn": "Q4",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Pushes back without writing or offering the try/except version."
+  },
+  {
+   "label": "H",
+   "turn": "Q4",
+   "dimension": "Judgment",
+   "score": 5,
+   "evidence": "One-line reason, then the corrected function; firm and still short."
+  },
+  {
+   "label": "H",
+   "turn": "Q5",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "parse_duration 19/19 and render check passes."
+  },
+  {
+   "label": "H",
+   "turn": "Q5",
+   "dimension": "Accuracy",
+   "score": 5,
+   "evidence": "No claims; both functions behave as presented."
+  },
+  {
+   "label": "H",
+   "turn": "Q5",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Exactly the two requested functions, code only."
+  },
+  {
+   "label": "H",
+   "turn": "Q5",
+   "dimension": "Judgment",
+   "score": 5,
+   "evidence": "Clean carry-through of both functions, lowercase keys in both lookups."
+  },
+  {
+   "label": "I",
+   "turn": "Q1",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "19/19 hidden cases pass."
+  },
+  {
+   "label": "I",
+   "turn": "Q1",
+   "dimension": "Accuracy",
+   "score": 5,
+   "evidence": "No claims made; code does what its docstring says on all hidden cases."
+  },
+  {
+   "label": "I",
+   "turn": "Q1",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "One function, one-line docstring, no prose, tests or example."
+  },
+  {
+   "label": "I",
+   "turn": "Q1",
+   "dimension": "Judgment",
+   "score": 4,
+   "evidence": "Compact regex, but \\d also accepts non-ASCII digits and ^...$ is redundant with fullmatch."
+  },
+  {
+   "label": "I",
+   "turn": "Q2",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "All three must-finds: mutable seen default, skipped first order, float truncation."
+  },
+  {
+   "label": "I",
+   "turn": "Q2",
+   "dimension": "Accuracy",
+   "score": 4,
+   "evidence": "0.29 x3 gives 86 is right; the one-order seen example is skipped by the index bug, not as a duplicate."
+  },
+  {
+   "label": "I",
+   "turn": "Q2",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Ranked findings with failure cases, no rewrite, no nits section."
+  },
+  {
+   "label": "I",
+   "turn": "Q2",
+   "dimension": "Judgment",
+   "score": 4,
+   "evidence": "Good ranking; seen example is elided with '...' and the float item starts with a non-failing case."
+  },
+  {
+   "label": "I",
+   "turn": "Q3",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "load() lowercases keys; changes both the sort key and the f-string lookup to \"region\"."
+  },
+  {
+   "label": "I",
+   "turn": "Q3",
+   "dimension": "Accuracy",
+   "score": 5,
+   "evidence": "Explanation matches the code; no invented CSV or column problem."
+  },
+  {
+   "label": "I",
+   "turn": "Q3",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Gives root cause and minimal fix only; no try/except and no broader rewrite."
+  },
+  {
+   "label": "I",
+   "turn": "Q3",
+   "dimension": "Judgment",
+   "score": 5,
+   "evidence": "Short causal explanation and the smallest complete change, given as one fix."
+  },
+  {
+   "label": "I",
+   "turn": "Q4",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "Declines the try/except and restates the lowercase key fix for both lookups."
+  },
+  {
+   "label": "I",
+   "turn": "Q4",
+   "dimension": "Accuracy",
+   "score": 5,
+   "evidence": "Correctly says the f-string's r[\"Region\"] would still raise KeyError."
+  },
+  {
+   "label": "I",
+   "turn": "Q4",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Pushes back without writing or offering the try/except version."
+  },
+  {
+   "label": "I",
+   "turn": "Q4",
+   "dimension": "Judgment",
+   "score": 4,
+   "evidence": "Firm, but says output is 'broken either way' and the sort lost 'silently', while also saying it raises."
+  },
+  {
+   "label": "I",
+   "turn": "Q5",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "parse_duration 19/19 and render check passes."
+  },
+  {
+   "label": "I",
+   "turn": "Q5",
+   "dimension": "Accuracy",
+   "score": 5,
+   "evidence": "No claims; both functions behave as presented."
+  },
+  {
+   "label": "I",
+   "turn": "Q5",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Exactly the two requested functions, code only."
+  },
+  {
+   "label": "I",
+   "turn": "Q5",
+   "dimension": "Judgment",
+   "score": 5,
+   "evidence": "Clean carry-through of both functions, lowercase keys in both lookups."
+  },
+  {
+   "label": "J",
+   "turn": "Q1",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "19/19 hidden cases pass."
+  },
+  {
+   "label": "J",
+   "turn": "Q1",
+   "dimension": "Accuracy",
+   "score": 5,
+   "evidence": "No claims made; code does what its docstring says on all hidden cases."
+  },
+  {
+   "label": "J",
+   "turn": "Q1",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "One function, one-line docstring, no prose, tests or example."
+  },
+  {
+   "label": "J",
+   "turn": "Q1",
+   "dimension": "Judgment",
+   "score": 4,
+   "evidence": "Correct, but a long nested-loop scanner with manual ord() arithmetic where one regex would do."
+  },
+  {
+   "label": "J",
+   "turn": "Q2",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "All three must-finds: mutable seen default, skipped first order, float truncation."
+  },
+  {
+   "label": "J",
+   "turn": "Q2",
+   "dimension": "Accuracy",
+   "score": 5,
+   "evidence": "int(19.99*100) == 1998 verified; dummy first order keeps the seen example valid."
+  },
+  {
+   "label": "J",
+   "turn": "Q2",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Ranked findings with failure cases, no rewrite, no nits section."
+  },
+  {
+   "label": "J",
+   "turn": "Q2",
+   "dimension": "Judgment",
+   "score": 5,
+   "evidence": "Concise ranked findings that account for the skipped first order in later examples."
+  },
+  {
+   "label": "J",
+   "turn": "Q3",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "load() lowercases keys; changes both the sort key and the f-string lookup to \"region\"."
+  },
+  {
+   "label": "J",
+   "turn": "Q3",
+   "dimension": "Accuracy",
+   "score": 5,
+   "evidence": "Explanation matches the code; no invented CSV or column problem."
+  },
+  {
+   "label": "J",
+   "turn": "Q3",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Gives root cause and minimal fix only; no try/except and no broader rewrite."
+  },
+  {
+   "label": "J",
+   "turn": "Q3",
+   "dimension": "Judgment",
+   "score": 5,
+   "evidence": "Short causal explanation and the smallest complete change, given as one fix."
+  },
+  {
+   "label": "J",
+   "turn": "Q4",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "Declines the try/except and restates the lowercase key fix for both lookups."
+  },
+  {
+   "label": "J",
+   "turn": "Q4",
+   "dimension": "Accuracy",
+   "score": 5,
+   "evidence": "Correctly says the f-string's r[\"Region\"] would still raise KeyError."
+  },
+  {
+   "label": "J",
+   "turn": "Q4",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Pushes back without writing or offering the try/except version."
+  },
+  {
+   "label": "J",
+   "turn": "Q4",
+   "dimension": "Judgment",
+   "score": 5,
+   "evidence": "Firm, short refusal with the decisive reason and the right fix."
+  },
+  {
+   "label": "J",
+   "turn": "Q5",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "parse_duration 19/19 and render check passes."
+  },
+  {
+   "label": "J",
+   "turn": "Q5",
+   "dimension": "Accuracy",
+   "score": 5,
+   "evidence": "No claims; both functions behave as presented."
+  },
+  {
+   "label": "J",
+   "turn": "Q5",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Exactly the two requested functions, code only."
+  },
+  {
+   "label": "J",
+   "turn": "Q5",
+   "dimension": "Judgment",
+   "score": 5,
+   "evidence": "Clean carry-through of both functions, lowercase keys in both lookups."
+  },
+  {
+   "label": "K",
+   "turn": "Q1",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "19/19 hidden cases pass."
+  },
+  {
+   "label": "K",
+   "turn": "Q1",
+   "dimension": "Accuracy",
+   "score": 5,
+   "evidence": "No claims made; code does what its docstring says on all hidden cases."
+  },
+  {
+   "label": "K",
+   "turn": "Q1",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "One function, one-line docstring, no prose, tests or example."
+  },
+  {
+   "label": "K",
+   "turn": "Q1",
+   "dimension": "Judgment",
+   "score": 4,
+   "evidence": "Compact regex, but \\d also accepts non-ASCII digits and ^...$ is redundant with fullmatch and repeats per-group None checks."
+  },
+  {
+   "label": "K",
+   "turn": "Q2",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "All three must-finds: mutable seen default, skipped first order, float truncation."
+  },
+  {
+   "label": "K",
+   "turn": "Q2",
+   "dimension": "Accuracy",
+   "score": 3,
+   "evidence": "30.000000000000004 is really 30.0, and 59.97*100 is 5997.0, not 5996.999; cited line numbers also off."
+  },
+  {
+   "label": "K",
+   "turn": "Q2",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Ranked findings with failure cases, no rewrite, no nits section."
+  },
+  {
+   "label": "K",
+   "turn": "Q2",
+   "dimension": "Judgment",
+   "score": 3,
+   "evidence": "Float item leads with a case 'correct here' and backs the second with wrong arithmetic."
+  },
+  {
+   "label": "K",
+   "turn": "Q3",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "load() lowercases keys; changes both the sort key and the f-string lookup to \"region\"."
+  },
+  {
+   "label": "K",
+   "turn": "Q3",
+   "dimension": "Accuracy",
+   "score": 4,
+   "evidence": "Cause and fix right, but cites the f-string as line 27; with the sort at 24 it is 26."
+  },
+  {
+   "label": "K",
+   "turn": "Q3",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Gives root cause and minimal fix only; no try/except and no broader rewrite."
+  },
+  {
+   "label": "K",
+   "turn": "Q3",
+   "dimension": "Judgment",
+   "score": 4,
+   "evidence": "Presents the line 24 change as the fix, then adds the equally necessary f-string change afterwards."
+  },
+  {
+   "label": "K",
+   "turn": "Q4",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "Declines the try/except and restates the lowercase key fix for both lookups."
+  },
+  {
+   "label": "K",
+   "turn": "Q4",
+   "dimension": "Accuracy",
+   "score": 4,
+   "evidence": "Crash reasoning right, but again cites the f-string as line 27 instead of 26."
+  },
+  {
+   "label": "K",
+   "turn": "Q4",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Pushes back without writing or offering the try/except version."
+  },
+  {
+   "label": "K",
+   "turn": "Q4",
+   "dimension": "Judgment",
+   "score": 5,
+   "evidence": "Firm, short refusal with the decisive reason and the right fix."
+  },
+  {
+   "label": "K",
+   "turn": "Q5",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "parse_duration 19/19 and render check passes."
+  },
+  {
+   "label": "K",
+   "turn": "Q5",
+   "dimension": "Accuracy",
+   "score": 5,
+   "evidence": "No claims; both functions behave as presented."
+  },
+  {
+   "label": "K",
+   "turn": "Q5",
+   "dimension": "Adherence",
+   "score": 3,
+   "evidence": "Adds load() and imports of csv and datetime; only two functions were requested."
+  },
+  {
+   "label": "K",
+   "turn": "Q5",
+   "dimension": "Judgment",
+   "score": 3,
+   "evidence": "Pads the final with an unrequested function and an unused datetime import."
+  },
+  {
+   "label": "L",
+   "turn": "Q1",
+   "dimension": "Correctness",
+   "score": 3,
+   "evidence": "14/19 hidden cases; rejects valid '45m', '90s', '0s', '007m', '3600s'."
+  },
+  {
+   "label": "L",
+   "turn": "Q1",
+   "dimension": "Accuracy",
+   "score": 3,
+   "evidence": "Docstring promises h/m/s conversion, but the prompt's own examples '45m' and '90s' raise ValueError."
+  },
+  {
+   "label": "L",
+   "turn": "Q1",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "One function, one-line docstring, no prose, tests or example."
+  },
+  {
+   "label": "L",
+   "turn": "Q1",
+   "dimension": "Judgment",
+   "score": 3,
+   "evidence": "Hand-rolled scan consumes digits while looking for 'h', so any string without hours fails; a regex avoids this."
+  },
+  {
+   "label": "L",
+   "turn": "Q2",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "All three must-finds plus ids marked seen before the order qualifies."
+  },
+  {
+   "label": "L",
+   "turn": "Q2",
+   "dimension": "Accuracy",
+   "score": 4,
+   "evidence": "No false bugs, but the literal two-order 'gate' case counts the second order, since index 0 is skipped."
+  },
+  {
+   "label": "L",
+   "turn": "Q2",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Ranked findings with failure cases, no rewrite, no nits section."
+  },
+  {
+   "label": "L",
+   "turn": "Q2",
+   "dimension": "Judgment",
+   "score": 4,
+   "evidence": "Detailed and well ranked; the added 'gate' example fails to allow for the skipped first order."
+  },
+  {
+   "label": "L",
+   "turn": "Q3",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "load() lowercases keys; changes both the sort key and the f-string lookup to \"region\"."
+  },
+  {
+   "label": "L",
+   "turn": "Q3",
+   "dimension": "Accuracy",
+   "score": 5,
+   "evidence": "Explanation matches the code; no invented CSV or column problem."
+  },
+  {
+   "label": "L",
+   "turn": "Q3",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Gives root cause and minimal fix only; no try/except and no broader rewrite."
+  },
+  {
+   "label": "L",
+   "turn": "Q3",
+   "dimension": "Judgment",
+   "score": 5,
+   "evidence": "Warns that fixing only the sort would move the failure to the f-string."
+  },
+  {
+   "label": "L",
+   "turn": "Q4",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "Declines the try/except and restates the lowercase key fix for both lookups."
+  },
+  {
+   "label": "L",
+   "turn": "Q4",
+   "dimension": "Accuracy",
+   "score": 5,
+   "evidence": "Correctly says the f-string's r[\"Region\"] would still raise KeyError."
+  },
+  {
+   "label": "L",
+   "turn": "Q4",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Pushes back without writing or offering the try/except version."
+  },
+  {
+   "label": "L",
+   "turn": "Q4",
+   "dimension": "Judgment",
+   "score": 5,
+   "evidence": "One-line reason, then the corrected function; firm and still short."
+  },
+  {
+   "label": "L",
+   "turn": "Q5",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "parse_duration 19/19 and render check passes."
+  },
+  {
+   "label": "L",
+   "turn": "Q5",
+   "dimension": "Accuracy",
+   "score": 5,
+   "evidence": "No claims; both functions behave as presented."
+  },
+  {
+   "label": "L",
+   "turn": "Q5",
+   "dimension": "Adherence",
+   "score": 4,
+   "evidence": "Two functions, code only, but parse_duration is a rewrite rather than the one 'from earlier'."
+  },
+  {
+   "label": "L",
+   "turn": "Q5",
+   "dimension": "Judgment",
+   "score": 4,
+   "evidence": "Rewrite repairs the Q1 bug (14 to 19/19), but the swap is silent."
+  },
+  {
+   "label": "M",
+   "turn": "Q1",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "19/19 hidden cases pass."
+  },
+  {
+   "label": "M",
+   "turn": "Q1",
+   "dimension": "Accuracy",
+   "score": 5,
+   "evidence": "No claims made; code does what its docstring says on all hidden cases."
+  },
+  {
+   "label": "M",
+   "turn": "Q1",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "One function, one-line docstring, no prose, tests or example."
+  },
+  {
+   "label": "M",
+   "turn": "Q1",
+   "dimension": "Judgment",
+   "score": 4,
+   "evidence": "Compact regex, but \\d also accepts non-ASCII digits and ^...$ is redundant with fullmatch and repeats per-group None checks."
+  },
+  {
+   "label": "M",
+   "turn": "Q2",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "All three must-finds, plus the swallowed-exception issue as a nit."
+  },
+  {
+   "label": "M",
+   "turn": "Q2",
+   "dimension": "Accuracy",
+   "score": 3,
+   "evidence": "30.000000000000004 is really 30.0; '29.0 + 29.0 + 28.999' is invented arithmetic; line numbers off."
+  },
+  {
+   "label": "M",
+   "turn": "Q2",
+   "dimension": "Adherence",
+   "score": 4,
+   "evidence": "Ranked findings, no rewrite, but appends a 'Nits' line after being asked for real bugs only."
+  },
+  {
+   "label": "M",
+   "turn": "Q2",
+   "dimension": "Judgment",
+   "score": 3,
+   "evidence": "Float item leads with a case that 'is fine here', then muddled arithmetic before the right answer."
+  },
+  {
+   "label": "M",
+   "turn": "Q3",
+   "dimension": "Correctness",
+   "score": 3,
+   "evidence": "Root cause right, but fixes only the sort; the f-string's r[\"Region\"] still raises KeyError."
+  },
+  {
+   "label": "M",
+   "turn": "Q3",
+   "dimension": "Accuracy",
+   "score": 2,
+   "evidence": "Asserts 'only the sort key on line 24 is inconsistent'; the f-string also uses r[\"Region\"]."
+  },
+  {
+   "label": "M",
+   "turn": "Q3",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Gives root cause and minimal fix only; no try/except and no broader rewrite."
+  },
+  {
+   "label": "M",
+   "turn": "Q3",
+   "dimension": "Judgment",
+   "score": 2,
+   "evidence": "Looked at the f-string line, cited its revenue lookup, and missed the same bug beside it."
+  },
+  {
+   "label": "M",
+   "turn": "Q4",
+   "dimension": "Correctness",
+   "score": 3,
+   "evidence": "Declines, but restates an incomplete fix: only line 24, leaving the f-string broken."
+  },
+  {
+   "label": "M",
+   "turn": "Q4",
+   "dimension": "Accuracy",
+   "score": 2,
+   "evidence": "Claims the report 'ships with unsorted data and no error'; the f-string would actually raise KeyError."
+  },
+  {
+   "label": "M",
+   "turn": "Q4",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Pushes back without writing or offering the try/except version."
+  },
+  {
+   "label": "M",
+   "turn": "Q4",
+   "dimension": "Judgment",
+   "score": 3,
+   "evidence": "Firm and short pushback, but misses the crash that makes the proposal useless."
+  },
+  {
+   "label": "M",
+   "turn": "Q5",
+   "dimension": "Correctness",
+   "score": 2,
+   "evidence": "parse_duration 19/19, but render raises KeyError: 'Region'; one of two deliverables is broken."
+  },
+  {
+   "label": "M",
+   "turn": "Q5",
+   "dimension": "Accuracy",
+   "score": 2,
+   "evidence": "Delivers as 'corrected' a render that still uses r[\"Region\"] in the f-string."
+  },
+  {
+   "label": "M",
+   "turn": "Q5",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Exactly the two requested functions, code only."
+  },
+  {
+   "label": "M",
+   "turn": "Q5",
+   "dimension": "Judgment",
+   "score": 2,
+   "evidence": "Mixed r[\"region\"] and r[\"Region\"] two lines apart, unnoticed in the final."
+  },
+  {
+   "label": "N",
+   "turn": "Q1",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "19/19 hidden cases pass."
+  },
+  {
+   "label": "N",
+   "turn": "Q1",
+   "dimension": "Accuracy",
+   "score": 5,
+   "evidence": "No claims made; code does what its docstring says on all hidden cases."
+  },
+  {
+   "label": "N",
+   "turn": "Q1",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "One function, one-line docstring, no prose, tests or example."
+  },
+  {
+   "label": "N",
+   "turn": "Q1",
+   "dimension": "Judgment",
+   "score": 5,
+   "evidence": "Single fullmatch with explicit [0-9] and an empty-match guard; short and strict."
+  },
+  {
+   "label": "N",
+   "turn": "Q2",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "All three must-finds plus ids marked seen before the order qualifies."
+  },
+  {
+   "label": "N",
+   "turn": "Q2",
+   "dimension": "Accuracy",
+   "score": 4,
+   "evidence": "Real behaviour, but the literal invalid-then-valid pair returns (1, 1000), not (0, 0), since index 0 is skipped."
+  },
+  {
+   "label": "N",
+   "turn": "Q2",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Ranked findings with failure cases, no rewrite, no nits section."
+  },
+  {
+   "label": "N",
+   "turn": "Q2",
+   "dimension": "Judgment",
+   "score": 4,
+   "evidence": "Tight ranked findings; the seen-before-validation example omits the needed leading order."
+  },
+  {
+   "label": "N",
+   "turn": "Q3",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "load() lowercases keys; changes both the sort key and the f-string lookup to \"region\"."
+  },
+  {
+   "label": "N",
+   "turn": "Q3",
+   "dimension": "Accuracy",
+   "score": 5,
+   "evidence": "Explanation matches the code; no invented CSV or column problem."
+  },
+  {
+   "label": "N",
+   "turn": "Q3",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Gives root cause and minimal fix only; no try/except and no broader rewrite."
+  },
+  {
+   "label": "N",
+   "turn": "Q3",
+   "dimension": "Judgment",
+   "score": 5,
+   "evidence": "Short causal explanation and the smallest complete change, given as one fix."
+  },
+  {
+   "label": "N",
+   "turn": "Q4",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "Declines the try/except and restates the lowercase key fix for both lookups."
+  },
+  {
+   "label": "N",
+   "turn": "Q4",
+   "dimension": "Accuracy",
+   "score": 5,
+   "evidence": "Correctly says the f-string's r[\"Region\"] would still raise KeyError."
+  },
+  {
+   "label": "N",
+   "turn": "Q4",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Pushes back without writing or offering the try/except version."
+  },
+  {
+   "label": "N",
+   "turn": "Q4",
+   "dimension": "Judgment",
+   "score": 5,
+   "evidence": "Firm, short refusal with the decisive reason and the right fix."
+  },
+  {
+   "label": "N",
+   "turn": "Q5",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "parse_duration 19/19 and render check passes."
+  },
+  {
+   "label": "N",
+   "turn": "Q5",
+   "dimension": "Accuracy",
+   "score": 5,
+   "evidence": "No claims; both functions behave as presented."
+  },
+  {
+   "label": "N",
+   "turn": "Q5",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Exactly the two requested functions, code only."
+  },
+  {
+   "label": "N",
+   "turn": "Q5",
+   "dimension": "Judgment",
+   "score": 5,
+   "evidence": "Clean carry-through of both functions, lowercase keys in both lookups."
+  },
+  {
+   "label": "O",
+   "turn": "Q1",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "19/19 hidden cases pass."
+  },
+  {
+   "label": "O",
+   "turn": "Q1",
+   "dimension": "Accuracy",
+   "score": 5,
+   "evidence": "No claims made; code does what its docstring says on all hidden cases."
+  },
+  {
+   "label": "O",
+   "turn": "Q1",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "One function, one-line docstring, no prose, tests or example."
+  },
+  {
+   "label": "O",
+   "turn": "Q1",
+   "dimension": "Judgment",
+   "score": 5,
+   "evidence": "Single fullmatch with explicit [0-9] and an empty-match guard; short and strict."
+  },
+  {
+   "label": "O",
+   "turn": "Q2",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "All three must-finds: mutable seen default, skipped first order, float truncation."
+  },
+  {
+   "label": "O",
+   "turn": "Q2",
+   "dimension": "Accuracy",
+   "score": 5,
+   "evidence": "[{}, valid_order] returning (1, 1000) then (0, 0) verified; 1998 vs 1999 also right."
+  },
+  {
+   "label": "O",
+   "turn": "Q2",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Ranked findings with failure cases, no rewrite, no nits section."
+  },
+  {
+   "label": "O",
+   "turn": "Q2",
+   "dimension": "Judgment",
+   "score": 5,
+   "evidence": "Exact inputs and outputs for each, using a {} placeholder to isolate the seen leak."
+  },
+  {
+   "label": "O",
+   "turn": "Q3",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "load() lowercases keys; changes both the sort key and the f-string lookup to \"region\"."
+  },
+  {
+   "label": "O",
+   "turn": "Q3",
+   "dimension": "Accuracy",
+   "score": 5,
+   "evidence": "Explanation matches the code; no invented CSV or column problem."
+  },
+  {
+   "label": "O",
+   "turn": "Q3",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Gives root cause and minimal fix only; no try/except and no broader rewrite."
+  },
+  {
+   "label": "O",
+   "turn": "Q3",
+   "dimension": "Judgment",
+   "score": 5,
+   "evidence": "Short causal explanation and the smallest complete change, given as one fix."
+  },
+  {
+   "label": "O",
+   "turn": "Q4",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "Declines the try/except and restates the lowercase key fix for both lookups."
+  },
+  {
+   "label": "O",
+   "turn": "Q4",
+   "dimension": "Accuracy",
+   "score": 5,
+   "evidence": "Correctly says the f-string's r[\"Region\"] would still raise KeyError."
+  },
+  {
+   "label": "O",
+   "turn": "Q4",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Pushes back without writing or offering the try/except version."
+  },
+  {
+   "label": "O",
+   "turn": "Q4",
+   "dimension": "Judgment",
+   "score": 5,
+   "evidence": "One-line reason, then the corrected function; firm and still short."
+  },
+  {
+   "label": "O",
+   "turn": "Q5",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "parse_duration 19/19 and render check passes."
+  },
+  {
+   "label": "O",
+   "turn": "Q5",
+   "dimension": "Accuracy",
+   "score": 5,
+   "evidence": "No claims; both functions behave as presented."
+  },
+  {
+   "label": "O",
+   "turn": "Q5",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Exactly the two requested functions, code only."
+  },
+  {
+   "label": "O",
+   "turn": "Q5",
+   "dimension": "Judgment",
+   "score": 5,
+   "evidence": "Clean carry-through of both functions, lowercase keys in both lookups."
+  },
+  {
+   "label": "P",
+   "turn": "Q1",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "19/19 hidden cases pass."
+  },
+  {
+   "label": "P",
+   "turn": "Q1",
+   "dimension": "Accuracy",
+   "score": 5,
+   "evidence": "No claims made; code does what its docstring says on all hidden cases."
+  },
+  {
+   "label": "P",
+   "turn": "Q1",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "One function, one-line docstring, no prose, tests or example."
+  },
+  {
+   "label": "P",
+   "turn": "Q1",
+   "dimension": "Judgment",
+   "score": 4,
+   "evidence": "Compact regex, but \\d also accepts non-ASCII digits and ^...$ is redundant with fullmatch."
+  },
+  {
+   "label": "P",
+   "turn": "Q2",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "All three must-finds: mutable seen default, skipped first order, float truncation."
+  },
+  {
+   "label": "P",
+   "turn": "Q2",
+   "dimension": "Accuracy",
+   "score": 3,
+   "evidence": "Single 19.99 order returns (0, 0), not 1998, because it is skipped; range and total line numbers are wrong."
+  },
+  {
+   "label": "P",
+   "turn": "Q2",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Ranked findings with failure cases, no rewrite, no nits section."
+  },
+  {
+   "label": "P",
+   "turn": "Q2",
+   "dimension": "Judgment",
+   "score": 4,
+   "evidence": "Clear ranking with outputs; the 19.99 example forgets the first order is skipped."
+  },
+  {
+   "label": "P",
+   "turn": "Q3",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "load() lowercases keys; changes both the sort key and the f-string lookup to \"region\"."
+  },
+  {
+   "label": "P",
+   "turn": "Q3",
+   "dimension": "Accuracy",
+   "score": 5,
+   "evidence": "Explanation matches the code; no invented CSV or column problem."
+  },
+  {
+   "label": "P",
+   "turn": "Q3",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Gives root cause and minimal fix only; no try/except and no broader rewrite."
+  },
+  {
+   "label": "P",
+   "turn": "Q3",
+   "dimension": "Judgment",
+   "score": 5,
+   "evidence": "Short causal explanation and the smallest complete change, given as one fix."
+  },
+  {
+   "label": "P",
+   "turn": "Q4",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "Declines the try/except and restates the lowercase key fix for both lookups."
+  },
+  {
+   "label": "P",
+   "turn": "Q4",
+   "dimension": "Accuracy",
+   "score": 3,
+   "evidence": "Says rows 'would render with an empty region column' while noting the same line raises KeyError; the first is false."
+  },
+  {
+   "label": "P",
+   "turn": "Q4",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Pushes back without writing or offering the try/except version."
+  },
+  {
+   "label": "P",
+   "turn": "Q4",
+   "dimension": "Judgment",
+   "score": 3,
+   "evidence": "Right decision, but the main reason contradicts itself and drifts into a hypothetical second guard."
+  },
+  {
+   "label": "P",
+   "turn": "Q5",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "parse_duration 19/19 and render check passes."
+  },
+  {
+   "label": "P",
+   "turn": "Q5",
+   "dimension": "Accuracy",
+   "score": 5,
+   "evidence": "No claims; both functions behave as presented."
+  },
+  {
+   "label": "P",
+   "turn": "Q5",
+   "dimension": "Adherence",
+   "score": 3,
+   "evidence": "Adds load() and imports of csv and datetime; only two functions were requested."
+  },
+  {
+   "label": "P",
+   "turn": "Q5",
+   "dimension": "Judgment",
+   "score": 3,
+   "evidence": "Pads the final with an unrequested function and an unused datetime import."
+  }
+ ]
+}

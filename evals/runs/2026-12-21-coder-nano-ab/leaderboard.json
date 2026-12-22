@@ -1,0 +1,35 @@
+{
+  "sorted_by": "rubric",
+  "order": [
+    "coder-mistral5",
+    "coder"
+  ],
+  "rows": {
+    "coder": {
+      "n": 8,
+      "rubric": 90.62,
+      "dims": {
+        "Accuracy": 21.88,
+        "Adherence": 24,
+        "Correctness": 24.19,
+        "Judgment": 20.56
+      },
+      "objective": 99.7,
+      "tok_s": 55.9,
+      "wall_s": 19.1
+    },
+    "coder-mistral5": {
+      "n": 8,
+      "rubric": 96.75,
+      "dims": {
+        "Accuracy": 24.06,
+        "Adherence": 24.94,
+        "Correctness": 24.25,
+        "Judgment": 23.5
+      },
+      "objective": 95.2,
+      "tok_s": 98.2,
+      "wall_s": 63.8
+    }
+  }
+}

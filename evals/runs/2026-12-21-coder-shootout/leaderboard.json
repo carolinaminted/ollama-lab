@@ -1,0 +1,63 @@
+{
+  "sorted_by": "rubric",
+  "order": [
+    "coder-mistral5@low",
+    "coder-mistral5@high",
+    "coder-mistral5-noprompt@low",
+    "coder@off"
+  ],
+  "rows": {
+    "coder-mistral5@high": {
+      "n": 2,
+      "rubric": 98.5,
+      "dims": {
+        "Accuracy": 25,
+        "Adherence": 25,
+        "Correctness": 25,
+        "Judgment": 23.5
+      },
+      "objective": 100.0,
+      "tok_s": 92.0,
+      "wall_s": 110.1
+    },
+    "coder@off": {
+      "n": 2,
+      "rubric": 83.5,
+      "dims": {
+        "Accuracy": 20,
+        "Adherence": 24.5,
+        "Correctness": 21.5,
+        "Judgment": 17.5
+      },
+      "objective": 76.9,
+      "tok_s": 53.3,
+      "wall_s": 26.4
+    },
+    "coder-mistral5@low": {
+      "n": 2,
+      "rubric": 98.75,
+      "dims": {
+        "Accuracy": 24.75,
+        "Adherence": 25,
+        "Correctness": 25,
+        "Judgment": 24
+      },
+      "objective": 100.0,
+      "tok_s": 89.8,
+      "wall_s": 84.0
+    },
+    "coder-mistral5-noprompt@low": {
+      "n": 2,
+      "rubric": 95.25,
+      "dims": {
+        "Accuracy": 24,
+        "Adherence": 24.75,
+        "Correctness": 24.5,
+        "Judgment": 22
+      },
+      "objective": 100.0,
+      "tok_s": 79.1,
+      "wall_s": 68.6
+    }
+  }
+}
