@@ -65,7 +65,7 @@ takes about 3× as long per session.
 
 `coder-mistral5` at think low, to an n ≥ 4 A/B against `coder`. Before it:
 
-1. Rerun the live `coder` on this thread to see whether the parser failure repeats on Ollama 0.40.25. If it does, that
-   is a production problem whatever happens with Nano.
+1. Done 2026-12-21: the live `coder` was rerun 4 times and passed every check (`2026-12-21-live-rerun.md`). The parser
+   failure looks like an outlier, so 95.25 (12-04 A/B) is a fairer bar than 83.5.
 2. Decide how much wall time the role can afford. At 3.2×, the pass signal needs an explicit wall-time limit.
 3. Consider a `coder` arm with thinking on, to separate "Nano is better" from "thinking helps".

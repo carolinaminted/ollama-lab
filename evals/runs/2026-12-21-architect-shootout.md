@@ -48,8 +48,8 @@ run-to-run spread (12), so the pre-registered finalist rule is not met. Most of 
 ## Reading
 
 - **The live build returned an empty answer.** qwen4 run 1 used all 16,384 `num_predict` tokens on Q3 and returned
-  nothing. Its highest turn in the 12-04 shootout was 7,882. The server moved from Ollama 0.40.21 to 0.40.25 in
-  between; one failure does not show whether that is the cause.
+  nothing. Its highest turn across ten 12-04 runs was 5,375. The server moved from Ollama 0.40.21 to 0.40.25 in
+  between. A same-day rerun gave 0 empty answers in 4 runs (`2026-12-21-live-rerun.md`), so it looks like an outlier.
 - **Without Q3 the gap is 2.5 points of 100.** Against qwen4's clean run alone, Nano leads by about 4 of 125. The "without
   Q3" view was added after seeing the data, so it is a reading aid, not a criterion.
 - **Nano's real strength here is Q4** (pushback on the overbuilt pivot): 22.75 vs 18.5. qwen4 is slightly ahead on
@@ -73,7 +73,6 @@ run-to-run spread (12), so the pre-registered finalist rule is not met. Most of 
 
 ## Next
 
-1. Find out how often the live qwen4 build hits the 16,384 cap on Ollama 0.40.25 (repeat Q1–Q3). This matters
-   whatever happens with Nano, because it is a production build.
-2. Then decide on an n ≥ 4 A/B of `architect-mistral5` vs `architect-high-fast`, with empty answers and wall time in
-   the pass signal. This round alone does not earn it.
+1. Done 2026-12-21: the live build was rerun 4 times with no cap hits or empty answers (`2026-12-21-live-rerun.md`).
+2. No A/B is planned. The finalist rule was not met, the rerun suggests the lead rested on an outlier, and clean qwen4
+   sessions run about 2.2 times as fast as Nano's.
