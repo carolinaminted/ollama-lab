@@ -1,0 +1,54 @@
+{
+  "sorted_by": "rubric",
+  "order": [
+    "architect-mistral5",
+    "architect-high-fast",
+    "architect-mistral5-noprompt"
+  ],
+  "rows": {
+    "architect-mistral5-noprompt": {
+      "n": 2,
+      "rubric": 90.25,
+      "dims": {
+        "Adherence": 18.25,
+        "Fidelity": 20.75,
+        "Judgment": 16,
+        "Task": 17.25,
+        "Tone": 18.0
+      },
+      "objective": 89.5,
+      "tok_s": 82.1,
+      "wall_s": 469.2
+    },
+    "architect-high-fast": {
+      "n": 2,
+      "rubric": 93.0,
+      "dims": {
+        "Adherence": 17.5,
+        "Fidelity": 19,
+        "Judgment": 20.25,
+        "Task": 18.25,
+        "Tone": 18.0
+      },
+      "objective": 81.6,
+      "tok_s": 113.6,
+      "wall_s": 174.4
+    },
+    "architect-mistral5": {
+      "n": 2,
+      "rubric": 103.25,
+      "dims": {
+        "Adherence": 21,
+        "Fidelity": 23.75,
+        "Judgment": 19.75,
+        "Task": 18.0,
+        "Tone": 20.75
+      },
+      "objective": 97.4,
+      "tok_s": 82.6,
+      "wall_s": 257.5,
+      "lift_rubric": 13.0,
+      "lift_objective": 7.9
+    }
+  }
+}

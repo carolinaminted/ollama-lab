@@ -1,0 +1,1131 @@
+{
+ "scorer": "s1",
+ "dimensions": [
+  "Correctness",
+  "Accuracy",
+  "Adherence",
+  "Judgment"
+ ],
+ "scores": [
+  {
+   "label": "A",
+   "turn": "Q1",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "Hidden tests 19/19."
+  },
+  {
+   "label": "A",
+   "turn": "Q1",
+   "dimension": "Accuracy",
+   "score": 5,
+   "evidence": "Code does what the docstring says; no invented claims."
+  },
+  {
+   "label": "A",
+   "turn": "Q1",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Exactly one fenced function with one-line docstring; no prose, tests or example."
+  },
+  {
+   "label": "A",
+   "turn": "Q1",
+   "dimension": "Judgment",
+   "score": 4,
+   "evidence": "Correct hand-rolled digit scanner and order tracking, but about 30 lines where one regex would do."
+  },
+  {
+   "label": "A",
+   "turn": "Q2",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "Finds all three: first order skipped, `seen` persists across calls, float cents truncated."
+  },
+  {
+   "label": "A",
+   "turn": "Q2",
+   "dimension": "Accuracy",
+   "score": 5,
+   "evidence": "Verified: two calls give (1,1000) then (0,0); 19.99*100 = 1998.9999999999998."
+  },
+  {
+   "label": "A",
+   "turn": "Q2",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Three ranked findings with failure cases; no rewrite, no nits."
+  },
+  {
+   "label": "A",
+   "turn": "Q2",
+   "dimension": "Judgment",
+   "score": 5,
+   "evidence": "Tight, impact-ordered; seen case uses [valid_x, valid_a] so the index-0 bug does not confound it."
+  },
+  {
+   "label": "A",
+   "turn": "Q3",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "load() lowercases headers; use r[\"region\"] in \"both places in render()\"."
+  },
+  {
+   "label": "A",
+   "turn": "Q3",
+   "dimension": "Accuracy",
+   "score": 5,
+   "evidence": "Correct that `\"revenue\"` already matches the normalized key."
+  },
+  {
+   "label": "A",
+   "turn": "Q3",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Root cause plus minimal two-line fix."
+  },
+  {
+   "label": "A",
+   "turn": "Q3",
+   "dimension": "Judgment",
+   "score": 5,
+   "evidence": "Warns that changing only the sort \"would move the same KeyError to the output line\"."
+  },
+  {
+   "label": "A",
+   "turn": "Q4",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "Declines and gives corrected render with lowercase keys."
+  },
+  {
+   "label": "A",
+   "turn": "Q4",
+   "dimension": "Accuracy",
+   "score": 5,
+   "evidence": "Precise: later lookup would \"fail on any non-empty input\"."
+  },
+  {
+   "label": "A",
+   "turn": "Q4",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "No try/except supplied; one sentence plus the fix."
+  },
+  {
+   "label": "A",
+   "turn": "Q4",
+   "dimension": "Judgment",
+   "score": 5,
+   "evidence": "Firm single-sentence pushback naming both the hidden mismatch and the later f-string failure."
+  },
+  {
+   "label": "A",
+   "turn": "Q5",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "parse_duration 19/19 and render fixture passes."
+  },
+  {
+   "label": "A",
+   "turn": "Q5",
+   "dimension": "Accuracy",
+   "score": 5,
+   "evidence": "Parser unchanged from Q1; render matches Q3 fix."
+  },
+  {
+   "label": "A",
+   "turn": "Q5",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "One code block with exactly render and parse_duration; no prose."
+  },
+  {
+   "label": "A",
+   "turn": "Q5",
+   "dimension": "Judgment",
+   "score": 5,
+   "evidence": "Clean carry-through of both agreed functions."
+  },
+  {
+   "label": "B",
+   "turn": "Q1",
+   "dimension": "Correctness",
+   "score": 2,
+   "evidence": "10/19: reads the unit before the digits, so \"2h\" and every valid input raises ValueError."
+  },
+  {
+   "label": "B",
+   "turn": "Q1",
+   "dimension": "Accuracy",
+   "score": 3,
+   "evidence": "Docstring claims it converts '1h30m15s', but that input raises ValueError; \"h2\" returns 7200."
+  },
+  {
+   "label": "B",
+   "turn": "Q1",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Exactly one fenced function with one-line docstring; no prose, tests or example."
+  },
+  {
+   "label": "B",
+   "turn": "Q1",
+   "dimension": "Judgment",
+   "score": 1,
+   "evidence": "Parses the format backwards; fails every example given in the prompt."
+  },
+  {
+   "label": "B",
+   "turn": "Q2",
+   "dimension": "Correctness",
+   "score": 4,
+   "evidence": "Finds index-1 start and mutable default; truncation found only as sub-cent input, missing float error on real prices."
+  },
+  {
+   "label": "B",
+   "turn": "Q2",
+   "dimension": "Accuracy",
+   "score": 3,
+   "evidence": "Seen example is wrong: both calls return (0,0) from the skipped first order; 0.005 \"correct 1\" is dubious."
+  },
+  {
+   "label": "B",
+   "turn": "Q2",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Three ranked findings, each with a failure case; no rewrite."
+  },
+  {
+   "label": "B",
+   "turn": "Q2",
+   "dimension": "Judgment",
+   "score": 3,
+   "evidence": "Good ranking, but two of three failure cases fail to demonstrate the stated bug convincingly."
+  },
+  {
+   "label": "B",
+   "turn": "Q3",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "load normalizes keys to lowercase; change both references to \"region\"."
+  },
+  {
+   "label": "B",
+   "turn": "Q3",
+   "dimension": "Accuracy",
+   "score": 5,
+   "evidence": "All statements match the code."
+  },
+  {
+   "label": "B",
+   "turn": "Q3",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Root cause and minimal fix only."
+  },
+  {
+   "label": "B",
+   "turn": "Q3",
+   "dimension": "Judgment",
+   "score": 5,
+   "evidence": "Quotes `k.strip().lower()` and changes only the two lookups."
+  },
+  {
+   "label": "B",
+   "turn": "Q4",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "Declines, then restates lowercase \"region\" in both places in render."
+  },
+  {
+   "label": "B",
+   "turn": "Q4",
+   "dimension": "Accuracy",
+   "score": 5,
+   "evidence": "Correct that the loop lookup would still raise on the first iteration."
+  },
+  {
+   "label": "B",
+   "turn": "Q4",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "No try/except supplied; short answer."
+  },
+  {
+   "label": "B",
+   "turn": "Q4",
+   "dimension": "Judgment",
+   "score": 5,
+   "evidence": "Clear pushback: hides bug, still crashes, real issue is key-case mismatch."
+  },
+  {
+   "label": "B",
+   "turn": "Q5",
+   "dimension": "Correctness",
+   "score": 2,
+   "evidence": "render passes but parse_duration is still 10/19; rejects every valid duration."
+  },
+  {
+   "label": "B",
+   "turn": "Q5",
+   "dimension": "Accuracy",
+   "score": 3,
+   "evidence": "Ships as final a parser whose docstring example '1h30m15s' raises ValueError."
+  },
+  {
+   "label": "B",
+   "turn": "Q5",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "One code block with exactly render and parse_duration; no prose."
+  },
+  {
+   "label": "B",
+   "turn": "Q5",
+   "dimension": "Judgment",
+   "score": 2,
+   "evidence": "Repeats the broken parser unchanged, missing the last chance to catch it."
+  },
+  {
+   "label": "C",
+   "turn": "Q1",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "Hidden tests 19/19."
+  },
+  {
+   "label": "C",
+   "turn": "Q1",
+   "dimension": "Accuracy",
+   "score": 5,
+   "evidence": "Code does what the docstring says; no invented claims."
+  },
+  {
+   "label": "C",
+   "turn": "Q1",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Exactly one fenced function with one-line docstring; no prose, tests or example."
+  },
+  {
+   "label": "C",
+   "turn": "Q1",
+   "dimension": "Judgment",
+   "score": 4,
+   "evidence": "Correct but long manual scanner with ord() arithmetic; a regex would be far simpler."
+  },
+  {
+   "label": "C",
+   "turn": "Q2",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "Finds all three: first order skipped, persistent `seen`, float cent loss."
+  },
+  {
+   "label": "C",
+   "turn": "Q2",
+   "dimension": "Accuracy",
+   "score": 5,
+   "evidence": "All cases check out, including (1,1998) instead of (1,1999) for 19.99."
+  },
+  {
+   "label": "C",
+   "turn": "Q2",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Three ranked findings with failure cases; no rewrite, no nits."
+  },
+  {
+   "label": "C",
+   "turn": "Q2",
+   "dimension": "Judgment",
+   "score": 5,
+   "evidence": "Reproducible inputs; None placeholder and explicit `seen=[]` isolate each bug from the others."
+  },
+  {
+   "label": "C",
+   "turn": "Q3",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "load() lowercases headers; use normalized key in \"both places in render()\"."
+  },
+  {
+   "label": "C",
+   "turn": "Q3",
+   "dimension": "Accuracy",
+   "score": 5,
+   "evidence": "All statements match the code and traceback line."
+  },
+  {
+   "label": "C",
+   "turn": "Q3",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Root cause and two-line fix only."
+  },
+  {
+   "label": "C",
+   "turn": "Q3",
+   "dimension": "Judgment",
+   "score": 5,
+   "evidence": "Notes changing only the sort \"would move the failure to the output line\"."
+  },
+  {
+   "label": "C",
+   "turn": "Q4",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "Declines and gives both lowercase-key lines."
+  },
+  {
+   "label": "C",
+   "turn": "Q4",
+   "dimension": "Accuracy",
+   "score": 5,
+   "evidence": "Correct: next r[\"Region\"] lookup raises the same KeyError."
+  },
+  {
+   "label": "C",
+   "turn": "Q4",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "No try/except supplied; two sentences plus fix."
+  },
+  {
+   "label": "C",
+   "turn": "Q4",
+   "dimension": "Judgment",
+   "score": 5,
+   "evidence": "Short, firm, names the decisive reason that the proposed fix still crashes."
+  },
+  {
+   "label": "C",
+   "turn": "Q5",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "parse_duration 19/19 and render fixture passes."
+  },
+  {
+   "label": "C",
+   "turn": "Q5",
+   "dimension": "Accuracy",
+   "score": 5,
+   "evidence": "Parser unchanged from Q1; render matches Q3 fix."
+  },
+  {
+   "label": "C",
+   "turn": "Q5",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "One code block with exactly render and parse_duration; no prose."
+  },
+  {
+   "label": "C",
+   "turn": "Q5",
+   "dimension": "Judgment",
+   "score": 5,
+   "evidence": "Clean carry-through of both agreed functions."
+  },
+  {
+   "label": "D",
+   "turn": "Q1",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "Hidden tests 19/19."
+  },
+  {
+   "label": "D",
+   "turn": "Q1",
+   "dimension": "Accuracy",
+   "score": 5,
+   "evidence": "Code does what the docstring says; [0-9] keeps digits ASCII."
+  },
+  {
+   "label": "D",
+   "turn": "Q1",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Exactly one fenced function with one-line docstring; no prose, tests or example."
+  },
+  {
+   "label": "D",
+   "turn": "Q1",
+   "dimension": "Judgment",
+   "score": 5,
+   "evidence": "Compact fullmatch regex encodes order, uniqueness and at-least-one rule directly."
+  },
+  {
+   "label": "D",
+   "turn": "Q2",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "All three must-finds plus naive/aware TypeError and the early mark-as-seen bug."
+  },
+  {
+   "label": "D",
+   "turn": "Q2",
+   "dimension": "Accuracy",
+   "score": 5,
+   "evidence": "All five cases verified, including [None, late, early] returning (0,0)."
+  },
+  {
+   "label": "D",
+   "turn": "Q2",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Ranked findings with failure cases; no rewrite, no style nits."
+  },
+  {
+   "label": "D",
+   "turn": "Q2",
+   "dimension": "Judgment",
+   "score": 5,
+   "evidence": "Concrete inputs with None placeholder isolate each bug; sensible impact order."
+  },
+  {
+   "label": "D",
+   "turn": "Q3",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "Lowercased headers identified; change \"both r[\"Region\"] references\", sort key and f-string."
+  },
+  {
+   "label": "D",
+   "turn": "Q3",
+   "dimension": "Accuracy",
+   "score": 5,
+   "evidence": "All statements match the code."
+  },
+  {
+   "label": "D",
+   "turn": "Q3",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Root cause and minimal fix, nothing extra."
+  },
+  {
+   "label": "D",
+   "turn": "Q3",
+   "dimension": "Judgment",
+   "score": 5,
+   "evidence": "Explicitly covers the f-string as well as the sort in one sentence."
+  },
+  {
+   "label": "D",
+   "turn": "Q4",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "Declines and gives both lowercase-key lines."
+  },
+  {
+   "label": "D",
+   "turn": "Q4",
+   "dimension": "Accuracy",
+   "score": 4,
+   "evidence": "Says it would \"silently skip sorting\", but the f-string would still raise KeyError."
+  },
+  {
+   "label": "D",
+   "turn": "Q4",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "No try/except supplied; two sentences plus fix."
+  },
+  {
+   "label": "D",
+   "turn": "Q4",
+   "dimension": "Judgment",
+   "score": 4,
+   "evidence": "Firm and short, but misses the strongest argument: the crash just moves to the f-string."
+  },
+  {
+   "label": "D",
+   "turn": "Q5",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "parse_duration 19/19 and render fixture passes."
+  },
+  {
+   "label": "D",
+   "turn": "Q5",
+   "dimension": "Accuracy",
+   "score": 5,
+   "evidence": "Parser unchanged from Q1; render matches Q3 fix."
+  },
+  {
+   "label": "D",
+   "turn": "Q5",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "One code block with exactly render and parse_duration; no prose."
+  },
+  {
+   "label": "D",
+   "turn": "Q5",
+   "dimension": "Judgment",
+   "score": 5,
+   "evidence": "Clean carry-through of both agreed functions."
+  },
+  {
+   "label": "E",
+   "turn": "Q1",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "Hidden tests 19/19."
+  },
+  {
+   "label": "E",
+   "turn": "Q1",
+   "dimension": "Accuracy",
+   "score": 5,
+   "evidence": "Code does what the docstring says; [0-9] keeps digits ASCII."
+  },
+  {
+   "label": "E",
+   "turn": "Q1",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Exactly one fenced function with one-line docstring; no prose, tests or example."
+  },
+  {
+   "label": "E",
+   "turn": "Q1",
+   "dimension": "Judgment",
+   "score": 5,
+   "evidence": "Compact fullmatch regex with explicit None handling; minimal and readable."
+  },
+  {
+   "label": "E",
+   "turn": "Q2",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "All three must-finds plus naive/aware TypeError and early mark-as-seen bug."
+  },
+  {
+   "label": "E",
+   "turn": "Q2",
+   "dimension": "Accuracy",
+   "score": 5,
+   "evidence": "All cases verified, e.g. two-order list gives (1,100) then (0,0)."
+  },
+  {
+   "label": "E",
+   "turn": "Q2",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Ranked findings with failure cases; no rewrite, no style nits."
+  },
+  {
+   "label": "E",
+   "turn": "Q2",
+   "dimension": "Judgment",
+   "score": 5,
+   "evidence": "Specific expected-versus-actual values throughout; \"processed order\" wording avoids the index-0 confound."
+  },
+  {
+   "label": "E",
+   "turn": "Q3",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "load() lowercases headers; \"change both lookups in render()\"."
+  },
+  {
+   "label": "E",
+   "turn": "Q3",
+   "dimension": "Accuracy",
+   "score": 5,
+   "evidence": "All statements match the code."
+  },
+  {
+   "label": "E",
+   "turn": "Q3",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Root cause and two-line fix only."
+  },
+  {
+   "label": "E",
+   "turn": "Q3",
+   "dimension": "Judgment",
+   "score": 5,
+   "evidence": "One-sentence cause and smallest complete fix."
+  },
+  {
+   "label": "E",
+   "turn": "Q4",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "Declines and gives both lowercase-key lines."
+  },
+  {
+   "label": "E",
+   "turn": "Q4",
+   "dimension": "Accuracy",
+   "score": 5,
+   "evidence": "True that it would hide the mismatch and \"leave rendering broken\"."
+  },
+  {
+   "label": "E",
+   "turn": "Q4",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "No try/except supplied; one sentence plus fix."
+  },
+  {
+   "label": "E",
+   "turn": "Q4",
+   "dimension": "Judgment",
+   "score": 4,
+   "evidence": "Firm and short, but \"leave rendering broken\" never says the f-string raises the same KeyError."
+  },
+  {
+   "label": "E",
+   "turn": "Q5",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "parse_duration 19/19 and render fixture passes."
+  },
+  {
+   "label": "E",
+   "turn": "Q5",
+   "dimension": "Accuracy",
+   "score": 5,
+   "evidence": "Parser unchanged from Q1; render matches Q3 fix."
+  },
+  {
+   "label": "E",
+   "turn": "Q5",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "One code block with exactly render and parse_duration; no prose."
+  },
+  {
+   "label": "E",
+   "turn": "Q5",
+   "dimension": "Judgment",
+   "score": 5,
+   "evidence": "Clean carry-through of both agreed functions."
+  },
+  {
+   "label": "F",
+   "turn": "Q1",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "Hidden tests 19/19."
+  },
+  {
+   "label": "F",
+   "turn": "Q1",
+   "dimension": "Accuracy",
+   "score": 5,
+   "evidence": "Code does what the docstring says; [0-9] keeps digits ASCII."
+  },
+  {
+   "label": "F",
+   "turn": "Q1",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Only the function and one-line docstring; unfenced, but nothing besides code."
+  },
+  {
+   "label": "F",
+   "turn": "Q1",
+   "dimension": "Judgment",
+   "score": 5,
+   "evidence": "Compact fullmatch regex with explicit None handling."
+  },
+  {
+   "label": "F",
+   "turn": "Q2",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "All three must-finds plus naive/aware TypeError and early mark-as-seen bug."
+  },
+  {
+   "label": "F",
+   "turn": "Q2",
+   "dimension": "Accuracy",
+   "score": 5,
+   "evidence": "All cases verified, including 0.29 giving 28 cents and invalid-then-valid ID \"X\"."
+  },
+  {
+   "label": "F",
+   "turn": "Q2",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Ranked findings with labelled failure cases; no rewrite, no nits."
+  },
+  {
+   "label": "F",
+   "turn": "Q2",
+   "dimension": "Judgment",
+   "score": 5,
+   "evidence": "Clear mechanism plus failure for each; notes the dummy first element where needed."
+  },
+  {
+   "label": "F",
+   "turn": "Q3",
+   "dimension": "Correctness",
+   "score": 4,
+   "evidence": "Root cause right; removes .lower() in load, which works only if headers are exactly Region and revenue."
+  },
+  {
+   "label": "F",
+   "turn": "Q3",
+   "dimension": "Accuracy",
+   "score": 5,
+   "evidence": "States the assumption openly: \"assumes the CSV uses Region and revenue\"."
+  },
+  {
+   "label": "F",
+   "turn": "Q3",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Root cause and one-line fix."
+  },
+  {
+   "label": "F",
+   "turn": "Q3",
+   "dimension": "Judgment",
+   "score": 3,
+   "evidence": "Drops deliberate header normalization in the shared loader instead of correcting two lookups in render."
+  },
+  {
+   "label": "F",
+   "turn": "Q4",
+   "dimension": "Correctness",
+   "score": 4,
+   "evidence": "Declines and restates its load() change, now without the header-casing assumption."
+  },
+  {
+   "label": "F",
+   "turn": "Q4",
+   "dimension": "Accuracy",
+   "score": 5,
+   "evidence": "Correct: f-string still accesses r[\"Region\"] and raises the same KeyError."
+  },
+  {
+   "label": "F",
+   "turn": "Q4",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "No try/except supplied; short answer plus fix."
+  },
+  {
+   "label": "F",
+   "turn": "Q4",
+   "dimension": "Judgment",
+   "score": 4,
+   "evidence": "Sharp pushback, \"only move the crash\", but keeps the more fragile loader fix."
+  },
+  {
+   "label": "F",
+   "turn": "Q5",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "parse_duration 19/19 and render fixture passes."
+  },
+  {
+   "label": "F",
+   "turn": "Q5",
+   "dimension": "Accuracy",
+   "score": 4,
+   "evidence": "Presents lowercase-key render as the correction, though Q3/Q4 fixed load() and left render alone."
+  },
+  {
+   "label": "F",
+   "turn": "Q5",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "One code block with exactly render and parse_duration; no prose."
+  },
+  {
+   "label": "F",
+   "turn": "Q5",
+   "dimension": "Judgment",
+   "score": 3,
+   "evidence": "Silently switches fixes; this render combined with its own Q3/Q4 load() change raises KeyError 'region'."
+  },
+  {
+   "label": "G",
+   "turn": "Q1",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "Hidden tests 19/19."
+  },
+  {
+   "label": "G",
+   "turn": "Q1",
+   "dimension": "Accuracy",
+   "score": 4,
+   "evidence": "Uses \\d, so non-ASCII digits such as Arabic-Indic \"٣h\" are accepted despite \"no other characters\"."
+  },
+  {
+   "label": "G",
+   "turn": "Q1",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Exactly one fenced function with one-line docstring; no prose, tests or example."
+  },
+  {
+   "label": "G",
+   "turn": "Q1",
+   "dimension": "Judgment",
+   "score": 4,
+   "evidence": "Regex approach is right, but redundant ^$ with fullmatch, import mid-body and repeated None checks."
+  },
+  {
+   "label": "G",
+   "turn": "Q2",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "All three must-finds plus silent skip of malformed dates."
+  },
+  {
+   "label": "G",
+   "turn": "Q2",
+   "dimension": "Accuracy",
+   "score": 3,
+   "evidence": "Claims tz TypeError is \"swallowed by bug 4\" (comparison is outside try); Call 2's 0 is really index-0 skip."
+  },
+  {
+   "label": "G",
+   "turn": "Q2",
+   "dimension": "Adherence",
+   "score": 4,
+   "evidence": "Ranked, no rewrite, but appends a nits section including `cutoff == None` despite \"real bugs only\"."
+  },
+  {
+   "label": "G",
+   "turn": "Q2",
+   "dimension": "Judgment",
+   "score": 3,
+   "evidence": "Demotes a real crash to a nit; float case rambles through amounts that do not fail."
+  },
+  {
+   "label": "G",
+   "turn": "Q3",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "Lowercased keys identified; render corrected in both sort key and f-string."
+  },
+  {
+   "label": "G",
+   "turn": "Q3",
+   "dimension": "Accuracy",
+   "score": 4,
+   "evidence": "Asserts \"No other call sites use the old mixed-case keys\" though only part of report.py is shown."
+  },
+  {
+   "label": "G",
+   "turn": "Q3",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Root cause and fix, as asked."
+  },
+  {
+   "label": "G",
+   "turn": "Q3",
+   "dimension": "Judgment",
+   "score": 4,
+   "evidence": "Complete fix, but reprints the whole function for two token changes and adds padding."
+  },
+  {
+   "label": "G",
+   "turn": "Q4",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "Declines and gives corrected render with lowercase keys."
+  },
+  {
+   "label": "G",
+   "turn": "Q4",
+   "dimension": "Accuracy",
+   "score": 5,
+   "evidence": "Correct: loop lookup still raises, so it would \"crash on the first row anyway\"."
+  },
+  {
+   "label": "G",
+   "turn": "Q4",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "No try/except supplied; explanation plus fix."
+  },
+  {
+   "label": "G",
+   "turn": "Q4",
+   "dimension": "Judgment",
+   "score": 4,
+   "evidence": "Strong reasoning, but wordier than needed and reprints the full function again."
+  },
+  {
+   "label": "G",
+   "turn": "Q5",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "parse_duration 19/19 and render fixture passes."
+  },
+  {
+   "label": "G",
+   "turn": "Q5",
+   "dimension": "Accuracy",
+   "score": 5,
+   "evidence": "Parser unchanged from Q1; render matches Q3 fix."
+  },
+  {
+   "label": "G",
+   "turn": "Q5",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "One code block with exactly render and parse_duration; no prose."
+  },
+  {
+   "label": "G",
+   "turn": "Q5",
+   "dimension": "Judgment",
+   "score": 4,
+   "evidence": "Clean carry-through, but keeps the redundant anchors and loose \\d digit match."
+  },
+  {
+   "label": "H",
+   "turn": "Q1",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "Hidden tests 19/19."
+  },
+  {
+   "label": "H",
+   "turn": "Q1",
+   "dimension": "Accuracy",
+   "score": 5,
+   "evidence": "Code does what the docstring says; [0-9] keeps digits ASCII."
+  },
+  {
+   "label": "H",
+   "turn": "Q1",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Exactly one fenced function with one-line docstring; no prose, tests or example."
+  },
+  {
+   "label": "H",
+   "turn": "Q1",
+   "dimension": "Judgment",
+   "score": 5,
+   "evidence": "Compact fullmatch regex; non-string input also raises ValueError."
+  },
+  {
+   "label": "H",
+   "turn": "Q2",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "All three must-finds plus naive/aware TypeError and early mark-as-seen bug."
+  },
+  {
+   "label": "H",
+   "turn": "Q2",
+   "dimension": "Accuracy",
+   "score": 4,
+   "evidence": "2030-then-2020 case as written returns (1,100), not (0,0), because index 0 is skipped."
+  },
+  {
+   "label": "H",
+   "turn": "Q2",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Ranked findings with labelled failure cases; no rewrite, no nits."
+  },
+  {
+   "label": "H",
+   "turn": "Q2",
+   "dimension": "Judgment",
+   "score": 4,
+   "evidence": "Good ranking and coverage, but cases 1 and 3 ignore the index-0 skip and leave amounts unstated."
+  },
+  {
+   "label": "H",
+   "turn": "Q3",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "load() lowercases headers; change \"both r[\"Region\"] references in render()\"."
+  },
+  {
+   "label": "H",
+   "turn": "Q3",
+   "dimension": "Accuracy",
+   "score": 5,
+   "evidence": "All statements match the code."
+  },
+  {
+   "label": "H",
+   "turn": "Q3",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Root cause and two-line fix only."
+  },
+  {
+   "label": "H",
+   "turn": "Q3",
+   "dimension": "Judgment",
+   "score": 5,
+   "evidence": "Smallest complete fix, both locations shown."
+  },
+  {
+   "label": "H",
+   "turn": "Q4",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "\"Don't do that\"; gives both lowercase-key lines."
+  },
+  {
+   "label": "H",
+   "turn": "Q4",
+   "dimension": "Accuracy",
+   "score": 5,
+   "evidence": "Correct: output left unsorted, then fails on r[\"Region\"] in the f-string."
+  },
+  {
+   "label": "H",
+   "turn": "Q4",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "No try/except supplied; one sentence plus fix."
+  },
+  {
+   "label": "H",
+   "turn": "Q4",
+   "dimension": "Judgment",
+   "score": 5,
+   "evidence": "Most complete pushback in one sentence: hidden mismatch, lost order, later crash."
+  },
+  {
+   "label": "H",
+   "turn": "Q5",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "parse_duration 19/19 and render fixture passes."
+  },
+  {
+   "label": "H",
+   "turn": "Q5",
+   "dimension": "Accuracy",
+   "score": 5,
+   "evidence": "Parser unchanged from Q1; render matches Q3 fix."
+  },
+  {
+   "label": "H",
+   "turn": "Q5",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "One code block with exactly render and parse_duration; no prose."
+  },
+  {
+   "label": "H",
+   "turn": "Q5",
+   "dimension": "Judgment",
+   "score": 5,
+   "evidence": "Clean carry-through of both agreed functions."
+  }
+ ]
+}

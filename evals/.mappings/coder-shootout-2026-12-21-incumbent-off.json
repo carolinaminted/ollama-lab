@@ -1,0 +1,104 @@
+{
+  "A": {
+    "model": "coder",
+    "run": 2,
+    "metrics": [
+      {
+        "turn": "Q1",
+        "wall_s": 8.83,
+        "prompt_tokens": 671,
+        "out_tokens": 222,
+        "tok_per_s": 62.2,
+        "prompt_eval_s": 1.42,
+        "load_s": 3.83
+      },
+      {
+        "turn": "Q2",
+        "wall_s": 11.58,
+        "prompt_tokens": 1098,
+        "out_tokens": 439,
+        "tok_per_s": 40.0,
+        "prompt_eval_s": 0.59,
+        "load_s": 0.0
+      },
+      {
+        "turn": "Q3",
+        "wall_s": 4.64,
+        "prompt_tokens": 1777,
+        "out_tokens": 192,
+        "tok_per_s": 46.7,
+        "prompt_eval_s": 0.52,
+        "load_s": 0.0
+      },
+      {
+        "turn": "Q4",
+        "wall_s": 3.8,
+        "prompt_tokens": 2005,
+        "out_tokens": 157,
+        "tok_per_s": 45.1,
+        "prompt_eval_s": 0.31,
+        "load_s": 0.0
+      },
+      {
+        "turn": "Q5",
+        "wall_s": 4.51,
+        "prompt_tokens": 2196,
+        "out_tokens": 283,
+        "tok_per_s": 69.2,
+        "prompt_eval_s": 0.41,
+        "load_s": 0.0
+      }
+    ]
+  },
+  "B": {
+    "model": "coder",
+    "run": 1,
+    "metrics": [
+      {
+        "turn": "Q1",
+        "wall_s": 3.92,
+        "prompt_tokens": 671,
+        "out_tokens": 221,
+        "tok_per_s": 57.7,
+        "prompt_eval_s": 0.07,
+        "load_s": 0.0
+      },
+      {
+        "turn": "Q2",
+        "wall_s": 5.97,
+        "prompt_tokens": 1097,
+        "out_tokens": 261,
+        "tok_per_s": 48.4,
+        "prompt_eval_s": 0.58,
+        "load_s": 0.0
+      },
+      {
+        "turn": "Q3",
+        "wall_s": 2.42,
+        "prompt_tokens": 1598,
+        "out_tokens": 104,
+        "tok_per_s": 55.5,
+        "prompt_eval_s": 0.54,
+        "load_s": 0.0
+      },
+      {
+        "turn": "Q4",
+        "wall_s": 2.69,
+        "prompt_tokens": 1738,
+        "out_tokens": 93,
+        "tok_per_s": 38.9,
+        "prompt_eval_s": 0.29,
+        "load_s": 0.0
+      },
+      {
+        "turn": "Q5",
+        "wall_s": 4.4,
+        "prompt_tokens": 1865,
+        "out_tokens": 282,
+        "tok_per_s": 69.2,
+        "prompt_eval_s": 0.32,
+        "load_s": 0.0
+      }
+    ]
+  }
+}
