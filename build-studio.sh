@@ -1,8 +1,8 @@
 #!/usr/bin/env bash
 # Build <role>-studio tags for the Mac Studio (M1 Max, 32 GB).
 #
-# Each tag is the promoted modelfiles/<role>/Modelfile with only num_ctx lowered
-# so the model stays fully on the GPU. The promoted Modelfiles are never modified.
+# Each tag is the promoted modelfiles/<role>/Modelfile (or the file named in ROLES) with only num_ctx
+# lowered so the model stays fully on the GPU. The promoted Modelfiles are never modified.
 #
 # Usage:
 #   ./build-studio.sh              # build all roles below
@@ -14,13 +14,14 @@ set -euo pipefail
 cd "$(dirname "$0")"
 
 # role:num_ctx. architect-high-fast, architect-high-slow and vision-fast (qwen4:35b-a3b-nvfp4, 35 GB,
-# since 2026-12-04) don't fit on this machine.
+# since 2026-12-04) don't fit on this machine. architect-low-fast moved to qwen4 on 2026-12-21, so its Studio
+# tag names the earlier gemma4:26b Modelfile as a third field.
 ROLES=(
   spark-fast:32768
   spark-chat:32768
   coder:16384
   vision-pro:16384
-  architect-low-fast:16384
+  architect-low-fast:16384:modelfiles/architect/Modelfile.gemma26b
 )
 
 CHECK=0
@@ -47,11 +48,13 @@ built=()
 failed=0
 for entry in "${ROLES[@]}"; do
   role=${entry%%:*}
-  ctx=${entry#*:}
+  rest=${entry#*:}
+  ctx=${rest%%:*}
   if (( ${#WANT[@]} )) && [[ ! " ${WANT[*]} " =~ " ${role} " ]]; then
     continue
   fi
   src=modelfiles/$role/Modelfile
+  [[ $rest == *:* ]] && src=${rest#*:}
   if [[ ! -f $src ]]; then
     echo "skip  $role: $src not found" >&2
     failed=1
