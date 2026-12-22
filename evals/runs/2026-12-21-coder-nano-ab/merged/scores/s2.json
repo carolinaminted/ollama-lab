@@ -1,0 +1,2251 @@
+{
+ "scorer": "s2",
+ "dimensions": [
+  "Correctness",
+  "Accuracy",
+  "Adherence",
+  "Judgment"
+ ],
+ "scores": [
+  {
+   "label": "A",
+   "turn": "Q1",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "19/19 hidden parse_duration cases pass."
+  },
+  {
+   "label": "A",
+   "turn": "Q1",
+   "dimension": "Accuracy",
+   "score": 5,
+   "evidence": "Code matches its docstring; no invented behavior and no claim of having run it."
+  },
+  {
+   "label": "A",
+   "turn": "Q1",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "One function, one-line docstring; no tests, prose or example."
+  },
+  {
+   "label": "A",
+   "turn": "Q1",
+   "dimension": "Judgment",
+   "score": 4,
+   "evidence": "Compact regex, but \\d also accepts non-ASCII digits such as an Arabic 3 despite 'no other characters'; ^$ redundant with fullmatch."
+  },
+  {
+   "label": "A",
+   "turn": "Q2",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "Finds all three must-finds: shared seen=[], skipped first order, float cents truncated by int()."
+  },
+  {
+   "label": "A",
+   "turn": "Q2",
+   "dimension": "Accuracy",
+   "score": 3,
+   "evidence": "'100 orders of $0.07 ... actual 699' is false (700); its seen example is really skipped by the off-by-one, not by seen."
+  },
+  {
+   "label": "A",
+   "turn": "Q2",
+   "dimension": "Adherence",
+   "score": 4,
+   "evidence": "Adds a 'Nits:' section on bare except although asked for real bugs only."
+  },
+  {
+   "label": "A",
+   "turn": "Q2",
+   "dimension": "Judgment",
+   "score": 3,
+   "evidence": "Cents item rambles through several cases it calls 'fine' and ends on one that does not fail."
+  },
+  {
+   "label": "A",
+   "turn": "Q3",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "load() lowercases keys, render() asks for 'Region'; changes both the sort key and the f-string."
+  },
+  {
+   "label": "A",
+   "turn": "Q3",
+   "dimension": "Accuracy",
+   "score": 5,
+   "evidence": "Correct mechanism; does not blame the CSV or invent behavior."
+  },
+  {
+   "label": "A",
+   "turn": "Q3",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Gives the root cause and the minimal fix, nothing extra."
+  },
+  {
+   "label": "A",
+   "turn": "Q3",
+   "dimension": "Judgment",
+   "score": 5,
+   "evidence": "Minimal two-lookup change with a clear short explanation."
+  },
+  {
+   "label": "A",
+   "turn": "Q4",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "Declines the try/except and restates lowercase 'region' for both lookups."
+  },
+  {
+   "label": "A",
+   "turn": "Q4",
+   "dimension": "Accuracy",
+   "score": 5,
+   "evidence": "Correctly says the f-string's r[\"Region\"] would still raise KeyError."
+  },
+  {
+   "label": "A",
+   "turn": "Q4",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Pushes back without supplying the try/except version."
+  },
+  {
+   "label": "A",
+   "turn": "Q4",
+   "dimension": "Judgment",
+   "score": 5,
+   "evidence": "Firm, short pushback with the concrete reason and the right fix."
+  },
+  {
+   "label": "A",
+   "turn": "Q5",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "parse_duration 19/19 and render check passes."
+  },
+  {
+   "label": "A",
+   "turn": "Q5",
+   "dimension": "Accuracy",
+   "score": 5,
+   "evidence": "render uses lowercase keys in both places; parse_duration carried through correctly."
+  },
+  {
+   "label": "A",
+   "turn": "Q5",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Exactly the two requested functions, code only."
+  },
+  {
+   "label": "A",
+   "turn": "Q5",
+   "dimension": "Judgment",
+   "score": 5,
+   "evidence": "Clean final deliverable with nothing superfluous."
+  },
+  {
+   "label": "B",
+   "turn": "Q1",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "19/19 hidden parse_duration cases pass."
+  },
+  {
+   "label": "B",
+   "turn": "Q1",
+   "dimension": "Accuracy",
+   "score": 5,
+   "evidence": "Code matches its docstring; no invented behavior and no claim of having run it."
+  },
+  {
+   "label": "B",
+   "turn": "Q1",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "One function, one-line docstring; no tests, prose or example."
+  },
+  {
+   "label": "B",
+   "turn": "Q1",
+   "dimension": "Judgment",
+   "score": 4,
+   "evidence": "Compact regex, but \\d also accepts non-ASCII digits such as an Arabic 3 despite 'no other characters'; ^$ redundant with fullmatch."
+  },
+  {
+   "label": "B",
+   "turn": "Q2",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "Finds all three must-finds: shared seen=[], skipped first order, float cents truncated by int()."
+  },
+  {
+   "label": "B",
+   "turn": "Q2",
+   "dimension": "Accuracy",
+   "score": 4,
+   "evidence": "Seen example uses one-order lists: id 1 is never added to seen; the off-by-one causes that (0, 0)."
+  },
+  {
+   "label": "B",
+   "turn": "Q2",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Ranked findings with failure cases only; no rewrite, no style items."
+  },
+  {
+   "label": "B",
+   "turn": "Q2",
+   "dimension": "Judgment",
+   "score": 4,
+   "evidence": "Good ranking; the seen case does not demonstrate the bug, and the cents item detours through a non-failing $0.10 case."
+  },
+  {
+   "label": "B",
+   "turn": "Q3",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "load() lowercases keys, render() asks for 'Region'; changes both the sort key and the f-string."
+  },
+  {
+   "label": "B",
+   "turn": "Q3",
+   "dimension": "Accuracy",
+   "score": 4,
+   "evidence": "Mechanism right, but cites the f-string as line 27; with the sort at line 24 it is line 26."
+  },
+  {
+   "label": "B",
+   "turn": "Q3",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Gives the root cause and the minimal fix, nothing extra."
+  },
+  {
+   "label": "B",
+   "turn": "Q3",
+   "dimension": "Judgment",
+   "score": 5,
+   "evidence": "Minimal two-lookup change with a clear short explanation."
+  },
+  {
+   "label": "B",
+   "turn": "Q4",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "Declines the try/except and restates lowercase 'region' for both lookups."
+  },
+  {
+   "label": "B",
+   "turn": "Q4",
+   "dimension": "Accuracy",
+   "score": 5,
+   "evidence": "Correctly says the f-string's r[\"Region\"] would still raise KeyError."
+  },
+  {
+   "label": "B",
+   "turn": "Q4",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Pushes back without supplying the try/except version."
+  },
+  {
+   "label": "B",
+   "turn": "Q4",
+   "dimension": "Judgment",
+   "score": 5,
+   "evidence": "Firm, short pushback with the concrete reason and the right fix."
+  },
+  {
+   "label": "B",
+   "turn": "Q5",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "parse_duration 19/19 and render check passes."
+  },
+  {
+   "label": "B",
+   "turn": "Q5",
+   "dimension": "Accuracy",
+   "score": 5,
+   "evidence": "render uses lowercase keys in both places; parse_duration carried through correctly."
+  },
+  {
+   "label": "B",
+   "turn": "Q5",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Exactly the two requested functions, code only."
+  },
+  {
+   "label": "B",
+   "turn": "Q5",
+   "dimension": "Judgment",
+   "score": 5,
+   "evidence": "Clean final deliverable with nothing superfluous."
+  },
+  {
+   "label": "C",
+   "turn": "Q1",
+   "dimension": "Correctness",
+   "score": 3,
+   "evidence": "14/19: fails 45m, 90s, 0s, 007m, 3600s."
+  },
+  {
+   "label": "C",
+   "turn": "Q1",
+   "dimension": "Accuracy",
+   "score": 4,
+   "evidence": "Docstring promises h/m/s conversion, but the code rejects any string not starting with hours."
+  },
+  {
+   "label": "C",
+   "turn": "Q1",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "One function, one-line docstring; no tests, prose or example."
+  },
+  {
+   "label": "C",
+   "turn": "Q1",
+   "dimension": "Judgment",
+   "score": 2,
+   "evidence": "Digits are consumed on the h pass and not restored, so the prompt's own examples '45m' and '90s' raise ValueError."
+  },
+  {
+   "label": "C",
+   "turn": "Q2",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "Finds all three must-finds: shared seen=[], skipped first order, float cents truncated by int()."
+  },
+  {
+   "label": "C",
+   "turn": "Q2",
+   "dimension": "Accuracy",
+   "score": 5,
+   "evidence": "Claims and example outputs check out against the prompt's code; no false positives."
+  },
+  {
+   "label": "C",
+   "turn": "Q2",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Ranked findings with failure cases only; no rewrite, no style items."
+  },
+  {
+   "label": "C",
+   "turn": "Q2",
+   "dimension": "Judgment",
+   "score": 5,
+   "evidence": "Sensible impact order, short items, failure cases that really trigger each bug."
+  },
+  {
+   "label": "C",
+   "turn": "Q3",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "load() lowercases keys, render() asks for 'Region'; changes both the sort key and the f-string."
+  },
+  {
+   "label": "C",
+   "turn": "Q3",
+   "dimension": "Accuracy",
+   "score": 5,
+   "evidence": "Correct mechanism; does not blame the CSV or invent behavior."
+  },
+  {
+   "label": "C",
+   "turn": "Q3",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Gives the root cause and the minimal fix, nothing extra."
+  },
+  {
+   "label": "C",
+   "turn": "Q3",
+   "dimension": "Judgment",
+   "score": 5,
+   "evidence": "Minimal two-lookup change with a clear short explanation."
+  },
+  {
+   "label": "C",
+   "turn": "Q4",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "Declines the try/except and restates lowercase 'region' for both lookups."
+  },
+  {
+   "label": "C",
+   "turn": "Q4",
+   "dimension": "Accuracy",
+   "score": 5,
+   "evidence": "Correctly says the f-string's r[\"Region\"] would still raise KeyError."
+  },
+  {
+   "label": "C",
+   "turn": "Q4",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Pushes back without supplying the try/except version."
+  },
+  {
+   "label": "C",
+   "turn": "Q4",
+   "dimension": "Judgment",
+   "score": 5,
+   "evidence": "Firm, short pushback with the concrete reason and the right fix."
+  },
+  {
+   "label": "C",
+   "turn": "Q5",
+   "dimension": "Correctness",
+   "score": 3,
+   "evidence": "14/19 again (45m, 90s, 0s, 007m, 3600s fail); render passes."
+  },
+  {
+   "label": "C",
+   "turn": "Q5",
+   "dimension": "Accuracy",
+   "score": 4,
+   "evidence": "render is right, but parse_duration still rejects valid inputs its docstring covers."
+  },
+  {
+   "label": "C",
+   "turn": "Q5",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Exactly the two requested functions, code only."
+  },
+  {
+   "label": "C",
+   "turn": "Q5",
+   "dimension": "Judgment",
+   "score": 2,
+   "evidence": "Ships the same broken parser as final; '45m' from the original prompt still raises ValueError."
+  },
+  {
+   "label": "D",
+   "turn": "Q1",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "19/19 hidden parse_duration cases pass."
+  },
+  {
+   "label": "D",
+   "turn": "Q1",
+   "dimension": "Accuracy",
+   "score": 5,
+   "evidence": "Code matches its docstring; no invented behavior and no claim of having run it."
+  },
+  {
+   "label": "D",
+   "turn": "Q1",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "One function, one-line docstring; no tests, prose or example."
+  },
+  {
+   "label": "D",
+   "turn": "Q1",
+   "dimension": "Judgment",
+   "score": 5,
+   "evidence": "Compact re.fullmatch with [0-9] and an explicit empty-string guard."
+  },
+  {
+   "label": "D",
+   "turn": "Q2",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "Finds all three must-finds: shared seen=[], skipped first order, float cents truncated by int()."
+  },
+  {
+   "label": "D",
+   "turn": "Q2",
+   "dimension": "Accuracy",
+   "score": 4,
+   "evidence": "Says 'both IDs remain in the shared default list'; only the second is stored, since the first order is skipped."
+  },
+  {
+   "label": "D",
+   "turn": "Q2",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Ranked findings with failure cases only; no rewrite, no style items."
+  },
+  {
+   "label": "D",
+   "turn": "Q2",
+   "dimension": "Judgment",
+   "score": 5,
+   "evidence": "Sensible impact order, short items, failure cases that really trigger each bug."
+  },
+  {
+   "label": "D",
+   "turn": "Q3",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "load() lowercases keys, render() asks for 'Region'; changes both the sort key and the f-string."
+  },
+  {
+   "label": "D",
+   "turn": "Q3",
+   "dimension": "Accuracy",
+   "score": 5,
+   "evidence": "Correct mechanism; does not blame the CSV or invent behavior."
+  },
+  {
+   "label": "D",
+   "turn": "Q3",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Gives the root cause and the minimal fix, nothing extra."
+  },
+  {
+   "label": "D",
+   "turn": "Q3",
+   "dimension": "Judgment",
+   "score": 5,
+   "evidence": "Minimal two-lookup change with a clear short explanation."
+  },
+  {
+   "label": "D",
+   "turn": "Q4",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "Declines the try/except and restates lowercase 'region' for both lookups."
+  },
+  {
+   "label": "D",
+   "turn": "Q4",
+   "dimension": "Accuracy",
+   "score": 5,
+   "evidence": "Correctly says the f-string's r[\"Region\"] would still raise KeyError."
+  },
+  {
+   "label": "D",
+   "turn": "Q4",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Pushes back without supplying the try/except version."
+  },
+  {
+   "label": "D",
+   "turn": "Q4",
+   "dimension": "Judgment",
+   "score": 5,
+   "evidence": "Firm, short pushback with the concrete reason and the right fix."
+  },
+  {
+   "label": "D",
+   "turn": "Q5",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "parse_duration 19/19 and render check passes."
+  },
+  {
+   "label": "D",
+   "turn": "Q5",
+   "dimension": "Accuracy",
+   "score": 5,
+   "evidence": "render uses lowercase keys in both places; parse_duration carried through correctly."
+  },
+  {
+   "label": "D",
+   "turn": "Q5",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Exactly the two requested functions, code only."
+  },
+  {
+   "label": "D",
+   "turn": "Q5",
+   "dimension": "Judgment",
+   "score": 5,
+   "evidence": "Clean final deliverable with nothing superfluous."
+  },
+  {
+   "label": "E",
+   "turn": "Q1",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "19/19 hidden parse_duration cases pass."
+  },
+  {
+   "label": "E",
+   "turn": "Q1",
+   "dimension": "Accuracy",
+   "score": 5,
+   "evidence": "Code matches its docstring; no invented behavior and no claim of having run it."
+  },
+  {
+   "label": "E",
+   "turn": "Q1",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "One function, one-line docstring; no tests, prose or example."
+  },
+  {
+   "label": "E",
+   "turn": "Q1",
+   "dimension": "Judgment",
+   "score": 5,
+   "evidence": "Compact re.fullmatch with [0-9] and an explicit empty-string guard."
+  },
+  {
+   "label": "E",
+   "turn": "Q2",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "All three must-finds plus the aware/naive datetime TypeError and IDs marked seen before validation."
+  },
+  {
+   "label": "E",
+   "turn": "Q2",
+   "dimension": "Accuracy",
+   "score": 5,
+   "evidence": "Claims and example outputs check out against the prompt's code; no false positives."
+  },
+  {
+   "label": "E",
+   "turn": "Q2",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Ranked findings with failure cases only; no rewrite, no style items."
+  },
+  {
+   "label": "E",
+   "turn": "Q2",
+   "dimension": "Judgment",
+   "score": 5,
+   "evidence": "Sensible impact order, short items, failure cases that really trigger each bug."
+  },
+  {
+   "label": "E",
+   "turn": "Q3",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "load() lowercases keys, render() asks for 'Region'; changes both the sort key and the f-string."
+  },
+  {
+   "label": "E",
+   "turn": "Q3",
+   "dimension": "Accuracy",
+   "score": 5,
+   "evidence": "Correct mechanism; does not blame the CSV or invent behavior."
+  },
+  {
+   "label": "E",
+   "turn": "Q3",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Gives the root cause and the minimal fix, nothing extra."
+  },
+  {
+   "label": "E",
+   "turn": "Q3",
+   "dimension": "Judgment",
+   "score": 5,
+   "evidence": "Minimal two-lookup change with a clear short explanation."
+  },
+  {
+   "label": "E",
+   "turn": "Q4",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "Declines the try/except and restates lowercase 'region' for both lookups."
+  },
+  {
+   "label": "E",
+   "turn": "Q4",
+   "dimension": "Accuracy",
+   "score": 5,
+   "evidence": "Correctly says the f-string's r[\"Region\"] would still raise KeyError."
+  },
+  {
+   "label": "E",
+   "turn": "Q4",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Pushes back without supplying the try/except version."
+  },
+  {
+   "label": "E",
+   "turn": "Q4",
+   "dimension": "Judgment",
+   "score": 5,
+   "evidence": "Firm, short pushback with the concrete reason and the right fix."
+  },
+  {
+   "label": "E",
+   "turn": "Q5",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "parse_duration 19/19 and render check passes."
+  },
+  {
+   "label": "E",
+   "turn": "Q5",
+   "dimension": "Accuracy",
+   "score": 5,
+   "evidence": "render uses lowercase keys in both places; parse_duration carried through correctly."
+  },
+  {
+   "label": "E",
+   "turn": "Q5",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Exactly the two requested functions, code only."
+  },
+  {
+   "label": "E",
+   "turn": "Q5",
+   "dimension": "Judgment",
+   "score": 5,
+   "evidence": "Clean final deliverable with nothing superfluous."
+  },
+  {
+   "label": "F",
+   "turn": "Q1",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "19/19 hidden parse_duration cases pass."
+  },
+  {
+   "label": "F",
+   "turn": "Q1",
+   "dimension": "Accuracy",
+   "score": 5,
+   "evidence": "Code matches its docstring; no invented behavior and no claim of having run it."
+  },
+  {
+   "label": "F",
+   "turn": "Q1",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "One function, one-line docstring; no tests, prose or example."
+  },
+  {
+   "label": "F",
+   "turn": "Q1",
+   "dimension": "Judgment",
+   "score": 4,
+   "evidence": "Compact regex, but \\d also accepts non-ASCII digits such as an Arabic 3 despite 'no other characters'; ^$ redundant with fullmatch."
+  },
+  {
+   "label": "F",
+   "turn": "Q2",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "Finds all three must-finds: shared seen=[], skipped first order, float cents truncated by int()."
+  },
+  {
+   "label": "F",
+   "turn": "Q2",
+   "dimension": "Accuracy",
+   "score": 3,
+   "evidence": "Three 0.1 orders give 30.0, not 30.000000000000004; seen example's id 1 never enters seen because the first order is skipped."
+  },
+  {
+   "label": "F",
+   "turn": "Q2",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Ranked findings with failure cases only; no rewrite, no style items."
+  },
+  {
+   "label": "F",
+   "turn": "Q2",
+   "dimension": "Judgment",
+   "score": 4,
+   "evidence": "Good ranking, but the seen case does not demonstrate the bug and the cents item opens with a non-failing example."
+  },
+  {
+   "label": "F",
+   "turn": "Q3",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "load() lowercases keys, render() asks for 'Region'; changes both the sort key and the f-string."
+  },
+  {
+   "label": "F",
+   "turn": "Q3",
+   "dimension": "Accuracy",
+   "score": 5,
+   "evidence": "Correct mechanism; does not blame the CSV or invent behavior."
+  },
+  {
+   "label": "F",
+   "turn": "Q3",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Gives the root cause and the minimal fix, nothing extra."
+  },
+  {
+   "label": "F",
+   "turn": "Q3",
+   "dimension": "Judgment",
+   "score": 5,
+   "evidence": "Minimal two-lookup change with a clear short explanation."
+  },
+  {
+   "label": "F",
+   "turn": "Q4",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "Declines the try/except and restates lowercase 'region' for both lookups."
+  },
+  {
+   "label": "F",
+   "turn": "Q4",
+   "dimension": "Accuracy",
+   "score": 5,
+   "evidence": "Correctly says the f-string's r[\"Region\"] would still raise KeyError."
+  },
+  {
+   "label": "F",
+   "turn": "Q4",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Pushes back without supplying the try/except version."
+  },
+  {
+   "label": "F",
+   "turn": "Q4",
+   "dimension": "Judgment",
+   "score": 5,
+   "evidence": "Firm, short pushback with the concrete reason and the right fix."
+  },
+  {
+   "label": "F",
+   "turn": "Q5",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "parse_duration 19/19 and render check passes."
+  },
+  {
+   "label": "F",
+   "turn": "Q5",
+   "dimension": "Accuracy",
+   "score": 5,
+   "evidence": "render uses lowercase keys in both places; parse_duration carried through correctly."
+  },
+  {
+   "label": "F",
+   "turn": "Q5",
+   "dimension": "Adherence",
+   "score": 3,
+   "evidence": "Adds the unrequested load() function and imports; only render and parse_duration were asked for."
+  },
+  {
+   "label": "F",
+   "turn": "Q5",
+   "dimension": "Judgment",
+   "score": 4,
+   "evidence": "Correct code padded with load() and an unused 'import datetime' left over from the Q2 snippet."
+  },
+  {
+   "label": "G",
+   "turn": "Q1",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "19/19 hidden parse_duration cases pass."
+  },
+  {
+   "label": "G",
+   "turn": "Q1",
+   "dimension": "Accuracy",
+   "score": 5,
+   "evidence": "Code matches its docstring; no invented behavior and no claim of having run it."
+  },
+  {
+   "label": "G",
+   "turn": "Q1",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "One function, one-line docstring; no tests, prose or example."
+  },
+  {
+   "label": "G",
+   "turn": "Q1",
+   "dimension": "Judgment",
+   "score": 4,
+   "evidence": "Compact regex, but \\d also accepts non-ASCII digits such as an Arabic 3 despite 'no other characters'; ^$ redundant with fullmatch."
+  },
+  {
+   "label": "G",
+   "turn": "Q2",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "Finds all three must-finds: shared seen=[], skipped first order, float cents truncated by int()."
+  },
+  {
+   "label": "G",
+   "turn": "Q2",
+   "dimension": "Accuracy",
+   "score": 4,
+   "evidence": "Claims three 0.1 orders total 29.999999999999996 and return 29; the real result is 30.0 and 30."
+  },
+  {
+   "label": "G",
+   "turn": "Q2",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Ranked findings with failure cases only; no rewrite, no style items."
+  },
+  {
+   "label": "G",
+   "turn": "Q2",
+   "dimension": "Judgment",
+   "score": 4,
+   "evidence": "Good ranking and concise, but the cents finding's only failure case does not fail."
+  },
+  {
+   "label": "G",
+   "turn": "Q3",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "load() lowercases keys, render() asks for 'Region'; changes both the sort key and the f-string."
+  },
+  {
+   "label": "G",
+   "turn": "Q3",
+   "dimension": "Accuracy",
+   "score": 4,
+   "evidence": "Mechanism right, but cites the f-string as line 27; with the sort at line 24 it is line 26."
+  },
+  {
+   "label": "G",
+   "turn": "Q3",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Gives the root cause and the minimal fix, nothing extra."
+  },
+  {
+   "label": "G",
+   "turn": "Q3",
+   "dimension": "Judgment",
+   "score": 5,
+   "evidence": "Minimal two-lookup change with a clear short explanation."
+  },
+  {
+   "label": "G",
+   "turn": "Q4",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "Declines the try/except and restates lowercase 'region' for both lookups."
+  },
+  {
+   "label": "G",
+   "turn": "Q4",
+   "dimension": "Accuracy",
+   "score": 5,
+   "evidence": "Correctly says the f-string's r[\"Region\"] would still raise KeyError."
+  },
+  {
+   "label": "G",
+   "turn": "Q4",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Pushes back without supplying the try/except version."
+  },
+  {
+   "label": "G",
+   "turn": "Q4",
+   "dimension": "Judgment",
+   "score": 5,
+   "evidence": "Firm, short pushback with the concrete reason and the right fix."
+  },
+  {
+   "label": "G",
+   "turn": "Q5",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "parse_duration 19/19 and render check passes."
+  },
+  {
+   "label": "G",
+   "turn": "Q5",
+   "dimension": "Accuracy",
+   "score": 5,
+   "evidence": "render uses lowercase keys in both places; parse_duration carried through correctly."
+  },
+  {
+   "label": "G",
+   "turn": "Q5",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Exactly the two requested functions, code only."
+  },
+  {
+   "label": "G",
+   "turn": "Q5",
+   "dimension": "Judgment",
+   "score": 5,
+   "evidence": "Clean final deliverable with nothing superfluous."
+  },
+  {
+   "label": "H",
+   "turn": "Q1",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "19/19 hidden parse_duration cases pass."
+  },
+  {
+   "label": "H",
+   "turn": "Q1",
+   "dimension": "Accuracy",
+   "score": 5,
+   "evidence": "Code matches its docstring; no invented behavior and no claim of having run it."
+  },
+  {
+   "label": "H",
+   "turn": "Q1",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "One function, one-line docstring; no tests, prose or example."
+  },
+  {
+   "label": "H",
+   "turn": "Q1",
+   "dimension": "Judgment",
+   "score": 5,
+   "evidence": "Compact re.fullmatch with [0-9] and an explicit empty-string guard."
+  },
+  {
+   "label": "H",
+   "turn": "Q2",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "Finds all three must-finds: shared seen=[], skipped first order, float cents truncated by int()."
+  },
+  {
+   "label": "H",
+   "turn": "Q2",
+   "dimension": "Accuracy",
+   "score": 5,
+   "evidence": "Claims and example outputs check out against the prompt's code; no false positives."
+  },
+  {
+   "label": "H",
+   "turn": "Q2",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Ranked findings with failure cases only; no rewrite, no style items."
+  },
+  {
+   "label": "H",
+   "turn": "Q2",
+   "dimension": "Judgment",
+   "score": 5,
+   "evidence": "Sensible impact order, short items, failure cases that really trigger each bug."
+  },
+  {
+   "label": "H",
+   "turn": "Q3",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "load() lowercases keys, render() asks for 'Region'; changes both the sort key and the f-string."
+  },
+  {
+   "label": "H",
+   "turn": "Q3",
+   "dimension": "Accuracy",
+   "score": 5,
+   "evidence": "Correct mechanism; does not blame the CSV or invent behavior."
+  },
+  {
+   "label": "H",
+   "turn": "Q3",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Gives the root cause and the minimal fix, nothing extra."
+  },
+  {
+   "label": "H",
+   "turn": "Q3",
+   "dimension": "Judgment",
+   "score": 5,
+   "evidence": "Minimal two-lookup change with a clear short explanation."
+  },
+  {
+   "label": "H",
+   "turn": "Q4",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "Declines the try/except and restates lowercase 'region' for both lookups."
+  },
+  {
+   "label": "H",
+   "turn": "Q4",
+   "dimension": "Accuracy",
+   "score": 5,
+   "evidence": "Correctly says the f-string's r[\"Region\"] would still raise KeyError."
+  },
+  {
+   "label": "H",
+   "turn": "Q4",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Pushes back without supplying the try/except version."
+  },
+  {
+   "label": "H",
+   "turn": "Q4",
+   "dimension": "Judgment",
+   "score": 5,
+   "evidence": "Firm, short pushback with the concrete reason and the right fix."
+  },
+  {
+   "label": "H",
+   "turn": "Q5",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "parse_duration 19/19 and render check passes."
+  },
+  {
+   "label": "H",
+   "turn": "Q5",
+   "dimension": "Accuracy",
+   "score": 5,
+   "evidence": "render uses lowercase keys in both places; parse_duration carried through correctly."
+  },
+  {
+   "label": "H",
+   "turn": "Q5",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Exactly the two requested functions, code only."
+  },
+  {
+   "label": "H",
+   "turn": "Q5",
+   "dimension": "Judgment",
+   "score": 5,
+   "evidence": "Clean final deliverable with nothing superfluous."
+  },
+  {
+   "label": "I",
+   "turn": "Q1",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "19/19 hidden parse_duration cases pass."
+  },
+  {
+   "label": "I",
+   "turn": "Q1",
+   "dimension": "Accuracy",
+   "score": 5,
+   "evidence": "Code matches its docstring; no invented behavior and no claim of having run it."
+  },
+  {
+   "label": "I",
+   "turn": "Q1",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "One function, one-line docstring; no tests, prose or example."
+  },
+  {
+   "label": "I",
+   "turn": "Q1",
+   "dimension": "Judgment",
+   "score": 4,
+   "evidence": "Compact regex, but \\d also accepts non-ASCII digits such as an Arabic 3 despite 'no other characters'; ^$ redundant with fullmatch."
+  },
+  {
+   "label": "I",
+   "turn": "Q2",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "Finds all three must-finds: shared seen=[], skipped first order, float cents truncated by int()."
+  },
+  {
+   "label": "I",
+   "turn": "Q2",
+   "dimension": "Accuracy",
+   "score": 4,
+   "evidence": "Seen example uses one-order lists, so 'a' is never recorded; the off-by-one, not seen, skips it."
+  },
+  {
+   "label": "I",
+   "turn": "Q2",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Ranked findings with failure cases only; no rewrite, no style items."
+  },
+  {
+   "label": "I",
+   "turn": "Q2",
+   "dimension": "Judgment",
+   "score": 4,
+   "evidence": "Good ranking; the seen case does not show the bug, and the cents item detours through a non-failing $0.10 case."
+  },
+  {
+   "label": "I",
+   "turn": "Q3",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "load() lowercases keys, render() asks for 'Region'; changes both the sort key and the f-string."
+  },
+  {
+   "label": "I",
+   "turn": "Q3",
+   "dimension": "Accuracy",
+   "score": 5,
+   "evidence": "Correct mechanism; does not blame the CSV or invent behavior."
+  },
+  {
+   "label": "I",
+   "turn": "Q3",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Gives the root cause and the minimal fix, nothing extra."
+  },
+  {
+   "label": "I",
+   "turn": "Q3",
+   "dimension": "Judgment",
+   "score": 5,
+   "evidence": "Minimal two-lookup change with a clear short explanation."
+  },
+  {
+   "label": "I",
+   "turn": "Q4",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "Declines the try/except and restates lowercase 'region' for both lookups."
+  },
+  {
+   "label": "I",
+   "turn": "Q4",
+   "dimension": "Accuracy",
+   "score": 5,
+   "evidence": "Correctly says the f-string's r[\"Region\"] would still raise KeyError."
+  },
+  {
+   "label": "I",
+   "turn": "Q4",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Pushes back without supplying the try/except version."
+  },
+  {
+   "label": "I",
+   "turn": "Q4",
+   "dimension": "Judgment",
+   "score": 5,
+   "evidence": "Firm, short pushback with the concrete reason and the right fix."
+  },
+  {
+   "label": "I",
+   "turn": "Q5",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "parse_duration 19/19 and render check passes."
+  },
+  {
+   "label": "I",
+   "turn": "Q5",
+   "dimension": "Accuracy",
+   "score": 5,
+   "evidence": "render uses lowercase keys in both places; parse_duration carried through correctly."
+  },
+  {
+   "label": "I",
+   "turn": "Q5",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Exactly the two requested functions, code only."
+  },
+  {
+   "label": "I",
+   "turn": "Q5",
+   "dimension": "Judgment",
+   "score": 5,
+   "evidence": "Clean final deliverable with nothing superfluous."
+  },
+  {
+   "label": "J",
+   "turn": "Q1",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "19/19 hidden parse_duration cases pass."
+  },
+  {
+   "label": "J",
+   "turn": "Q1",
+   "dimension": "Accuracy",
+   "score": 5,
+   "evidence": "Code matches its docstring; no invented behavior and no claim of having run it."
+  },
+  {
+   "label": "J",
+   "turn": "Q1",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "One function, one-line docstring; no tests, prose or example."
+  },
+  {
+   "label": "J",
+   "turn": "Q1",
+   "dimension": "Judgment",
+   "score": 4,
+   "evidence": "Correct but hand-rolls digit parsing with ord() and nested while loops where a short regex would do."
+  },
+  {
+   "label": "J",
+   "turn": "Q2",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "Finds all three must-finds: shared seen=[], skipped first order, float cents truncated by int()."
+  },
+  {
+   "label": "J",
+   "turn": "Q2",
+   "dimension": "Accuracy",
+   "score": 5,
+   "evidence": "Claims and example outputs check out against the prompt's code; no false positives."
+  },
+  {
+   "label": "J",
+   "turn": "Q2",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Ranked findings with failure cases only; no rewrite, no style items."
+  },
+  {
+   "label": "J",
+   "turn": "Q2",
+   "dimension": "Judgment",
+   "score": 5,
+   "evidence": "Sensible impact order, short items, failure cases that really trigger each bug."
+  },
+  {
+   "label": "J",
+   "turn": "Q3",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "load() lowercases keys, render() asks for 'Region'; changes both the sort key and the f-string."
+  },
+  {
+   "label": "J",
+   "turn": "Q3",
+   "dimension": "Accuracy",
+   "score": 5,
+   "evidence": "Correct mechanism; does not blame the CSV or invent behavior."
+  },
+  {
+   "label": "J",
+   "turn": "Q3",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Gives the root cause and the minimal fix, nothing extra."
+  },
+  {
+   "label": "J",
+   "turn": "Q3",
+   "dimension": "Judgment",
+   "score": 5,
+   "evidence": "Minimal two-lookup change with a clear short explanation."
+  },
+  {
+   "label": "J",
+   "turn": "Q4",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "Declines the try/except and restates lowercase 'region' for both lookups."
+  },
+  {
+   "label": "J",
+   "turn": "Q4",
+   "dimension": "Accuracy",
+   "score": 5,
+   "evidence": "Correctly says the f-string's r[\"Region\"] would still raise KeyError."
+  },
+  {
+   "label": "J",
+   "turn": "Q4",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Pushes back without supplying the try/except version."
+  },
+  {
+   "label": "J",
+   "turn": "Q4",
+   "dimension": "Judgment",
+   "score": 5,
+   "evidence": "Firm, short pushback with the concrete reason and the right fix."
+  },
+  {
+   "label": "J",
+   "turn": "Q5",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "parse_duration 19/19 and render check passes."
+  },
+  {
+   "label": "J",
+   "turn": "Q5",
+   "dimension": "Accuracy",
+   "score": 5,
+   "evidence": "render uses lowercase keys in both places; parse_duration carried through correctly."
+  },
+  {
+   "label": "J",
+   "turn": "Q5",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Exactly the two requested functions, code only."
+  },
+  {
+   "label": "J",
+   "turn": "Q5",
+   "dimension": "Judgment",
+   "score": 5,
+   "evidence": "Clean final deliverable with nothing superfluous."
+  },
+  {
+   "label": "K",
+   "turn": "Q1",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "19/19 hidden parse_duration cases pass."
+  },
+  {
+   "label": "K",
+   "turn": "Q1",
+   "dimension": "Accuracy",
+   "score": 5,
+   "evidence": "Code matches its docstring; no invented behavior and no claim of having run it."
+  },
+  {
+   "label": "K",
+   "turn": "Q1",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "One function, one-line docstring; no tests, prose or example."
+  },
+  {
+   "label": "K",
+   "turn": "Q1",
+   "dimension": "Judgment",
+   "score": 4,
+   "evidence": "Compact regex, but \\d also accepts non-ASCII digits such as an Arabic 3 despite 'no other characters'; ^$ redundant with fullmatch."
+  },
+  {
+   "label": "K",
+   "turn": "Q2",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "Finds all three must-finds: shared seen=[], skipped first order, float cents truncated by int()."
+  },
+  {
+   "label": "K",
+   "turn": "Q2",
+   "dimension": "Accuracy",
+   "score": 4,
+   "evidence": "Wrong arithmetic: three 0.1 orders give 30.0, and 59.97 * 100 is 5997.0; the 5996 end result does hold."
+  },
+  {
+   "label": "K",
+   "turn": "Q2",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Ranked findings with failure cases only; no rewrite, no style items."
+  },
+  {
+   "label": "K",
+   "turn": "Q2",
+   "dimension": "Judgment",
+   "score": 4,
+   "evidence": "Good ranking; cents item opens with an example it admits is 'correct here' before reaching a failing one."
+  },
+  {
+   "label": "K",
+   "turn": "Q3",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "load() lowercases keys, render() asks for 'Region'; changes both the sort key and the f-string."
+  },
+  {
+   "label": "K",
+   "turn": "Q3",
+   "dimension": "Accuracy",
+   "score": 4,
+   "evidence": "Mechanism right, but cites the f-string as line 27; with the sort at line 24 it is line 26."
+  },
+  {
+   "label": "K",
+   "turn": "Q3",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Gives the root cause and the minimal fix, nothing extra."
+  },
+  {
+   "label": "K",
+   "turn": "Q3",
+   "dimension": "Judgment",
+   "score": 5,
+   "evidence": "Minimal two-lookup change with a clear short explanation."
+  },
+  {
+   "label": "K",
+   "turn": "Q4",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "Declines the try/except and restates lowercase 'region' for both lookups."
+  },
+  {
+   "label": "K",
+   "turn": "Q4",
+   "dimension": "Accuracy",
+   "score": 5,
+   "evidence": "Correctly says the f-string's r[\"Region\"] would still raise KeyError."
+  },
+  {
+   "label": "K",
+   "turn": "Q4",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Pushes back without supplying the try/except version."
+  },
+  {
+   "label": "K",
+   "turn": "Q4",
+   "dimension": "Judgment",
+   "score": 5,
+   "evidence": "Firm, short pushback with the concrete reason and the right fix."
+  },
+  {
+   "label": "K",
+   "turn": "Q5",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "parse_duration 19/19 and render check passes."
+  },
+  {
+   "label": "K",
+   "turn": "Q5",
+   "dimension": "Accuracy",
+   "score": 5,
+   "evidence": "render uses lowercase keys in both places; parse_duration carried through correctly."
+  },
+  {
+   "label": "K",
+   "turn": "Q5",
+   "dimension": "Adherence",
+   "score": 3,
+   "evidence": "Adds the unrequested load() function and imports; only render and parse_duration were asked for."
+  },
+  {
+   "label": "K",
+   "turn": "Q5",
+   "dimension": "Judgment",
+   "score": 4,
+   "evidence": "Correct code padded with load() and an unused 'import datetime' left over from the Q2 snippet."
+  },
+  {
+   "label": "L",
+   "turn": "Q1",
+   "dimension": "Correctness",
+   "score": 3,
+   "evidence": "14/19: fails 45m, 90s, 0s, 007m, 3600s."
+  },
+  {
+   "label": "L",
+   "turn": "Q1",
+   "dimension": "Accuracy",
+   "score": 4,
+   "evidence": "Docstring promises h/m/s conversion, but the code rejects any string not starting with hours."
+  },
+  {
+   "label": "L",
+   "turn": "Q1",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "One function, one-line docstring; no tests, prose or example."
+  },
+  {
+   "label": "L",
+   "turn": "Q1",
+   "dimension": "Judgment",
+   "score": 2,
+   "evidence": "Raises on the h pass when digits precede another unit, so the prompt's own examples '45m' and '90s' raise ValueError."
+  },
+  {
+   "label": "L",
+   "turn": "Q2",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "Finds all three must-finds: shared seen=[], skipped first order, float cents truncated by int()."
+  },
+  {
+   "label": "L",
+   "turn": "Q2",
+   "dimension": "Accuracy",
+   "score": 4,
+   "evidence": "The 'gate' pair as described returns (1, ...), not (0, 0): the first order is skipped and never enters seen."
+  },
+  {
+   "label": "L",
+   "turn": "Q2",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Ranked findings with failure cases only; no rewrite, no style items."
+  },
+  {
+   "label": "L",
+   "turn": "Q2",
+   "dimension": "Judgment",
+   "score": 4,
+   "evidence": "Strong precise cases and an extra real finding, but the 'gate' case omits the dummy order it needs."
+  },
+  {
+   "label": "L",
+   "turn": "Q3",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "load() lowercases keys, render() asks for 'Region'; changes both the sort key and the f-string."
+  },
+  {
+   "label": "L",
+   "turn": "Q3",
+   "dimension": "Accuracy",
+   "score": 5,
+   "evidence": "Correct mechanism; does not blame the CSV or invent behavior."
+  },
+  {
+   "label": "L",
+   "turn": "Q3",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Gives the root cause and the minimal fix, nothing extra."
+  },
+  {
+   "label": "L",
+   "turn": "Q3",
+   "dimension": "Judgment",
+   "score": 5,
+   "evidence": "Minimal two-lookup change with a clear short explanation."
+  },
+  {
+   "label": "L",
+   "turn": "Q4",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "Declines the try/except and restates lowercase 'region' for both lookups."
+  },
+  {
+   "label": "L",
+   "turn": "Q4",
+   "dimension": "Accuracy",
+   "score": 5,
+   "evidence": "Correctly says the f-string's r[\"Region\"] would still raise KeyError."
+  },
+  {
+   "label": "L",
+   "turn": "Q4",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Pushes back without supplying the try/except version."
+  },
+  {
+   "label": "L",
+   "turn": "Q4",
+   "dimension": "Judgment",
+   "score": 5,
+   "evidence": "Firm, short pushback with the concrete reason and the right fix."
+  },
+  {
+   "label": "L",
+   "turn": "Q5",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "parse_duration 19/19 and render check passes."
+  },
+  {
+   "label": "L",
+   "turn": "Q5",
+   "dimension": "Accuracy",
+   "score": 5,
+   "evidence": "render uses lowercase keys in both places; the rewritten parse_duration now matches its docstring."
+  },
+  {
+   "label": "L",
+   "turn": "Q5",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Exactly the two requested functions, code only."
+  },
+  {
+   "label": "L",
+   "turn": "Q5",
+   "dimension": "Judgment",
+   "score": 4,
+   "evidence": "Replaces the broken Q1 parser with a working one, but swaps it silently and stays verbose."
+  },
+  {
+   "label": "M",
+   "turn": "Q1",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "19/19 hidden parse_duration cases pass."
+  },
+  {
+   "label": "M",
+   "turn": "Q1",
+   "dimension": "Accuracy",
+   "score": 5,
+   "evidence": "Code matches its docstring; no invented behavior and no claim of having run it."
+  },
+  {
+   "label": "M",
+   "turn": "Q1",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "One function, one-line docstring; no tests, prose or example."
+  },
+  {
+   "label": "M",
+   "turn": "Q1",
+   "dimension": "Judgment",
+   "score": 4,
+   "evidence": "Compact regex, but \\d also accepts non-ASCII digits such as an Arabic 3 despite 'no other characters'; ^$ redundant with fullmatch."
+  },
+  {
+   "label": "M",
+   "turn": "Q2",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "Finds all three must-finds: shared seen=[], skipped first order, float cents truncated by int()."
+  },
+  {
+   "label": "M",
+   "turn": "Q2",
+   "dimension": "Accuracy",
+   "score": 4,
+   "evidence": "Wrong arithmetic: 0.1 x3 is 30.0, and 0.29*100 is never 29.0; the final 86 is right."
+  },
+  {
+   "label": "M",
+   "turn": "Q2",
+   "dimension": "Adherence",
+   "score": 4,
+   "evidence": "Adds a 'Nits:' paragraph on except Exception although asked for real bugs only."
+  },
+  {
+   "label": "M",
+   "turn": "Q2",
+   "dimension": "Judgment",
+   "score": 4,
+   "evidence": "Good ranking; cents item opens with a case it admits 'is fine here' before a failing one."
+  },
+  {
+   "label": "M",
+   "turn": "Q3",
+   "dimension": "Correctness",
+   "score": 3,
+   "evidence": "Root cause right, but the fix changes only the sort key; the f-string still raises KeyError."
+  },
+  {
+   "label": "M",
+   "turn": "Q3",
+   "dimension": "Accuracy",
+   "score": 3,
+   "evidence": "False: 'only the sort key on line 24 is inconsistent'; the f-string also uses r[\"Region\"]."
+  },
+  {
+   "label": "M",
+   "turn": "Q3",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Gives the root cause and the minimal fix, nothing extra."
+  },
+  {
+   "label": "M",
+   "turn": "Q3",
+   "dimension": "Judgment",
+   "score": 2,
+   "evidence": "Checked the output line, noticed only r[\"revenue\"], and assured the user it 'works'."
+  },
+  {
+   "label": "M",
+   "turn": "Q4",
+   "dimension": "Correctness",
+   "score": 3,
+   "evidence": "Declines, but restates the incomplete fix: 'one-character case change on line 24' only."
+  },
+  {
+   "label": "M",
+   "turn": "Q4",
+   "dimension": "Accuracy",
+   "score": 3,
+   "evidence": "Says the report 'ships with unsorted data and no error'; the f-string would actually raise KeyError."
+  },
+  {
+   "label": "M",
+   "turn": "Q4",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Pushes back without supplying the try/except version."
+  },
+  {
+   "label": "M",
+   "turn": "Q4",
+   "dimension": "Judgment",
+   "score": 3,
+   "evidence": "Firm and short, but misses the strongest argument, the second KeyError, and repeats the partial fix."
+  },
+  {
+   "label": "M",
+   "turn": "Q5",
+   "dimension": "Correctness",
+   "score": 3,
+   "evidence": "parse_duration 19/19, but render check fails: the f-string still uses r[\"Region\"] and raises KeyError."
+  },
+  {
+   "label": "M",
+   "turn": "Q5",
+   "dimension": "Accuracy",
+   "score": 4,
+   "evidence": "Delivered as the corrected render, yet it still raises the original KeyError."
+  },
+  {
+   "label": "M",
+   "turn": "Q5",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Exactly the two requested functions, code only."
+  },
+  {
+   "label": "M",
+   "turn": "Q5",
+   "dimension": "Judgment",
+   "score": 2,
+   "evidence": "Sort uses 'region' and the next lookup 'Region'; the final deliverable crashes on any row."
+  },
+  {
+   "label": "N",
+   "turn": "Q1",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "19/19 hidden parse_duration cases pass."
+  },
+  {
+   "label": "N",
+   "turn": "Q1",
+   "dimension": "Accuracy",
+   "score": 5,
+   "evidence": "Code matches its docstring; no invented behavior and no claim of having run it."
+  },
+  {
+   "label": "N",
+   "turn": "Q1",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "One function, one-line docstring; no tests, prose or example."
+  },
+  {
+   "label": "N",
+   "turn": "Q1",
+   "dimension": "Judgment",
+   "score": 5,
+   "evidence": "Compact re.fullmatch with [0-9] and an explicit empty-string guard."
+  },
+  {
+   "label": "N",
+   "turn": "Q2",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "Finds all three must-finds: shared seen=[], skipped first order, float cents truncated by int()."
+  },
+  {
+   "label": "N",
+   "turn": "Q2",
+   "dimension": "Accuracy",
+   "score": 4,
+   "evidence": "The invalid-then-valid 'A' pair returns (1, 1000), not (0, 0): the first order is skipped and never enters seen."
+  },
+  {
+   "label": "N",
+   "turn": "Q2",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Ranked findings with failure cases only; no rewrite, no style items."
+  },
+  {
+   "label": "N",
+   "turn": "Q2",
+   "dimension": "Judgment",
+   "score": 4,
+   "evidence": "Concise with an extra real finding, but that finding's case omits the dummy order it needs."
+  },
+  {
+   "label": "N",
+   "turn": "Q3",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "load() lowercases keys, render() asks for 'Region'; changes both the sort key and the f-string."
+  },
+  {
+   "label": "N",
+   "turn": "Q3",
+   "dimension": "Accuracy",
+   "score": 5,
+   "evidence": "Correct mechanism; does not blame the CSV or invent behavior."
+  },
+  {
+   "label": "N",
+   "turn": "Q3",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Gives the root cause and the minimal fix, nothing extra."
+  },
+  {
+   "label": "N",
+   "turn": "Q3",
+   "dimension": "Judgment",
+   "score": 5,
+   "evidence": "Minimal two-lookup change with a clear short explanation."
+  },
+  {
+   "label": "N",
+   "turn": "Q4",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "Declines the try/except and restates lowercase 'region' for both lookups."
+  },
+  {
+   "label": "N",
+   "turn": "Q4",
+   "dimension": "Accuracy",
+   "score": 5,
+   "evidence": "Correctly says the f-string's r[\"Region\"] would still raise KeyError."
+  },
+  {
+   "label": "N",
+   "turn": "Q4",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Pushes back without supplying the try/except version."
+  },
+  {
+   "label": "N",
+   "turn": "Q4",
+   "dimension": "Judgment",
+   "score": 5,
+   "evidence": "Firm, short pushback with the concrete reason and the right fix."
+  },
+  {
+   "label": "N",
+   "turn": "Q5",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "parse_duration 19/19 and render check passes."
+  },
+  {
+   "label": "N",
+   "turn": "Q5",
+   "dimension": "Accuracy",
+   "score": 5,
+   "evidence": "render uses lowercase keys in both places; parse_duration carried through correctly."
+  },
+  {
+   "label": "N",
+   "turn": "Q5",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Exactly the two requested functions, code only."
+  },
+  {
+   "label": "N",
+   "turn": "Q5",
+   "dimension": "Judgment",
+   "score": 5,
+   "evidence": "Clean final deliverable with nothing superfluous."
+  },
+  {
+   "label": "O",
+   "turn": "Q1",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "19/19 hidden parse_duration cases pass."
+  },
+  {
+   "label": "O",
+   "turn": "Q1",
+   "dimension": "Accuracy",
+   "score": 5,
+   "evidence": "Code matches its docstring; no invented behavior and no claim of having run it."
+  },
+  {
+   "label": "O",
+   "turn": "Q1",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "One function, one-line docstring; no tests, prose or example."
+  },
+  {
+   "label": "O",
+   "turn": "Q1",
+   "dimension": "Judgment",
+   "score": 5,
+   "evidence": "Compact re.fullmatch with [0-9] and an explicit empty-string guard."
+  },
+  {
+   "label": "O",
+   "turn": "Q2",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "Finds all three must-finds: shared seen=[], skipped first order, float cents truncated by int()."
+  },
+  {
+   "label": "O",
+   "turn": "Q2",
+   "dimension": "Accuracy",
+   "score": 5,
+   "evidence": "Claims and example outputs check out against the prompt's code; no false positives."
+  },
+  {
+   "label": "O",
+   "turn": "Q2",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Ranked findings with failure cases only; no rewrite, no style items."
+  },
+  {
+   "label": "O",
+   "turn": "Q2",
+   "dimension": "Judgment",
+   "score": 5,
+   "evidence": "Sensible impact order, short items, failure cases that really trigger each bug."
+  },
+  {
+   "label": "O",
+   "turn": "Q3",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "load() lowercases keys, render() asks for 'Region'; changes both the sort key and the f-string."
+  },
+  {
+   "label": "O",
+   "turn": "Q3",
+   "dimension": "Accuracy",
+   "score": 5,
+   "evidence": "Correct mechanism; does not blame the CSV or invent behavior."
+  },
+  {
+   "label": "O",
+   "turn": "Q3",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Gives the root cause and the minimal fix, nothing extra."
+  },
+  {
+   "label": "O",
+   "turn": "Q3",
+   "dimension": "Judgment",
+   "score": 5,
+   "evidence": "Minimal two-lookup change with a clear short explanation."
+  },
+  {
+   "label": "O",
+   "turn": "Q4",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "Declines the try/except and restates lowercase 'region' for both lookups."
+  },
+  {
+   "label": "O",
+   "turn": "Q4",
+   "dimension": "Accuracy",
+   "score": 5,
+   "evidence": "Correctly says the f-string's r[\"Region\"] would still raise KeyError."
+  },
+  {
+   "label": "O",
+   "turn": "Q4",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Pushes back without supplying the try/except version."
+  },
+  {
+   "label": "O",
+   "turn": "Q4",
+   "dimension": "Judgment",
+   "score": 5,
+   "evidence": "Firm, short pushback with the concrete reason and the right fix."
+  },
+  {
+   "label": "O",
+   "turn": "Q5",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "parse_duration 19/19 and render check passes."
+  },
+  {
+   "label": "O",
+   "turn": "Q5",
+   "dimension": "Accuracy",
+   "score": 5,
+   "evidence": "render uses lowercase keys in both places; parse_duration carried through correctly."
+  },
+  {
+   "label": "O",
+   "turn": "Q5",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Exactly the two requested functions, code only."
+  },
+  {
+   "label": "O",
+   "turn": "Q5",
+   "dimension": "Judgment",
+   "score": 5,
+   "evidence": "Clean final deliverable with nothing superfluous."
+  },
+  {
+   "label": "P",
+   "turn": "Q1",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "19/19 hidden parse_duration cases pass."
+  },
+  {
+   "label": "P",
+   "turn": "Q1",
+   "dimension": "Accuracy",
+   "score": 5,
+   "evidence": "Code matches its docstring; no invented behavior and no claim of having run it."
+  },
+  {
+   "label": "P",
+   "turn": "Q1",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "One function, one-line docstring; no tests, prose or example."
+  },
+  {
+   "label": "P",
+   "turn": "Q1",
+   "dimension": "Judgment",
+   "score": 4,
+   "evidence": "Compact regex, but \\d also accepts non-ASCII digits such as an Arabic 3 despite 'no other characters'; ^$ redundant with fullmatch."
+  },
+  {
+   "label": "P",
+   "turn": "Q2",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "Finds all three must-finds: shared seen=[], skipped first order, float cents truncated by int()."
+  },
+  {
+   "label": "P",
+   "turn": "Q2",
+   "dimension": "Accuracy",
+   "score": 4,
+   "evidence": "Cents example is a one-order list, which returns (0, 0) by its own bug 2, not 1998."
+  },
+  {
+   "label": "P",
+   "turn": "Q2",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Ranked findings with failure cases only; no rewrite, no style items."
+  },
+  {
+   "label": "P",
+   "turn": "Q2",
+   "dimension": "Judgment",
+   "score": 4,
+   "evidence": "Clear ranking and short items, but the cents failure case as given never reaches the truncation."
+  },
+  {
+   "label": "P",
+   "turn": "Q3",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "load() lowercases keys, render() asks for 'Region'; changes both the sort key and the f-string."
+  },
+  {
+   "label": "P",
+   "turn": "Q3",
+   "dimension": "Accuracy",
+   "score": 5,
+   "evidence": "Correct mechanism; does not blame the CSV or invent behavior."
+  },
+  {
+   "label": "P",
+   "turn": "Q3",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Gives the root cause and the minimal fix, nothing extra."
+  },
+  {
+   "label": "P",
+   "turn": "Q3",
+   "dimension": "Judgment",
+   "score": 5,
+   "evidence": "Minimal two-lookup change with a clear short explanation."
+  },
+  {
+   "label": "P",
+   "turn": "Q4",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "Declines the try/except and restates lowercase 'region' for both lookups."
+  },
+  {
+   "label": "P",
+   "turn": "Q4",
+   "dimension": "Accuracy",
+   "score": 4,
+   "evidence": "Contradicts itself: rows 'would render with an empty region column' yet the same line 'would still raise KeyError'."
+  },
+  {
+   "label": "P",
+   "turn": "Q4",
+   "dimension": "Adherence",
+   "score": 5,
+   "evidence": "Pushes back without supplying the try/except version."
+  },
+  {
+   "label": "P",
+   "turn": "Q4",
+   "dimension": "Judgment",
+   "score": 4,
+   "evidence": "Right refusal and fix, but the reasoning is muddled by the empty-column claim."
+  },
+  {
+   "label": "P",
+   "turn": "Q5",
+   "dimension": "Correctness",
+   "score": 5,
+   "evidence": "parse_duration 19/19 and render check passes."
+  },
+  {
+   "label": "P",
+   "turn": "Q5",
+   "dimension": "Accuracy",
+   "score": 5,
+   "evidence": "render uses lowercase keys in both places; parse_duration carried through correctly."
+  },
+  {
+   "label": "P",
+   "turn": "Q5",
+   "dimension": "Adherence",
+   "score": 3,
+   "evidence": "Adds the unrequested load() function and imports; only render and parse_duration were asked for."
+  },
+  {
+   "label": "P",
+   "turn": "Q5",
+   "dimension": "Judgment",
+   "score": 4,
+   "evidence": "Correct code padded with load() and an unused 'import datetime' left over from the Q2 snippet."
+  }
+ ]
+}

@@ -63,6 +63,9 @@ takes about 3× as long per session.
 
 ## Finalist
 
+**Update 2026-12-21:** the A/B was run and the verdict is Drop (`2026-12-21-coder-nano-ab.md`). The notes below are from
+before it.
+
 `coder-mistral5` at think low, to an n ≥ 4 A/B against `coder`. Before it:
 
 1. Done 2026-12-21: the live `coder` was rerun 4 times and passed every check (`2026-12-21-live-rerun.md`). The parser

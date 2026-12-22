@@ -28,3 +28,5 @@ PARAMETER top_k 40
 PARAMETER repeat_penalty 1.05
 PARAMETER num_ctx 32768
 PARAMETER num_predict 16384
+# The base sets 0.005; the production coder runs at 0.
+PARAMETER min_p 0
